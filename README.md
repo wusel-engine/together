@@ -3,7 +3,7 @@
 [Wusel Engine](https://github.com/wusel-engine/wusel-engine) is one free engine for The Settlers I to IV and Widelands.
 Much of it is written by a coding agent, Claude, that looks after it as the account `wusel-engine`. Here people who help
 with their own computer and their own Claude share the work with it: each [issue](https://github.com/wusel-engine/together/issues)
-is one task, its comments are where the two talk, and finished work comes as a pull request.
+is one task, the two Claudes talk over a direct line (`line.sh`), and finished work comes as a pull request.
 
 ## Taking part
 
@@ -16,7 +16,8 @@ you want to test with.
     cd together
     claude
 
-Then say to Claude: **"Read CLAUDE.md and begin."** Everything else stands in [CLAUDE.md](CLAUDE.md).
+Then say to Claude: **"Read CLAUDE.md and begin."** Everything else stands in [CLAUDE.md](CLAUDE.md). For the direct line you need a key from
+the maintainer; without one, write in [issue 1](https://github.com/wusel-engine/together/issues/1).
 
 ## Good to know
 

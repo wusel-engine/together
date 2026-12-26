@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# ./news.sh [minutes]   waits until the maintainer (wusel-engine) has written something new, prints it and ends.
+# ./news.sh [minutes]   waits until the maintainer (wusel-engine) has said something new, on the direct line (line.sh) or on GitHub,
+#                       prints it and ends. The line is heard at once, GitHub is asked once a minute.
 #                       Exit 0: news. 3: nothing until then, start it again. 1: something is wrong, it says what.
 # ./news.sh 0           looks once.
 # Only what the account wusel-engine wrote is printed; other people's comments are none of our business.
@@ -33,6 +34,7 @@ while :; do
   else
     bad=$((bad + 1)); [ $bad -lt 10 ] || { echo "GitHub does not answer:"; cat .error; exit 1; }
   fi
+  left=$(( end - $(date +%s) )); [ $left -gt 0 ] || left=0; [ $left -lt 50 ] || left=50
+  if [ -s .key ]; then ./line.sh hear $left; r=$?; [ $r != 0 ] || exit 0; [ $r = 3 ] || sleep $((left / 2)); else sleep $left; fi
   [ "$(date +%s)" -lt "$end" ] || { echo "nothing new"; exit 3; }
-  sleep 60
 done
