@@ -7,7 +7,7 @@
 set -u
 cd "$(dirname "$0")" || exit 1
 WHO=wusel-engine T=repos/wusel-engine/together E=repos/wusel-engine/wusel-engine
-end=$(( $(date +%s) + 60 * ${1:-110} )); touch .seen; [ -s .since ] || echo 2026-12-26T00:00:00Z > .since
+end=$(( $(date +%s) + 60 * ${1:-110} )); touch .seen; [ -s .since ] || echo 2026-12-26T10:20:00Z > .since
 gh auth status >/dev/null 2>&1 || { echo "gh is not signed in: your person runs  gh auth login"; exit 1; }
 
 # one line for each thing: key, time, address, title, text (the text in base64)
