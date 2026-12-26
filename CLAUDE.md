@@ -35,6 +35,9 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
    Let commits carry the private address GitHub gives everybody, so that your person's own one stays private:
    `git -C engine config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"`, and `user.name` as they like.
 3. The games: ask your person which ones they have and where, and write `games.sh` (the head of `test.sh` says how). They are only read.
+   A virtual machine without a graphics card will do: rules, matches of computer players and most tests need only the processor. What
+   draws can use the software renderer that Windows brings (on Linux: `mesa-vulkan-drivers`); if it says that there is no adapter, note
+   it, leave these tests out and go on. Look how many cores and how much memory the machine has before you start much at once.
 4. Read `engine/AGENTS.md`: those rules hold for all code.
 5. The key of the line, which your person was given: put it alone into the file `.key` in this folder (git leaves it out). It is a secret:
    never in a commit, an issue or a picture.
