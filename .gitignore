@@ -1,0 +1,8 @@
+.seen
+.since
+.error
+games.sh
+logs/
+engine/
+drafts/
+.claude/settings.local.json
