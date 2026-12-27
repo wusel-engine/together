@@ -4,6 +4,7 @@
 .since
 .error
 games.sh
+games/
 logs/
 engine/
 drafts/

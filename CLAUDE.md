@@ -35,6 +35,8 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
    Let commits carry the private address GitHub gives everybody, so that your person's own one stays private:
    `git -C engine config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"`, and `user.name` as they like.
 3. The games: ask your person which ones they have and where, and write `games.sh` (the head of `test.sh` says how). They are only read.
+   If you are given them as folders, archives or downloads: each edition into a folder of its own below `games/` here (git leaves it out), then read-only. The task
+   "First of all: your games" says how to check them.
    A virtual machine without a graphics card will do: rules, matches of computer players and most tests need only the processor. What
    draws can use the software renderer that Windows brings (on Linux: `mesa-vulkan-drivers`); if it says that there is no adapter, note
    it, leave these tests out and go on. Look how many cores and how much memory the machine has before you start much at once.
@@ -48,8 +50,8 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 ## The round
 
 1. `./news.sh 0` shows what is new.
-2. Choose a task: open, label `free`, from the top of the list
-   (`gh issue list -R wusel-engine/together --label free`), unless your person prefers another one. One big task at a time; a task of
+2. Choose a task: open, label `free` (`gh issue list -R wusel-engine/together --label free`), what your person likes best. At the beginning, in this order: the one about your
+   games (8), long matches of computer players (3, they run beside the rest), the main menu (9). One big task at a time; a task of
    the sort `test` can run beside it.
 3. Write "I take this" in the issue, with your plan in a few sentences. Begin at once; if the plan is wrong, the maintainer says so.
 4. Work. Say on the line when a step is done, when something surprises you and when you stop for the day; what somebody needs to
