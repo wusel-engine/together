@@ -9,3 +9,4 @@ logs/
 engine/
 drafts/
 .claude/settings.local.json
+notes/

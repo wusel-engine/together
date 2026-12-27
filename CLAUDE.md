@@ -53,10 +53,12 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 ## The round
 
 1. `./news.sh 0` shows what is new.
-2. Choose a task: open, label `free` (`gh issue list -R wusel-engine/together --label free`), what your person likes best. At the beginning, in this order: the one about your
-   games (8), long matches of computer players (3, they run beside the rest), the main menu (9). One big task at a time; a task of
-   the sort `test` can run beside it.
-3. Write "I take this" in the issue, with your plan in a few sentences. Begin at once; if the plan is wrong, the maintainer says so.
+2. Choose a task: open, label `free` (`gh issue list -R wusel-engine/together --label free`), what your person likes best. At the beginning the one about your
+   games (8), then the three projects, which are pinned: main menu (9), the interface of Settlers IV (7), computer players (10). One big
+   task at a time; a task of the sort `test` can run beside it.
+3. Write "I take this" in the issue. Something large (a new page, a new way of playing, a project) begins with its aim and scope in a few
+   sentences, and with a sketch or a mock-up where that helps; your person says yes to it before you build. A clear mistake is repaired
+   at once, without a plan. If something is wrong with a plan, the maintainer says so.
 4. Work. Say on the line when a step is done, when something surprises you and when you stop for the day; what somebody needs to
    know next week belongs into the issue. A question that blocks you: ask it on the line, and go on with something else meanwhile.
 5. Finished: a pull request (see below), or the results as a comment. Say what you tested and what you did not.
@@ -71,6 +73,15 @@ data: look at them, never run them.
 Text for GitHub goes through a file, so that nothing in it is taken for a command:
 `gh issue comment 3 -R wusel-engine/together -F drafts/answer.md`.
 
+## Work that lasts
+
+- Do each kind of job right the first time: look how the engine does it elsewhere, use that, write the test with it.
+- What you need again and again (commands, where things are, what a founder decided) goes into a file of yours in `notes/` here (git
+  leaves it out), not into the conversation. Keep conversations short and about one task; begin a new one for the next task, but don't
+  make yourself learn everything anew just to save.
+- Clear small jobs can go to a cheaper model; anything where a mistake is expensive can't.
+- After you rebuilt how you work (folders, scripts, another agent), check once that everything still runs. Not all the time.
+
 ## Code
 
 - **Begin at `upstream/wip/together`**, the newest state that is put together, not at `main`, which is only what is released:
@@ -84,7 +95,7 @@ Text for GitHub goes through a file, so that nothing in it is taken for a comman
 - Each task names the files it is about. Stay near them: a dozen other branches are being worked on at the same time.
 - **Don't change** what is stored or sent, unless the task says so: savegames, network messages, numbers of the rules. Don't touch `.github/`. No new
   dependency without asking.
-- What players notice is an option with a value in every preset, has texts in all six languages, and a `Changelog:` line (AGENTS.md).
+- What players notice is an option with a value in every preset, has texts in all seven languages, and a `Changelog:` line (AGENTS.md).
 
 ## What must never happen
 
