@@ -1,14 +1,16 @@
 # Phase 2: Die Siedler IV als Referenz
 
-Stand 27. Dezember 2026, 15 Uhr. Auf Deutsch, weil die Gründer danach entscheiden. Wo ein älterer Text hier etwas anderes sagt, gilt diese Seite.
+Stand 27. Dezember 2026, 15:15 Uhr. Auf Deutsch, weil die Gründer danach entscheiden. Wo ein älterer Text hier etwas anderes sagt, gilt diese Seite.
 
 ## Das Ziel
 
 1. **IV zuerst.** Hauptmenü und Spiel sehen aus und laufen wie in der History Edition (HE), dazu das neue Speichermenü.
 2. **Darauf die Oberfläche von Settlers United in HD.** Bilder des HD-Patches kommen immer aus der Installation des Spielers, nie in unsere Dateien.
    Original und HD sind **eine** Oberfläche: dieselben Plätze und Größen, nur die Auflösung der Bilder ist anders. Mit HD-Patch zeigt sie dessen Bilder, ohne ihn die des Originals.
-3. **Wenige Optionen.** In der Partie nur, was wirklich wichtig ist. Jede weitere braucht eine Begründung.
-4. **I bis III danach** nach demselben Muster, jedes Spiel mit seiner eigenen Oberfläche. Das Handy kommt zum Schluss: gleicher Ablauf, für den Finger gebaut.
+3. **Zurück ans Reißbrett.** Drin ist, was die HE hat, dazu eine kleine Grundausstattung. Alles andere ist aus und in keinem Menü zu sehen, bis ein Gründer Ja sagt: rein, zusammenführen, experimentell oder weg (Backlog).
+   Was unklar ist, kommt in den Backlog. Die Liste: [ui/options-iv.md](ui/options-iv.md).
+4. **Der Geist des Originals bleibt.** Anpassungen sind dezent, und weniger ist erst einmal mehr.
+5. **I bis III danach** nach demselben Muster, jedes Spiel mit seiner eigenen Oberfläche. Das Handy kommt zum Schluss: gleicher Ablauf, für den Finger gebaut.
 
 ## Vier Vorgaben
 
@@ -26,15 +28,23 @@ Stand 27. Dezember 2026, 15 Uhr. Auf Deutsch, weil die Gründer danach entscheid
 - **Kartenvorgaben** stehen getrennt davon: zuerst nur Friedenszeit und Plätze auf Fähren (15 oder 30), weitere später.
 - **Friedenszeit:** ein Menü mit drei Zeiten: Frieden, Saboteure, Diebe. Voreingestellt sind 60 Minuten für alle; solange niemand die beiden anderen ändert, folgen sie der ersten. Dazu eine klare Friedensgrenze.
   Offen bis zum Entwurf: welche Achse, was mit dem geschieht, der sie übertritt, und ob Türme bis dahin Land dahinter nehmen.
-- **Grafik gehört nicht zu den Vorgaben.** Sie wird an einer Stelle eingestellt: Original oder HD, Schärfe (aus, normal, maximal), Bilder pro Sekunde, Größe der Oberfläche.
+- **Grafik gehört nicht zu den Vorgaben.** Sie hat eine eigene Seite: Original oder HD, die Objekt-Engine wie in der Gold Edition, Schärfe (aus, normal, maximal), Größe der Oberfläche.
 - **Computergegner:** „Original“ mit 2 Stufen, das ist der Standard, und „Modern“ mit 3 Stufen. Sonst nichts.
+
+## Was schon feststeht
+
+- **Speichern** sieht aus wie in der HE, auch der Knopf „Speichern“ steht dort, wo er in der HE steht. Neu sind nur ein Ordner pro Karte und die größere Breite.
+- **Chat** wie im Original, allein und mit anderen: Enter öffnet ihn immer, und Enter sendet ab. Dazu kommen der Hintergrund des HD-Patches und der Teamchat, sonst nichts.
+  Meldungen und Warnungen stehen im selben Chat wie im Original. Ein Filter kommt später.
+- **Zeit, Bilder pro Sekunde und Latenz** sind am PC immer zu sehen, am Handy nicht. Dafür gibt es keine Option.
+- **Objekt-Engine und Schärfe** sind wichtig und bleiben.
 
 ## Die Schritte
 
 | | Was | Wer | Fertig, wenn |
 |---|---|---|---|
 | 1 | Bilder jeder Seite der HE, 1920×1080, Deutsch (Liste unten) | Gründer | sie bei dir im Ordner liegen (nie hier im Repository) |
-| 2 | Optionen durchgehen: [ui/options-iv.md](ui/options-iv.md), Ort für Ort | Gründer mit dir | jede Zeile entschieden ist |
+| 2 | Optionen durchgehen: [ui/options-iv.md](ui/options-iv.md), Teil 3, eine Gruppe nach der anderen, immer mit deinem eigenen Urteil dazu | Gründer mit dir | jede Zeile entschieden ist |
 | 3 | Entwürfe: Hauptmenü, Menü in der Partie, Seite vor der Partie (Aufgabe #9) | du | es ein Ja zu den Bildern gibt |
 | 4 | Diese Seiten bauen, eine nach der anderen | du | je Seite ein Pull Request mit Bild vorher und nachher |
 | 5 | Oberfläche in der Partie: erst wie die HE, dann wie Settlers United in HD (#7) | du | eine Partie damit von Anfang bis Ende geht |

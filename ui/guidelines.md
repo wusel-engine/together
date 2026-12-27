@@ -3,7 +3,7 @@
 Entwurf vom 27. Dezember 2026, aus dem, was die Gründer geschrieben haben. Er gilt, bis sie etwas ändern.
 
 **Vorbild**
-1. Maßstab ist Die Siedler IV in der History Edition, dazu das neue Speichermenü. Was darüber hinausgeht, braucht eine Begründung.
+1. Maßstab ist Die Siedler IV in der History Edition. Der Geist des Originals bleibt, Anpassungen sind dezent. Was darüber hinausgeht, braucht das Ja eines Gründers.
 2. Ein Menü für alle Spiele: gleiche Größen, gleiche Plätze, gleiche Wörter. Nur das Aussehen wechselt.
 
 **Ruhe**
