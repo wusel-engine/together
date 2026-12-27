@@ -25,6 +25,9 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 1. Look what is there: `git --version`, `gh auth status`, `cargo --version`. If something is missing, tell your person what
    to install and why (README.md), and wait for their yes. On Windows, Rust also needs the "C++ build tools" of
    Visual Studio, and the scripts here run in Git Bash. On Linux: `pkg-config`, `libasound2-dev`, `libudev-dev`.
+   A Windows Server usually has no `winget`: take the installers straight from their makers (Git: gitforwindows.org, `gh`:
+   cli.github.com, Rust: rustup.rs, the C++ build tools: visualstudio.microsoft.com). If you were started before Git was there, start
+   again once in the same folder, so that you find Git Bash.
 2. The code, as your own copy, in `engine/`:
 
        gh repo fork wusel-engine/wusel-engine --clone=false
