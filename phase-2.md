@@ -24,6 +24,7 @@ Stand 27. Dezember 2026, 15:15 Uhr. Auf Deutsch, weil die Gründer danach entsch
 | Markierung | | Standard, immer in Kampagnen | | experimentell |
 
 - **Offen:** Ob Farmen auch in „Modern“ die optimierten Bereiche bekommen, und welche der drei modernen Vorgaben für neue Spieler ausgewählt ist (Vorschlag: „Modern“).
+- **Offen, Vorschlag eines Testers:** Die beiden letzten Vorgaben heißen kürzer „UBO“ und „UBO-Test“.
 - Beim Setzen eines Gebäudes ist sein Arbeitsbereich nicht zu sehen.
 - **Kartenvorgaben** stehen getrennt davon: zuerst nur Friedenszeit und Plätze auf Fähren (15 oder 30), weitere später.
 - **Friedenszeit:** ein Menü mit drei Zeiten: Frieden, Saboteure, Diebe. Voreingestellt sind 60 Minuten für alle; solange niemand die beiden anderen ändert, folgen sie der ersten. Dazu eine klare Friedensgrenze.

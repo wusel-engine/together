@@ -6,6 +6,7 @@ What was measured until 27 December 2026, how to measure it again, and what is o
 - [findings.md](findings.md): what holds the economy back, what helped and what did not, our buildings against the table of aims
 - [next.md](next.md): the open points in order
 - [wishes.md](wishes.md): what the founders and testers want, and what of it is in
+- [build-orders.md](build-orders.md): what good players build in which order, beside what ours do
 - `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings. They need bash (Git Bash on Windows) and Python 3.
 
 ## Aims

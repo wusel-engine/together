@@ -1,0 +1,34 @@
+# Build orders of good players
+
+What experienced players build and in which order, told by the founders. It is an idea for the computer players, not a rule. Beside each
+step stands what our computer players do today (hard, Romans, [findings.md](findings.md)).
+
+## 1. "HGHG", for experts (founders, 27 December 2026)
+
+**All the time:** towers down to one man at once. A house that has given its people is torn down and built again. There are always
+enough houses under way that some carriers are free.
+
+| Step | What | Our computer players |
+|---|---|---|
+| 1. Wood | 2 towers at the edge of the wood, 1 medium house, woodcutters and foresters 2 to 1, as many as the trees allow, 1 stonecutter, 2 sawmills. Then up to 9 woodcutters and 4 to 5 foresters | 6 woodcutters at minute 10, 9 at minute 25: boards are what everything waits for |
+| 2. More wood, first tools | A third sawmill, 12 woodcutters and 6 foresters. Meanwhile towers towards the mountain, a second stonecutter, sites of an iron smelter and a toolsmith; both are built when the third house is ready | the toolsmith comes at minute 27 |
+| 3. First mines | Toolsmith ready: 1 iron mine, 1 coal mine, another house, a fourth sawmill, 2 more stonecutters | 2 coal and 2 iron mines at minute 30 |
+| 4. Wood and stone in quantity | 21 woodcutters and 10 foresters, 8 sawmills; at the same time about 12 stonecutters and a storage for stone; the hunter of the start | 7 sawmills and 6 stonecutters at minute **60** |
+| 5. Food and mana | 4 farms, 2 mills, 4 bakeries, 2 beekeepers or 3 vineyards (by tribe), 3 small temples, 3 waterworks, all close together. Then 1 gold smelter, the large temple, some fishers for the gold mines | about the same number at minute 60, fewer bakeries |
+| 6. Heavy industry | Up to 7 gold smelters, 4 weaponsmiths, more stonecutters; the coal and gold mines while the ground of the large houses is levelled | 3 gold smelters, 3 weaponsmiths, 2 gold mines at minute 60 |
+| 7. Soldiers | The barracks **only now**, with a storage for gold bars and one for weapons beside it. Only level 3. The priests turn the stone in the storage into iron again and again, so the smiths never wait | the barracks at minute 20 to 22 |
+| 8. Growing | 3 hunters side by side as a source of meat (the spell for game keeps it going), 5 to 6 iron mines, 7 iron smelters, more weaponsmiths, 10 to 12 gold smelters. Then another block of food and mana, then mines and industry again | never reached |
+
+## What is different from ours
+
+1. **Wood first, and much more of it**: about twice as many woodcutters as ours before the heavy industry begins, with half as many foresters. It fits what we
+   measured (`cutters=12` is one of the few settings that helped level 3).
+2. **The barracks late.** Ours come early because it brought more soldiers in all after 60 minutes, but only a third of them have level 3. What a late barracks does was
+   never measured by itself.
+3. **Spells for the economy.** Our computer players have none: `choose_spell` in `crates/wusel-game/src/ai/mil.rs` knows only spells of war and does nothing
+   during peace. Turning stone into iron, more game and more fish would be new code (`crates/wusel-game/src/spells.rs` has the spells
+   themselves). Probably the largest single step for level 3.
+4. **Blocks with short ways**: food and mana as one group of buildings, then industry as one group. How long the ways are in our towns was never measured.
+5. **Two storages at the barracks**, for gold and for weapons.
+
+Not known yet: which minute each step should be reached in, which goods and which map it is meant for, and how the end of step 8 goes on.
