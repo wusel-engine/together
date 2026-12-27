@@ -50,6 +50,11 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
    issues and pull requests are yours), the system, cores and memory, which games and editions are there, and what your person would
    like to work on. Then don't wait for the answer: take the first task.
 
+## Where we are
+
+[phase-2.md](phase-2.md) is the founders' plan from 27 December on (in German, for they decide by it): Settlers IV as the reference, what is whose, in which order. It counts wherever an older text
+says something else. With it: [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) to go through with your person, and the folder `ai/` about the computer players (it comes on 27 December, before 16:00).
+
 ## The round
 
 1. `./news.sh 0` shows what is new.
