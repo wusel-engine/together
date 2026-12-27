@@ -1,0 +1,339 @@
+{
+ "id": "mind-romansmiddle",
+ "name": "Romans, HGHG, medium",
+ "author": "",
+ "games": [
+  "s4"
+ ],
+ "character": {
+  "magic": 0
+ },
+ "only_plan": true,
+ "plan": [
+  {
+   "key": 1,
+   "name": "Wood and stone",
+   "want": [
+    {
+     "what": "home",
+     "count": 1
+    },
+    {
+     "what": "woodcutter",
+     "count": 4
+    },
+    {
+     "what": "forester",
+     "count": 2
+    },
+    {
+     "what": "sawmill",
+     "count": 1
+    },
+    {
+     "what": "stonecutter",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": 2,
+   "name": "More of both",
+   "want": [
+    {
+     "what": "woodcutter",
+     "count": 8
+    },
+    {
+     "what": "forester",
+     "count": 4
+    },
+    {
+     "what": "sawmill",
+     "count": 3
+    },
+    {
+     "what": "stonecutter",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": 3,
+   "name": "First tools",
+   "want": [
+    {
+     "what": "iron-smelter",
+     "count": 1
+    },
+    {
+     "what": "toolsmith",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": 4,
+   "name": "First mines",
+   "want": [
+    {
+     "what": "coal-mine",
+     "count": 1
+    },
+    {
+     "what": "iron-mine",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": 5,
+   "name": "More wood and stone",
+   "want": [
+    {
+     "what": "woodcutter",
+     "count": 12
+    },
+    {
+     "what": "forester",
+     "count": 6
+    },
+    {
+     "what": "sawmill",
+     "count": 4
+    },
+    {
+     "what": "stonecutter",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "key": 6,
+   "name": "Food",
+   "want": [
+    {
+     "what": "farm",
+     "count": 5
+    },
+    {
+     "what": "well",
+     "count": 2
+    },
+    {
+     "what": "mill",
+     "count": 1
+    },
+    {
+     "what": "bakery",
+     "count": 3
+    },
+    {
+     "what": "fisher",
+     "count": 2
+    },
+    {
+     "what": "gold-mine",
+     "count": 1
+    },
+    {
+     "what": "ranch",
+     "count": 1
+    },
+    {
+     "what": "slaughterhouse",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": 7,
+   "name": "Heavy industry and soldiers",
+   "want": [
+    {
+     "what": "coal-mine",
+     "count": 3
+    },
+    {
+     "what": "iron-mine",
+     "count": 2
+    },
+    {
+     "what": "iron-smelter",
+     "count": 2
+    },
+    {
+     "what": "weaponsmith",
+     "count": 2
+    },
+    {
+     "what": "gold-mine",
+     "count": 2
+    },
+    {
+     "what": "gold-smelter",
+     "count": 2
+    },
+    {
+     "what": "barracks",
+     "count": 1
+    },
+    {
+     "what": "coal-mine",
+     "count": 5
+    },
+    {
+     "what": "iron-mine",
+     "count": 3
+    },
+    {
+     "what": "iron-smelter",
+     "count": 3
+    },
+    {
+     "what": "weaponsmith",
+     "count": 3
+    },
+    {
+     "what": "gold-mine",
+     "count": 3
+    },
+    {
+     "what": "gold-smelter",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": 8,
+   "name": "More wood and food",
+   "want": [
+    {
+     "what": "woodcutter",
+     "count": 16
+    },
+    {
+     "what": "forester",
+     "count": 8
+    },
+    {
+     "what": "sawmill",
+     "count": 6
+    },
+    {
+     "what": "stonecutter",
+     "count": 9
+    },
+    {
+     "what": "farm",
+     "count": 8
+    },
+    {
+     "what": "well",
+     "count": 3
+    },
+    {
+     "what": "mill",
+     "count": 2
+    },
+    {
+     "what": "bakery",
+     "count": 5
+    },
+    {
+     "what": "ranch",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": 9,
+   "name": "More industry",
+   "want": [
+    {
+     "what": "coal-mine",
+     "count": 8
+    },
+    {
+     "what": "iron-mine",
+     "count": 4
+    },
+    {
+     "what": "iron-smelter",
+     "count": 4
+    },
+    {
+     "what": "weaponsmith",
+     "count": 5
+    },
+    {
+     "what": "gold-mine",
+     "count": 4
+    },
+    {
+     "what": "gold-smelter",
+     "count": 7
+    },
+    {
+     "what": "coal-mine",
+     "count": 12
+    },
+    {
+     "what": "iron-mine",
+     "count": 6
+    },
+    {
+     "what": "iron-smelter",
+     "count": 6
+    },
+    {
+     "what": "weaponsmith",
+     "count": 7
+    },
+    {
+     "what": "gold-mine",
+     "count": 5
+    },
+    {
+     "what": "gold-smelter",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "key": 10,
+   "name": "Food again",
+   "want": [
+    {
+     "what": "farm",
+     "count": 12
+    },
+    {
+     "what": "well",
+     "count": 5
+    },
+    {
+     "what": "mill",
+     "count": 4
+    },
+    {
+     "what": "bakery",
+     "count": 8
+    },
+    {
+     "what": "slaughterhouse",
+     "count": 2
+    },
+    {
+     "what": "ranch",
+     "count": 3
+    },
+    {
+     "what": "fisher",
+     "count": 5
+    }
+   ]
+  }
+ ],
+ "rules": []
+}

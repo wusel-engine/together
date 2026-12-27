@@ -1,7 +1,7 @@
 # What is open, in this order
 
-0. **The build order of good players**, exactly as it stands in [build-orders.md](build-orders.md), for the Vikings, as a computer player of its own beside ours: the
-   founders' wish of 27 December. Measure it against ours before anything below; much of it may be answered by that.
+0. **The build order of good players** as a computer player of its own beside ours: it is there since the evening of 27 December, as a choice in the room. How it does
+   and what comes next: [concept.md](concept.md). Before anything below; much of it may be answered by that.
 
 1. **Gold for normal.** `gold_soon=1,gold_mines=150`: the first gold mine and smelter are begun as soon as the first barracks is, and three mines
    for two smelters. 9 soldiers more of level 2 at the same number in all (12 matches). Its test is too strict as it is (mine and

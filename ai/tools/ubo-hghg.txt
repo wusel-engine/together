@@ -1,0 +1,2 @@
+# For WUSEL_NUMBERS: the whole balance UBO 4.0.6. (230: UBO-Test 4.0.7, 0: the original's)
+balance 124

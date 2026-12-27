@@ -19,7 +19,7 @@ Which computer player is the default is still open: "as in the original" has bee
 | Never build into the land of an allied computer player, better keep a distance | open |
 | Medics go with the groups | open |
 | Look at normal, too, not only at hard | half of the measurements |
-| Test with the balance UBO as well as with Vanilla | open, never measured |
+| Test with the balance UBO as well as with Vanilla | first numbers of 27 December, hard against hard, 32 players on four random maps after 60 minutes of peace: UBO 125 to 130 soldiers, 43 to 48 of them of level 3; Vanilla 111 to 114, 29 to 33 of level 3 |
 | At least three maps for each size | in `tools/series.py` |
 
 Pictures of whole towns from above helped them most when judging: `tools/towns.py`.

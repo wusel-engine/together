@@ -7,7 +7,11 @@ What was measured until 27 December 2026, how to measure it again, and what is o
 - [next.md](next.md): the open points in order
 - [wishes.md](wishes.md): what the founders and testers want, and what of it is in
 - [build-orders.md](build-orders.md): what good players build in which order, beside what ours do
-- `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings. They need bash (Git Bash on Windows) and Python 3.
+- [concept.md](concept.md): a computer player that builds by such an order: how it works, the numbers so far, what comes next
+- [mines.md](mines.md): how mines dig, how much ore there is, two gold mines at one vein
+- [settlers.md](settlers.md): how many people each building needs
+- `plans/`: the orders as files the engine plays; `make.py` there writes them
+- `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings, `plan.sh` plays a plan against ours, `army.py` prints the soldiers. They need bash (Git Bash on Windows) and Python 3.
 
 ## Aims
 
