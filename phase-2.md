@@ -56,6 +56,12 @@ Stand 27. Dezember 2026, 15:15 Uhr. Auf Deutsch, weil die Gründer danach entsch
 
 Fehler in I bis IV werden währenddessen weiter behoben, vom Maintainer. Er ändert Menüs, Oberfläche und Computergegner von IV sonst nicht mehr.
 
+## So läuft eine Runde
+
+**Eine Sache auswählen → ändern → starten → du schaust → Ja, Anders oder Weg → aufschreiben → die nächste.**
+Dein Claude startet Wusel dafür auf deinem PC (`./try.sh`), mit eigenen Einstellungen, damit deine Spielstände unberührt bleiben. Er schlägt auch selbst Dinge vor, die sinnvoll sind; du bewertest sie.
+Fertige Sachen gehen gesammelt als Pull Request an den Maintainer, und die Runde läuft in der Zwischenzeit weiter.
+
 ## Das Zurücksetzen (Schritt 8)
 
 Mit der neuen Oberfläche beginnt jeder einmal von vorn: alle Einstellungen, Tasten und Profile, auch die Fragen vom ersten Start. Es bleiben das Konto, Karten, **Spielstände, Aufzeichnungen und der Fortschritt der Kampagnen**:

@@ -55,6 +55,20 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 [phase-2.md](phase-2.md) is the founders' plan from 27 December on (in German, for they decide by it): Settlers IV as the reference, what is whose, in which order. It counts wherever an older text
 says something else. With it: [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (everything beyond the original is off until a founder says yes; go through part 3 with your person, one group after the other), and the folder `ai/` about the computer players (it comes on 27 December, before 16:00).
 
+### With a founder beside you: change, start, look, next
+
+Phase 2 goes in small steps, and the founder judges each one on their own screen:
+
+1. **Choose one thing**: a page, a window, a group of options. Say in two sentences what is there now, what the History Edition does, and what you suggest. If you see
+   something sensible that nobody has named, suggest it, too. A new or rebuilt page: show a picture first.
+2. **Change it**, small enough to be judged in a minute.
+3. **Start it**: `./try.sh` builds and opens Wusel with the state phase 2 begins with, in a folder of its own. `./try.sh shot …` makes the pictures before and after.
+4. **The founder looks and says**: yes, different, merge it with something, experimental, or away. Different: back to 2. Unclear: backlog.
+5. **Write it down at once**: the last column of [ui/options-iv.md](ui/options-iv.md), or a line in [phase-2.md](phase-2.md), as a commit or by the line to the maintainer.
+6. **Next.** Several finished things of one place make one pull request with their pictures. Begin with the next one without waiting for it to be taken in.
+
+The first build takes long, later ones a minute or two. Keep the program closed while it builds (Windows cannot replace a running one).
+
 ## The round
 
 1. `./news.sh 0` shows what is new.
