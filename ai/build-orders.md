@@ -31,4 +31,7 @@ enough houses under way that some carriers are free.
 4. **Blocks with short ways**: food and mana as one group of buildings, then industry as one group. How long the ways are in our towns was never measured.
 5. **Two storages at the barracks**, for gold and for weapons.
 
-Not known yet: which minute each step should be reached in, which goods and which map it is meant for, and how the end of step 8 goes on.
+**The founders' word on it** (27 December): build it exactly in this order first and look what it brings; each step as soon as it is possible, not at a fixed
+minute. Mines may come earlier than in the list where that pays. Always check for a lack of settlers.
+
+Not known yet: which goods and which map it is meant for, and how the end of step 8 goes on.
