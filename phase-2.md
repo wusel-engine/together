@@ -23,6 +23,8 @@ Stand 27. Dezember 2026, 15 Uhr. Auf Deutsch, weil die Gründer danach entscheid
 - **Offen:** Ob Farmen auch in „Modern“ die optimierten Bereiche bekommen, und welche der drei modernen Vorgaben für neue Spieler ausgewählt ist (Vorschlag: „Modern“).
 - Beim Setzen eines Gebäudes ist sein Arbeitsbereich nicht zu sehen.
 - **Kartenvorgaben** stehen getrennt davon: zuerst nur Friedenszeit und Plätze auf Fähren (15 oder 30), weitere später.
+- **Friedenszeit:** ein Menü mit drei Zeiten: Frieden, Saboteure, Diebe. Voreingestellt sind 60 Minuten für alle; solange niemand die beiden anderen ändert, folgen sie der ersten. Dazu eine klare Friedensgrenze.
+  Offen bis zum Entwurf: welche Achse, was mit dem geschieht, der sie übertritt, und ob Türme bis dahin Land dahinter nehmen.
 - **Computergegner:** „Original“ mit 2 Stufen, das ist der Standard, und „Modern“ mit 3 Stufen. Sonst nichts.
 
 ## Die Schritte
