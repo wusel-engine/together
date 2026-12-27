@@ -19,6 +19,10 @@
      "count": 1
     },
     {
+     "what": "stonecutter",
+     "count": 2
+    },
+    {
      "what": "woodcutter",
      "count": 4
     },
@@ -32,7 +36,7 @@
     },
     {
      "what": "stonecutter",
-     "count": 2
+     "count": 4
     }
    ]
   },
@@ -45,16 +49,16 @@
      "count": 8
     },
     {
+     "what": "stonecutter",
+     "count": 6
+    },
+    {
      "what": "forester",
      "count": 4
     },
     {
      "what": "sawmill",
      "count": 3
-    },
-    {
-     "what": "stonecutter",
-     "count": 4
     },
     {
      "what": "hunter",
@@ -221,6 +225,10 @@
     {
      "what": "gold-smelter",
      "count": 8
+    },
+    {
+     "what": "barracks",
+     "count": 2
     }
    ]
   },
@@ -251,6 +259,10 @@
     {
      "what": "gold-smelter",
      "count": 10
+    },
+    {
+     "what": "barracks",
+     "count": 3
     },
     {
      "what": "coal-mine",

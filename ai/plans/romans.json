@@ -19,6 +19,10 @@
      "count": 1
     },
     {
+     "what": "stonecutter",
+     "count": 2
+    },
+    {
      "what": "woodcutter",
      "count": 4
     },
@@ -32,7 +36,7 @@
     },
     {
      "what": "stonecutter",
-     "count": 2
+     "count": 4
     }
    ]
   },
@@ -45,16 +49,16 @@
      "count": 8
     },
     {
+     "what": "stonecutter",
+     "count": 6
+    },
+    {
      "what": "forester",
      "count": 4
     },
     {
      "what": "sawmill",
      "count": 3
-    },
-    {
-     "what": "stonecutter",
-     "count": 4
     }
    ]
   },
@@ -108,7 +112,11 @@
     },
     {
      "what": "fisher",
-     "count": 2
+     "count": 4
+    },
+    {
+     "what": "hunter",
+     "count": 1
     },
     {
      "what": "gold-mine",
@@ -146,7 +154,7 @@
     },
     {
      "what": "gold-mine",
-     "count": 1
+     "count": 2
     },
     {
      "what": "gold-smelter",
@@ -174,11 +182,11 @@
     },
     {
      "what": "gold-mine",
-     "count": 2
+     "count": 3
     },
     {
      "what": "gold-smelter",
-     "count": 2
+     "count": 3
     }
    ]
   },
@@ -213,10 +221,6 @@
      "count": 6
     },
     {
-     "what": "well",
-     "count": 2
-    },
-    {
      "what": "mill",
      "count": 2
     },
@@ -225,12 +229,20 @@
      "count": 4
     },
     {
+     "what": "fisher",
+     "count": 6
+    },
+    {
+     "what": "hunter",
+     "count": 2
+    },
+    {
      "what": "ranch",
      "count": 2
     },
     {
-     "what": "fisher",
-     "count": 3
+     "what": "well",
+     "count": 2
     }
    ]
   },
@@ -256,11 +268,11 @@
     },
     {
      "what": "gold-mine",
-     "count": 3
+     "count": 5
     },
     {
      "what": "gold-smelter",
-     "count": 4
+     "count": 5
     },
     {
      "what": "coal-mine",
@@ -280,11 +292,15 @@
     },
     {
      "what": "gold-mine",
-     "count": 4
+     "count": 6
     },
     {
      "what": "gold-smelter",
-     "count": 6
+     "count": 7
+    },
+    {
+     "what": "barracks",
+     "count": 2
     }
    ]
   },
@@ -313,10 +329,6 @@
      "count": 9
     },
     {
-     "what": "well",
-     "count": 4
-    },
-    {
      "what": "mill",
      "count": 3
     },
@@ -325,11 +337,19 @@
      "count": 6
     },
     {
+     "what": "fisher",
+     "count": 8
+    },
+    {
      "what": "slaughterhouse",
      "count": 2
     },
     {
      "what": "ranch",
+     "count": 3
+    },
+    {
+     "what": "well",
      "count": 3
     }
    ]
@@ -340,7 +360,7 @@
    "want": [
     {
      "what": "coal-mine",
-     "count": 10
+     "count": 9
     },
     {
      "what": "iron-mine",
@@ -352,19 +372,19 @@
     },
     {
      "what": "weaponsmith",
-     "count": 6
-    },
-    {
-     "what": "gold-mine",
      "count": 5
     },
     {
-     "what": "gold-smelter",
+     "what": "gold-mine",
      "count": 8
     },
     {
+     "what": "gold-smelter",
+     "count": 9
+    },
+    {
      "what": "coal-mine",
-     "count": 12
+     "count": 10
     },
     {
      "what": "iron-mine",
@@ -380,11 +400,15 @@
     },
     {
      "what": "gold-mine",
-     "count": 5
+     "count": 10
     },
     {
      "what": "gold-smelter",
-     "count": 10
+     "count": 12
+    },
+    {
+     "what": "barracks",
+     "count": 3
     }
    ]
   }

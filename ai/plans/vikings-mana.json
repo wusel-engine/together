@@ -237,6 +237,10 @@
     {
      "what": "gold-smelter",
      "count": 7
+    },
+    {
+     "what": "barracks",
+     "count": 2
     }
    ]
   },
@@ -295,6 +299,10 @@
     {
      "what": "gold-smelter",
      "count": 12
+    },
+    {
+     "what": "barracks",
+     "count": 3
     }
    ]
   },

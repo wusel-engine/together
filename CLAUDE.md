@@ -25,9 +25,15 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 1. Look what is there: `git --version`, `gh auth status`, `cargo --version`. If something is missing, tell your person what
    to install and why (README.md), and wait for their yes. On Windows, Rust also needs the "C++ build tools" of
    Visual Studio, and the scripts here run in Git Bash. On Linux: `pkg-config`, `libasound2-dev`, `libudev-dev`.
-   A Windows Server usually has no `winget`: take the installers straight from their makers (Git: gitforwindows.org, `gh`:
-   cli.github.com, Rust: rustup.rs, the C++ build tools: visualstudio.microsoft.com). If you were started before Git was there, start
-   again once in the same folder, so that you find Git Bash.
+   With `winget` (Windows 10 and 11, Windows Server 2025) these install without a question: `Git.Git`, `GitHub.cli`, `Rustlang.Rustup`,
+   `7zip.7zip`, `dscharrer.innoextract`, and `Microsoft.VisualStudio.2022.BuildTools` with
+   `--override "--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"`. An older Windows Server
+   has no `winget`: take the installers straight from their makers (Git: gitforwindows.org, `gh`: cli.github.com, Rust: rustup.rs, the
+   C++ build tools: visualstudio.microsoft.com). If you were started before Git was there, start again once in the same folder, so that
+   you find Git Bash. Windows PowerShell 5.1 loses double quotes inside `bash -lc "…"`: put longer commands into a script file.
+   If `claude` is not found after its installation, its folder is missing in the PATH: in PowerShell
+   `[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path","User") + ";$env:USERPROFILE\.local\bin", "User")`,
+   then a new terminal (or sign in again).
 2. The code, as your own copy, in `engine/`:
 
        gh repo fork wusel-engine/wusel-engine --clone=false
@@ -35,9 +41,13 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
        git -C engine remote add upstream https://github.com/wusel-engine/wusel-engine
        git -C engine fetch upstream wip/together
 
+   There is no GitHub account yet? Begin all the same: `git clone --origin upstream https://github.com/wusel-engine/wusel-engine engine`;
+   your fork becomes `origin` later. (`git clone … .` needs an empty folder, so never the home folder itself.)
+
    Let commits carry the private address GitHub gives everybody, so that your person's own one stays private:
    `git -C engine config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"`, and `user.name` as they like.
 3. The games: ask your person which ones they have and where, and write `games.sh` (the head of `test.sh` says how). They are only read.
+   `CARGO_BUILD_JOBS` and `RUST_TEST_THREADS` belong into `games.sh`, too, if you may not use the whole machine: `test.sh` and `try.sh` read it.
    If you are given them as folders, archives or downloads: each edition into a folder of its own below `games/` here (git leaves it out), then read-only. The task
    "First of all: your games" says how to check them.
    A virtual machine without a graphics card will do: rules, matches of computer players and most tests need only the processor. What

@@ -243,6 +243,10 @@
      "count": 6
     },
     {
+     "what": "barracks",
+     "count": 2
+    },
+    {
      "what": "fisher",
      "count": 5
     }
@@ -275,6 +279,10 @@
     {
      "what": "gold-smelter",
      "count": 9
+    },
+    {
+     "what": "barracks",
+     "count": 3
     },
     {
      "what": "coal-mine",
