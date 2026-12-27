@@ -6,6 +6,7 @@ Stand 27. Dezember 2026, 15 Uhr. Auf Deutsch, weil die Gründer danach entscheid
 
 1. **IV zuerst.** Hauptmenü und Spiel sehen aus und laufen wie in der History Edition (HE), dazu das neue Speichermenü.
 2. **Darauf die Oberfläche von Settlers United in HD.** Bilder des HD-Patches kommen immer aus der Installation des Spielers, nie in unsere Dateien.
+   Original und HD sind **eine** Oberfläche: dieselben Plätze und Größen, nur die Auflösung der Bilder ist anders. Mit HD-Patch zeigt sie dessen Bilder, ohne ihn die des Originals.
 3. **Wenige Optionen.** In der Partie nur, was wirklich wichtig ist. Jede weitere braucht eine Begründung.
 4. **I bis III danach** nach demselben Muster, jedes Spiel mit seiner eigenen Oberfläche. Das Handy kommt zum Schluss: gleicher Ablauf, für den Finger gebaut.
 
@@ -25,6 +26,7 @@ Stand 27. Dezember 2026, 15 Uhr. Auf Deutsch, weil die Gründer danach entscheid
 - **Kartenvorgaben** stehen getrennt davon: zuerst nur Friedenszeit und Plätze auf Fähren (15 oder 30), weitere später.
 - **Friedenszeit:** ein Menü mit drei Zeiten: Frieden, Saboteure, Diebe. Voreingestellt sind 60 Minuten für alle; solange niemand die beiden anderen ändert, folgen sie der ersten. Dazu eine klare Friedensgrenze.
   Offen bis zum Entwurf: welche Achse, was mit dem geschieht, der sie übertritt, und ob Türme bis dahin Land dahinter nehmen.
+- **Grafik gehört nicht zu den Vorgaben.** Sie wird an einer Stelle eingestellt: Original oder HD, Schärfe (aus, normal, maximal), Bilder pro Sekunde, Größe der Oberfläche.
 - **Computergegner:** „Original“ mit 2 Stufen, das ist der Standard, und „Modern“ mit 3 Stufen. Sonst nichts.
 
 ## Die Schritte

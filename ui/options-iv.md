@@ -1,7 +1,9 @@
 # Die Optionen von Siedler IV: ein Vorschlag für jede
 
-167 Optionen gelten heute für IV (rund 300 sind es mit I bis III). Vorschlag: **17 bleiben sichtbar**, 32 kommen mit der Vorgabe, 31 stehen nur bei den Experten, 76 verlieren ihren Schalter, und 11 entscheiden sich
+167 Optionen gelten heute für IV (rund 300 sind es mit I bis III). Vorschlag: **20 bleiben sichtbar**, 29 kommen mit der Vorgabe, 31 stehen nur bei den Experten, 76 verlieren ihren Schalter, und 11 entscheiden sich
 an den Entwürfen. Dazu kommen Sprache, Bildschirm, Lautstärken, Tasten, Konto und Updates, die jedes Spiel hat.
+
+**Grafik gehört nicht zu den Vorgaben.** Sie hat eine eigene kurze Seite mit vier Zeilen: Bilder, Schärfe, Bilder pro Sekunde, Größe der Oberfläche. Wer eine Vorgabe wählt, behält seine Grafik.
 
 Entschieden wird Ort für Ort: erst die Einstellungen, dann die Partie, dann der Rest. In die letzte Spalte kommt ein „ja“ oder was sonst gelten soll.
 Niemand verliert etwas: Was keinen Schalter mehr hat, lässt sich weiter in der Datei der Einstellungen ändern.
@@ -10,11 +12,14 @@ Niemand verliert etwas: Was keinen Schalter mehr hat, lässt sich weiter in der 
 
 | Option | Wo | Warum | Entscheidung |
 |---|---|---|---|
-| Bilder pro Sekunde (`frame_limit`) | Einstellungen | Laptop und Handy: Akku und Lüfter | |
-| HD-Grafik (`hd_graphics`) | Einstellungen | der HD-Patch, den die meisten kennen | |
+| HD-Grafik (`hd_graphics`) | Grafik | „Bilder: Original oder HD“, HD nur mit HD-Patch | |
+| HD-Boden (`hd_ground`) | Grafik | geht in „Bilder“ auf | |
+| Schärfe (`sharpen`) | Grafik | „Schärfe: aus, normal, maximal“ statt fünf Stufen | |
+| Weiche Bilder (`soft_pictures`) | Grafik | geht in „Schärfe“ auf | |
+| Bilder pro Sekunde (`frame_limit`) | Grafik | „Bilder pro Sekunde“: für Laptop und Handy | |
+| Größe der Bedienoberfläche (`panel_size`) | Grafik | „Größe der Oberfläche“: jeder Bildschirm ist anders | |
 | Tasten und Knöpfe (`keys`) | Einstellungen | Tastenbelegung wählen: Original oder unsere | |
 | Zeit und Bildrate (`clock`) | Einstellungen | Zeit und Bildrate, von Spielern gewünscht | |
-| Größe der Bedienoberfläche (`panel_size`) | Einstellungen | wie die Auflösung: jeder Bildschirm ist anders | |
 | Vor dem Abriss fragen (`ask_crush`) | Einstellungen | schützt vor einem teuren Fehlklick | |
 | Spielgeschwindigkeit (`game_speed`) | Einstellungen | steht dort auch in der HE | |
 | Farben für Freund und Feind (`relation_colours`) | Einstellungen | für alle, die Farben schlecht unterscheiden | |
@@ -35,9 +40,6 @@ In „Original“ aus, in den drei modernen Vorgaben so wie hier. Kein eigener S
 | Option | Modern | Dazu | Entscheidung |
 |---|---|---|---|
 | Vollbild-Taste (`fullscreen_key`) | an | F11, wie heute | |
-| HD-Boden (`hd_ground`) | an | nur mit HD-Patch | |
-| Weiche Bilder (`soft_pictures`) | an |  | |
-| Schärfe (`sharpen`) | wie heute |  | |
 | Gebäude wiederholt setzen (`repeat_build`) | wie heute |  | |
 | Mehrere Häuser zugleich (`many_houses`) | an |  | |
 | Befehle zurücknehmen (`take_back`) | an |  | |
