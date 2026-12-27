@@ -33,6 +33,8 @@ Stand 27. Dezember 2026, 15:15 Uhr. Auf Deutsch, weil die Gründer danach entsch
 
 ## Was schon feststeht
 
+- **Hauptmenü** wie in der HE, mit einer Änderung: Die Kampagnen sind unter einem Knopf „Kampagnen“ gesammelt, mit einem eigenen Untermenü.
+- **Das behalten wir von heute:** die Spalten neben der Leiste (Ausbildung, Lazarett, Lager, Gruppen, Zauber), die mit ihrer Seite aufgehen und offen bleiben, und das Buch mit der Hilfe.
 - **Speichern** sieht aus wie in der HE, auch der Knopf „Speichern“ steht dort, wo er in der HE steht. Neu sind nur ein Ordner pro Karte und die größere Breite.
 - **Chat** wie im Original, allein und mit anderen: Enter öffnet ihn immer, und Enter sendet ab. Dazu kommen der Hintergrund des HD-Patches und der Teamchat, sonst nichts.
   Meldungen und Warnungen stehen im selben Chat wie im Original. Ein Filter kommt später.

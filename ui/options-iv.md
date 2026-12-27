@@ -8,8 +8,8 @@ Entschieden wird Schritt für Schritt, eine Gruppe aus Teil 3 nach der anderen. 
 - **experimentell:** steht auf einer eigenen Seite bei den Experten, überall aus
 - **weg:** abgeschaltet und nirgends zu sehen, steht im Backlog. Der Code bleibt, damit es später zurückkommen kann.
 
-Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 25 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und **122 brauchen eine Antwort**.
-Mein Vorschlag dafür: 18 rein, 13 zusammenführen, 33 experimentell, 58 weg.
+Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 26 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und **121 brauchen eine Antwort**.
+Mein Vorschlag dafür: 18 rein, 13 zusammenführen, 33 experimentell, 57 weg.
 Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spiel hat.
 
 ## 1. Die Grundausstattung
@@ -33,6 +33,7 @@ Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spie
 | Spielziel (`goal`) | Partie | Spielziel, steht auch in der HE |
 | Zeit bis zum Ziel (`goal_time`) | Partie | gehört zum Spielziel |
 | Cheats (`cheats`) | Partie | allein: jederzeit in der Partie einschaltbar, ab dann gilt sie für immer als ercheatet. Mit anderen vorerst nicht. Keine Zeile vor der Partie |
+| Spalten neben der Leiste (`side_columns`) | Oberfläche | bleibt: Ausbildung, Lazarett, Lager, Gruppen, Zauber und Zierbauten öffnen sich neben der Leiste von selbst mit ihrer Seite und bleiben offen, bis man sie schließt |
 | Breite Seite für Spielstände (`save_page`) | Speichern | das Menü der HE, nur breiter; „Speichern“ steht dort, wo es in der HE steht |
 | Spielstände nach Karten (`save_folders`) | Speichern | ein Ordner pro Karte |
 | Fertiger Name für Spielstände (`save_name`) | Speichern | der Name ist schon eingetragen |
@@ -84,7 +85,6 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Option | Vorschlag | Entscheidung |
 |---|---|---|
 | Moderne Seitenleiste (`modern_panel`) | weg, sobald die Oberfläche von Settlers United in HD da ist | |
-| Spalten neben der Leiste (`side_columns`) | weg | |
 | Erklärungen in einem Kasten (`explain_beside`) | weg: Erklärung am Zeiger wie in der HE | |
 | Namen im Baumenü (`menu_names`) | zusammenführen mit der Erklärung am Zeiger | |
 | Fehlende Waren rot (`missing_goods`) | zusammenführen mit der Erklärung am Zeiger | |
@@ -92,7 +92,7 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Wie gut ein Betrieb arbeitet (`workshop_reasons`) | zusammenführen: im Fenster des Gebäudes | |
 | Einzelheiten zu Schiffen und Maschinen (`vehicle_details`) | zusammenführen: im Fenster des Gebäudes | |
 | Liste der Handelsziele (`destination_list`) | experimentell | |
-| Hilfe während der Partie (`help_button`) | rein: F1 | |
+| Hilfe während der Partie (`help_button`) | rein: das Buch mit der Hilfe, F1 | |
 | Hilfe beim Halten einer Taste (`held_help`) | experimentell | |
 | Fenster für Lektionen (`lesson_window`) | rein, nur im Tutorial | |
 | Warenketten während der Partie (`chains_button`) | zusammenführen mit der Hilfe | |
