@@ -53,7 +53,7 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 ## Where we are
 
 [phase-2.md](phase-2.md) is the founders' plan from 27 December on (in German, for they decide by it): Settlers IV as the reference, what is whose, in which order. It counts wherever an older text
-says something else. With it: [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (everything beyond the original is off until a founder says yes; go through part 3 with your person, one group after the other), and the folder `ai/` about the computer players (it comes on 27 December, before 16:00).
+says something else. With it: [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (everything beyond the original is off until a founder says yes; go through part 3 with your person, one group after the other), and [ai/](ai/README.md) about the computer players: what was measured, how to measure, what is open.
 
 ### With a founder beside you: change, start, look, next
 
