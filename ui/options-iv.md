@@ -9,7 +9,7 @@ Entschieden wird Schritt für Schritt, eine Gruppe aus Teil 3 nach der anderen. 
 - **weg:** abgeschaltet und nirgends zu sehen, steht im Backlog. Der Code bleibt, damit es später zurückkommen kann.
 
 Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 25 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und **122 brauchen eine Antwort**.
-Mein Vorschlag dafür: 17 rein, 13 zusammenführen, 33 experimentell, 59 weg.
+Mein Vorschlag dafür: 18 rein, 13 zusammenführen, 33 experimentell, 58 weg.
 Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spiel hat.
 
 ## 1. Die Grundausstattung
@@ -32,7 +32,7 @@ Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spie
 | Waren zu Beginn (`usual_goods`) | Partie | Startwaren, steht auch in der HE |
 | Spielziel (`goal`) | Partie | Spielziel, steht auch in der HE |
 | Zeit bis zum Ziel (`goal_time`) | Partie | gehört zum Spielziel |
-| Cheats (`cheats`) | Partie | an oder aus für alle, muss jeder sehen |
+| Cheats (`cheats`) | Partie | allein: jederzeit in der Partie einschaltbar, ab dann gilt sie für immer als ercheatet. Mit anderen vorerst nicht. Keine Zeile vor der Partie |
 | Breite Seite für Spielstände (`save_page`) | Speichern | das Menü der HE, nur breiter; „Speichern“ steht dort, wo es in der HE steht |
 | Spielstände nach Karten (`save_folders`) | Speichern | ein Ordner pro Karte |
 | Fertiger Name für Spielstände (`save_name`) | Speichern | der Name ist schon eingetragen |
@@ -128,7 +128,7 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Farben für Freund und Feind (`relation_colours`) | experimentell: für alle, die Farben schlecht unterscheiden | |
 | Spielernummern (`player_numbers`) | experimentell, aus demselben Grund | |
 | Steine im Nebel sichtbar (`stones_in_fog`) | weg | |
-| Landschaft (`ground_set`) | weg | |
+| Landschaft (`ground_set`) | weg: die Landschaft, die in der Karte steht. Auch die Frage danach beim ersten Start entfällt | |
 | Bilder der Völker (`look_tribes`) | weg, kommt mit den Gästen aus anderen Spielen | |
 | Grafik mit einer Taste wechseln (`look_switch`) | weg | |
 | Beim Ziehen bewegt sich das Land (`drag_land`) | weg | |
@@ -196,7 +196,7 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Filme von Wiederholungen (`replay_film`) | weg | |
 | Nach dem Ende (`after_match`) | weg | |
 | Beim Verlassen nach dem Speichern fragen (`leave_asks`) | rein: eine Frage vor dem Verlassen | |
-| Vor dem Cheaten fragen (`cheats_ask`) | weg | |
+| Vor dem Cheaten fragen (`cheats_ask`) | rein: eine Frage beim ersten Mal, denn danach ist die Partie ercheatet | |
 | Kooperative Kampagne (`coop_campaign`) | experimentell | |
 | Karteneditor: linke Taste wählt aus (`editor_mouse`) | rein, nur im Karteneditor | |
 
