@@ -1,3 +1,4 @@
 {
-  "enableArtifact": false
+  "enableArtifact": false,
+  "disableClaudeAiConnectors": true
 }

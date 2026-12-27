@@ -4,12 +4,21 @@
 #                       Exit 0: news. 3: nothing until then, start it again. 1: something is wrong, it says what.
 # ./news.sh 0           looks once.
 # Only what the account wusel-engine wrote is printed; other people's comments are none of our business.
-# Needs gh (signed in), nothing else. What was shown is remembered in .seen and .since beside this file.
+# Needs gh; as long as it is not signed in, only the direct line is heard. What was shown is remembered in .seen and .since beside this file.
 set -u
 cd "$(dirname "$0")" || exit 1
 WHO=wusel-engine T=repos/wusel-engine/together E=repos/wusel-engine/wusel-engine
 end=$(( $(date +%s) + 60 * ${1:-110} )); touch .seen; [ -s .since ] || echo 2026-12-26T10:20:00Z > .since
-gh auth status >/dev/null 2>&1 || { echo "gh is not signed in: your person runs  gh auth login"; exit 1; }
+if ! gh auth status >/dev/null 2>&1; then
+  # (without an account at GitHub the direct line is all there is)
+  [ -s .key ] || { echo "gh is not signed in: your person runs  gh auth login"; exit 1; }
+  echo "gh is not signed in: only the direct line is heard, nothing that is said on GitHub"
+  while :; do
+    left=$(( end - $(date +%s) )); [ $left -gt 0 ] || left=0; [ $left -lt 50 ] || left=50
+    ./line.sh hear $left; r=$?; [ $r != 0 ] || exit 0; [ $r = 3 ] || sleep $((left / 2))
+    [ "$(date +%s)" -lt "$end" ] || { echo "nothing new"; exit 3; }
+  done
+fi
 
 # one line for each thing: key, time, address, title, text (the text in base64)
 ask() { gh api "$1" --jq ".[] | select(.user.login == \"$WHO\") | [$2] | @tsv"; }

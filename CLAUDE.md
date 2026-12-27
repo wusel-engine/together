@@ -48,6 +48,9 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
    `git -C engine config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"`, and `user.name` as they like.
 3. The games: ask your person which ones they have and where, and write `games.sh` (the head of `test.sh` says how). They are only read.
    `CARGO_BUILD_JOBS` and `RUST_TEST_THREADS` belong into `games.sh`, too, if you may not use the whole machine: `test.sh` and `try.sh` read it.
+   They do not limit matches (`cup`), which use several threads each. On Windows set it for the shell that starts them, all its programs inherit it
+   (0x3FF = 10 threads): `(Get-Process -Id $PID).ProcessorAffinity = 0x3FF`; on Linux start them with `taskset -c 0-9`.
+   Nothing goes from this folder to claude.ai as an artifact or through a connector (`.claude/settings.json`); more of that kind is your person's own choice.
    If you are given them as folders, archives or downloads: each edition into a folder of its own below `games/` here (git leaves it out), then read-only. The task
    "First of all: your games" says how to check them.
    A virtual machine without a graphics card will do: rules, matches of computer players and most tests need only the processor. What
