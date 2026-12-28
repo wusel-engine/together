@@ -10,17 +10,17 @@ Roman in 15 of 16, with peace of 30 or 60 minutes and many or middle goods.
 
 ## Now
 
-1. **The hard Roman builds by the small plan by itself**, without a choice in the room. The founders play against it, then the numbers go on.
+1. Done with 0.5.4882: the hard Roman builds by the small plan by itself.
 2. **The bottleneck, one at a time** ([bottleneck.md](bottleneck.md)). Being measured: fewer towers and houses in the first ten minutes (56 carriers have nothing to do at minute 10), and more houses later (only 8 are free at minute 90).
 3. **A storage beside the barracks** (founder, 28 December): good players do it like that: gold smelters, then a storage that keeps gold and weapons, then the barracks right beside it, and the barracks
-   close together. The computer player builds no storage yet and does not tell one what to keep (`Command::SetStorageAccept`).
+   close together. Built, comes with the version after 0.5.4882: as soon as 14 boards and 14 stones can be spared, before the barracks, for gold and weapons only.
 4. **It could build more than it does**, at the start and in between: with boards and stones to spare the next stage should begin earlier. Fishers come late, not many at the start.
 5. **Border guards in groups** (backlog 24), and never into the land of an allied computer player.
 
 ## After that
 
-6. Plans for Vikings, Mayans and Trojans. Vikings plant more wood; their priests make iron.
-7. Few goods at the start: a plan of its own, if the small one is not enough.
+6. Plans for Vikings, Mayans and Trojans (founder, 28 December: only when the Roman one is stable). Vikings plant more wood; their priests make iron.
+7. Few goods at the start: they get going with the version after 0.5.4882; a plan of its own, if that is not enough.
 8. War: attack and defence with the soldiers they have now. Medics go with the groups.
 9. Normal: gold earlier (`gold_soon=1,gold_mines=150`: 9 more of level 2 in 12 matches).
 10. Paths in the forester's wood (backlog 21), ships and trade (25).
