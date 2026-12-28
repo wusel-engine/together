@@ -20,10 +20,10 @@ Stand 27. Dezember 2026, 15:15 Uhr. Auf Deutsch, weil die Gründer danach entsch
 | Fehler behoben | nein | ja | ja | ja |
 | Transport+, Baustellen fordern richtig an | nein | ja | ja | ja |
 | Siedlerlimit | wie die HE | keins | keins | keins |
-| Arbeitsbereich neuer Gebäude | am Eingang | am Eingang | am Eingang, bei Farmen und Imkern auf Ertrag optimiert wie in UBO | wie UBO |
+| Arbeitsbereich neuer Gebäude | am Eingang | am Eingang, bei Farmen und Imkern dort, wo er am meisten bringt | wie Modern | wie Modern |
 | Markierung | | Standard, immer in Kampagnen | | experimentell |
 
-- **Offen:** Ob Farmen auch in „Modern“ die optimierten Bereiche bekommen, und welche der drei modernen Vorgaben für neue Spieler ausgewählt ist (Vorschlag: „Modern“).
+- **Entschieden (27.12.), seit 0.5.4869:** Farmen und Imker bekommen auch in „Modern“ den Bereich mit dem besten Ertrag (`farm_areas`, eigene Messung: Sonnenblumen +17 %, Honig +7 %, bei Getreide und Agaven ist der Eingang schon der beste Platz). Wer neu installiert, beginnt mit „UBO“; wer schon Einstellungen hat, behält sie.
 - **UBO** und **UBO-Test** sind „Modern“ mit den Regeln und der Balance von UBO.
 - Beim Setzen eines Gebäudes ist sein Arbeitsbereich nicht zu sehen.
 - **Kartenvorgaben** stehen getrennt davon: zuerst nur Friedenszeit und Plätze auf Fähren (15 oder 30), weitere später.

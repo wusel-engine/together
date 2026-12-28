@@ -118,6 +118,7 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Zoom zum Mauszeiger (`zoom_to_pointer`) | zusammenführen mit dem Zoom | |
 | Arbeitsbereich (`work_area`) | weg: wie in der HE, nur beim Verlegen zu sehen | |
 | Arbeitsbereiche bei der Arbeit (`near_work`) | weg: der Bereich liegt am Eingang | |
+| Arbeitsbereiche für Farmen (`farm_areas`) | rein, neu seit 0.5.4869 | rein: in „Modern“ und UBO an |
 | Vorschau von Gebäuden (`placement_preview`) | weg: beim Setzen kein Arbeitsbereich | |
 | Farben der Bauplätze (`place_colours`) | weg | |
 | Schilder über Häusern (`house_signs`) | weg | |
