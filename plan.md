@@ -1,6 +1,6 @@
 # Der Plan
 
-Stand 28. Dezember 2026, 15 Uhr. Diese Seite sagt, was drankommt, wer es macht und wo es steht. Die Liste mit den Nummern: [backlog.md](backlog.md).
+Stand 28. Dezember 2026, 23 Uhr. Diese Seite sagt, was drankommt, wer es macht und wo es steht. Die Liste mit den Nummern: [backlog.md](backlog.md).
 
 ## Die Themen, das oberste zuerst
 
@@ -8,11 +8,11 @@ Stand 28. Dezember 2026, 15 Uhr. Diese Seite sagt, was drankommt, wer es macht u
 |---|---|---|---|---|---|
 | 0 | **Installation und erster Start** | jeder in fünf Minuten spielt, ohne zu fragen | nach dem Katalog der Oberfläche (30): Online-Setup in ein eigenes Repository (18) | Gründer mit Claude | [#12](https://github.com/wusel-engine/together/issues/12) |
 | 1 | **Siedler IV wie das Original:** Menüs und Oberfläche | Hauptmenü und Spiel aussehen und laufen wie in der History Edition | zuerst der Katalog aller Bausteine ([ui/catalog.md](ui/catalog.md)), dann die Liste [ui/next.md](ui/next.md) | Gründer mit Claude | [phase-2.md](phase-2.md), [#9](https://github.com/wusel-engine/together/issues/9), [#7](https://github.com/wusel-engine/together/issues/7) |
-| 2 | **Übersicht im Spiel** | man am Haus sieht, was es bringt und was unterwegs ist | fertig mit 0.5.4882, jetzt bitte ausprobieren | Maintainer | |
-| 3 | **Computergegner, nur das Wichtigste** | 200 Soldaten nach 60 Minuten beim schweren Römer | er baut von selbst nach dem kleinen Plan (seit 0.5.4882); danach Angriff mit einer Armee, wenig Waren, Lager an der Kaserne | Maintainer bis dahin, danach Gründer mit Claude | [ai/](ai/README.md), [#10](https://github.com/wusel-engine/together/issues/10) |
+| 2 | **Übersicht im Spiel** | man am Haus sieht, was es bringt und was unterwegs ist | fertig, jetzt bitte ausprobieren | Maintainer | |
+| 3 | **Computergegner, nur das Wichtigste** | 200 Soldaten nach 60 Minuten beim schweren Römer | übergeben mit 0.5.4890: er baut von selbst nach dem kleinen Plan; danach Angriff mit einer Armee, wenig Waren, Lager an der Kaserne | Maintainer bis dahin, danach Gründer mit Claude | [ai/](ai/README.md), [#10](https://github.com/wusel-engine/together/issues/10) |
 | 4 | **Karteneditor, nur das Wichtigste** | man eine Karte bauen und spielen kann, ohne etwas nachzulesen | „links nur auswählen“ und Regeln für Türme sind drin; einmal ausprobieren und sagen, was stört | Kleines der Maintainer, ein großer Umbau ist ein Projekt | |
 | 5 | **Technik und Profil** | siehe unten | Profil: Entwurf als Bild | Maintainer | |
-| 6 | **Fehler in I bis III** | die bekannten behoben sind | faire Kämpfe in III und Stein der Baustelle: gebaut, nach 0.5.4882; dann der erste Gegner in I (15) | Kleines der Maintainer, je Spiel ein Projekt | |
+| 6 | **Fehler in I bis III** | die bekannten behoben sind | Vorlesen in III, Welt-Kampagne in II und F7 sind drin (0.5.4893); als Nächstes Felder, Wagen und Händler (6) | Kleines der Maintainer, je Spiel ein Projekt | |
 
 **Später:** Ranglisten, Turniere, Werkstatt, Controller, Kampagnen zusammenklicken, alte Karten umwandeln, neue Funktionen für I bis III, 3D.
 
