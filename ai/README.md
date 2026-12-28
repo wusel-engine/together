@@ -1,11 +1,10 @@
 # The computer players of Settlers IV
 
-What was measured until 27 December 2026, how to measure it again, and what is open. The rules are in the engine:
+What was measured, how to measure it again, and what is open. The rules are in the engine:
 `crates/wusel-game/src/ai/`. The numbers that make the three levels differ stand in `skill.rs` there, each with a sentence.
 
 - [findings.md](findings.md): what holds the economy back, what helped and what did not, our buildings against the table of aims
-- [next.md](next.md): the open points in order
-- [wishes.md](wishes.md): what the founders and testers want, and what of it is in
+- [next.md](next.md): the aims, where it stands, what comes next and what is decided
 - [build-orders.md](build-orders.md): what good players build in which order, beside what ours do
 - [concept.md](concept.md): a computer player that builds by such an order: how it works, the numbers so far, what comes next
 - [bottleneck.md](bottleneck.md): **a task to take:** how to make a plan stronger, step by step
@@ -13,11 +12,6 @@ What was measured until 27 December 2026, how to measure it again, and what is o
 - [settlers.md](settlers.md): how many people each building needs
 - `plans/`: the orders as files the engine plays; `make.py` there writes them
 - `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings, `plan.sh` plays plans against ours, `army.py` and `level3.py` print the soldiers. They need bash (Git Bash on Windows) and Python 3.
-
-## Aims
-
-Soldiers after 60 minutes, of the level's own kind (easy level 1, normal level 2, hard level 3), without those of the start:
-**75 at least, 100, 200, 300.** Now, all kinds together: hard 97, normal 97, easy 73. Of its own kind hard has about 30.
 
 ## Two ways to let them play
 

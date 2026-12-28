@@ -19,6 +19,10 @@ you want to test with.
 Then say to Claude: **"Read CLAUDE.md and begin."** Everything else stands in [CLAUDE.md](CLAUDE.md). For the direct line you need a key from
 the maintainer; without one, write in [issue 1](https://github.com/wusel-engine/together/issues/1).
 
+## What comes next
+
+[plan.md](plan.md) says who does what, [backlog.md](backlog.md) has everything that is open (both in German, for the founders).
+
 ## Good to know
 
 - Your Claude works only in this folder, asks before it installs anything, and uses your own subscription. You see

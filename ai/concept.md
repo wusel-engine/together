@@ -1,7 +1,7 @@
 # Concept: a computer player that plays the build orders of good players
 
 27 December 2026. The founders' wish: first exactly the order of good players, each step as soon as it is possible, always a look at the settlers, always
-measured with **UBO HGHG** (UBO's balance, rich mountains, most goods). This is where it stands and what comes next.
+measured with **UBO HGHG** (UBO's balance, rich mountains, most goods). How it works. Where it stands now and what comes next: [next.md](next.md).
 
 ## Most of it is there already
 
@@ -68,24 +68,7 @@ Three things stood in the way, each found by looking at one town minute by minut
   without what lacks a tool nobody makes and, when hardly anything is being built, without what would have nothing to do. So look first whether a town stands still
   (`sites`, `planned`, boards that pile up) before you change any number.
 
-## What to do, in this order
-
-0. **Free ground for fields and trees** (`fields=1` in `skill.rs`, off until it is measured): farms count the free fields around a place, what is built later keeps away from farms and
-   foresters, and the foot of the mountain stays for mines, smelters and smiths. Foresters plant as long as there is room (`plants=1`).
-1. **Towers towards the mountain** from stage 2 on, so that no stage ends without its mine only because the land is not ours yet.
-2. **Settlers before each stage** ([settlers.md](settlers.md)): people its buildings need plus carriers; if there are fewer, homes first.
-3. **Blocks:** the food block close together, the industry close together near the mountain.
-4. **Gold:** two mines at one vein ([mines.md](mines.md)); storages for gold and weapons at the barracks, and that a computer player tells them what to keep.
-5. **Spells of the Vikings:** stone into iron bars, more game for the hunters. Count how often they are cast.
-6. **Then** the mines earlier, other numbers and all the fine tuning. One change at a time, on all four maps, and again with other seeds.
-
-One step is good when it brings more soldiers of level 3 after 60 minutes without losing more in all than it wins. The aims: 100, then 200, then 300.
+## Worth knowing
 
 A match of a good player as a recording (every match is saved as a replay) is worth more than any text: `--replay <file>` shows it, and the numbers minute by minute
 stand on its page of statistics. `cargo run --release -p wusel-engine --example town -- <savegame>` lists what stands where in a savegame, and what was made until when.
-
-## Who does what
-
-- This folder and the plans: whoever works on them, straight in this repository.
-- Changes of the engine (1 to 5): a branch and a pull request, as always, with the numbers before and after in its text.
-- Which computer player becomes the default, and when: the founders.

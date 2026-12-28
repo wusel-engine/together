@@ -65,12 +65,14 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 
 ## Where we are
 
-[phase-2.md](phase-2.md) is the founders' plan from 27 December on (in German, for they decide by it): Settlers IV as the reference, what is whose, in which order. It counts wherever an older text
-says something else. With it: [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (everything beyond the original is off until a founder says yes; go through part 3 with your person, one group after the other), and [ai/](ai/README.md) about the computer players: what was measured, how to measure, what is open.
+**[plan.md](plan.md) comes first** (in German, for the founders decide by it): the themes, who does what, how nobody gets in the other's way. [backlog.md](backlog.md) has everything that is open, with numbers.
+For your person and you that means now: **installation and first start, then menus and interface of Settlers IV.** Everything else is the maintainer's for the time being.
+With it: [phase-2.md](phase-2.md) (menus and interface: the aim and the steps), [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (every option beyond the original, with a proposal that counts unless a founder says otherwise),
+and [ai/](ai/README.md) about the computer players. Where an older text says something else, the plan counts.
 
 ### With a founder beside you: change, start, look, next
 
-Phase 2 goes in small steps, and the founder judges each one on their own screen:
+Menus and interface go in small steps, and the founder judges each one on their own screen:
 
 1. **Choose one thing**: a page, a window, a group of options. Say in two sentences what is there now, what the History Edition does, and what you suggest. If you see
    something sensible that nobody has named, suggest it, too. A new or rebuilt page: show a picture first.
@@ -86,7 +88,7 @@ The first build takes long, later ones a minute or two. Keep the program closed 
 
 1. `./news.sh 0` shows what is new.
 2. Choose a task: open, label `free` (`gh issue list -R wusel-engine/together --label free`), what your person likes best. At the beginning the one about your
-   games (8), then the three projects, which are pinned: main menu (9), the interface of Settlers IV (7), computer players (10). One big
+   games (8), then what the plan gives you: installation, main menu (9), the interface of Settlers IV (7). One big
    task at a time; a task of the sort `test` can run beside it.
 3. Write "I take this" in the issue. Something large (a new page, a new way of playing, a project) begins with its aim and scope in a few
    sentences, and with a sketch or a mock-up where that helps; your person says yes to it before you build. A clear mistake is repaired

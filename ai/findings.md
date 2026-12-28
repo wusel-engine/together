@@ -62,7 +62,7 @@ What a barracks waits for: normal from minute 30 on for a weapon 37 to 62 % of t
 | `late_stone=1` ¹ no stone mine early | hard | 34 | -7.8 ±5.2 | -1.8 | worse |
 | `iron_eats=1` ¹ fish for iron mines | hard | 34 | +9 | -3.1 | more level 1, fewer level 3 |
 
-¹ not in the engine; `next.md` says where the code is. The others are there.
+¹ not in the engine, only on branches of the maintainer: ask on the line. The others are there.
 
 Without effect or worse, so nobody has to try it again: no early mill and bakery (-8), an early toolsmith and more fishers (the food comes before a mine eats
 it, and the iron is missing for weapons), 50 diggers, more homes (+10 at first, -1 in 60 matches). **Turning single numbers

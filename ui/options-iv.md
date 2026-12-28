@@ -1,15 +1,15 @@
 # Die Optionen von Siedler IV
 
-**Die Regel:** Wir fangen wieder bei der History Edition (HE) an. Drin ist nur die Grundausstattung aus Teil 1. Alles, was darüber hinausgeht, ist aus und in keinem Menü zu sehen, bis ein Gründer Ja sagt.
-Entschieden wird Schritt für Schritt, eine Gruppe aus Teil 3 nach der anderen. Mögliche Antworten:
+**Die Regel:** Wir fangen wieder bei der History Edition (HE) an. Drin ist nur die Grundausstattung aus Teil 1. Für alles, was darüber hinausgeht, **gilt seit dem 28. Dezember 2026 der Vorschlag aus Teil 3 als Grundlage**. Ein Gründer kann jede Zeile ändern: Seine Antwort steht dann in der letzten Spalte.
+Umgesetzt wird eine Gruppe nach der anderen, abgeschaltet erst mit dem einmaligen Zurücksetzen. Die Antworten:
 
 - **rein:** kommt fest in „Modern“, ohne eigenen Schalter
 - **zusammenführen:** geht in etwas auf, das es schon gibt
 - **experimentell:** steht auf einer eigenen Seite bei den Experten, überall aus
 - **weg:** abgeschaltet und nirgends zu sehen, steht im Backlog. Der Code bleibt, damit es später zurückkommen kann.
 
-Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 26 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und **121 brauchen eine Antwort**.
-Mein Vorschlag dafür: 18 rein, 13 zusammenführen, 33 experimentell, 57 weg.
+Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 26 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und für **121** steht in Teil 3 ein Vorschlag.
+Der Vorschlag: 18 rein, 13 zusammenführen, 33 experimentell, 57 weg.
 Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spiel hat.
 
 ## 1. Die Grundausstattung
@@ -49,7 +49,7 @@ Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spie
 
 In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich gleichmäßig (`even_sails`), Arbeitsbereich des Lazaretts (`healer_area`), Wenige gleiche Geräusche (`few_equal_sounds`), Ein Hauptmann hilft seiner ganzen Gruppe (`leader_for_all`), Ein Hieb zählt auch bei neuem Befehl (`blow_counts`), Marktplätze senden und empfangen zugleich (`trade_both_ways`), Kleine Fehler behoben (`small_repairs`)
 
-## 3. Braucht ein Ja
+## 3. Alles andere
 
 ### Menü und Einstellungen
 
