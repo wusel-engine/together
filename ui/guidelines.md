@@ -4,7 +4,8 @@ Entwurf vom 27. Dezember 2026, aus dem, was die Gründer geschrieben haben. Er g
 
 **Vorbild**
 1. Maßstab ist Die Siedler IV in der History Edition. Der Geist des Originals bleibt, Anpassungen sind dezent. Was darüber hinausgeht, braucht das Ja eines Gründers.
-2. Ein Menü für alle Spiele: gleiche Größen, gleiche Plätze, gleiche Wörter. Nur das Aussehen wechselt.
+2. Jedes Spiel hat sein eigenes, sinnvolles Hauptmenü und sein eigenes Menü in der Partie (Gründer, 28. Dezember). Wer IV spielt, spielt IV im Stil der History Edition, mit neuen Menüs und besseren Anordnungen,
+   wo das hilft. Am Handy gibt es ein vereinfachtes Hauptmenü. Nur die Auswahl des Spiels ist eine eigene Oberfläche, einfach und klar. Gleiches heißt überall gleich.
 
 **Ruhe**
 

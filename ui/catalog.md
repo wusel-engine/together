@@ -38,10 +38,10 @@ installation of whoever runs it.
 Short, one box each, with the file to open:
 
 - **a new block**: when none of the present ones fits (first look at the catalogue); its content in `Kind`, its looks only through the theme, no colour or size in the code;
-- **a new page**: content only (`Page`, `Body`), never a word about looks; it works in all games at once;
+- **a new page**: content only (`Page`, `Body`), never a word about looks; a game may arrange it in its own way (`Skin::arrange`);
 - **a sign or a picture in the original style**: which file of the game it comes from (`wusel-skin-original/src/art.rs`, `stuff.rs`), how a missing one is put together from the original's own pieces (frame, stone,
   letters), and what is not allowed: tracing or shipping an original picture;
-- **sizes**: those of IV for every game ([guidelines.md](guidelines.md), 2).
+- **sizes**: each game's own, those of IV from the History Edition ([guidelines.md](guidelines.md), 2).
 
 ## Finished when
 
