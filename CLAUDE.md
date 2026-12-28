@@ -25,10 +25,10 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 1. Look what is there: `git --version`, `gh auth status`, `cargo --version`. If something is missing, tell your person what
    to install and why (README.md), and wait for their yes. On Windows, Rust also needs the "C++ build tools" of
    Visual Studio, and the scripts here run in Git Bash. On Linux: `pkg-config`, `libasound2-dev`, `libudev-dev`.
-   With `winget` (Windows 10 and 11, Windows Server 2025) these install without a question: `Git.Git`, `GitHub.cli`, `Rustlang.Rustup`,
+   With `winget` (Windows 10 and 11) these install without a question: `Git.Git`, `GitHub.cli`, `Rustlang.Rustup`,
    `7zip.7zip`, `dscharrer.innoextract`, and `Microsoft.VisualStudio.2022.BuildTools` with
-   `--override "--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"`. An older Windows Server
-   has no `winget`: take the installers straight from their makers (Git: gitforwindows.org, `gh`: cli.github.com, Rust: rustup.rs, the
+   `--override "--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"`. Without
+   `winget`: take the installers straight from their makers (Git: gitforwindows.org, `gh`: cli.github.com, Rust: rustup.rs, the
    C++ build tools: visualstudio.microsoft.com). If you were started before Git was there, start again once in the same folder, so that
    you find Git Bash. Windows PowerShell 5.1 loses double quotes inside `bash -lc "…"`: put longer commands into a script file.
    If `claude` is not found after its installation, its folder is missing in the PATH: in PowerShell
