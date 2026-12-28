@@ -59,6 +59,8 @@ from chance alone, so only the first line is a result:
 | one or three stores for weapons and gold beside the barracks | 107 | 300 |
 | eight stonecutters | 106 | 297 |
 | industry before the second food | 107 | 308 |
+| a stonecutter's successor begun before its rocks are gone (two seeds; 569 instead of 533 stones): in the version after 0.5.4869 | 105 (161) instead of 106 (161) | 305 (371) instead of 301 (373) |
+| the same, and new stonecutters keep away from rocks others work at | 93 (150) | 277 (348) |
 
 More homes bring more soldiers, but not more of level 3. Stores were built and stayed nearly empty: barracks take weapons and gold at once.
 
