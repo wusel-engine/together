@@ -7,7 +7,7 @@ Stand 28. Dezember 2026, mittags. Diese Seite sagt, was drankommt, wer es macht 
 | | Thema | Fertig, wenn | Als Nächstes | Wer | Wo |
 |---|---|---|---|---|---|
 | 0 | **Installation und erster Start** | jeder in fünf Minuten spielt, ohne zu fragen | Online-Setup in ein eigenes Repository (18) | Gründer mit Claude | [#12](https://github.com/wusel-engine/together/issues/12) |
-| 1 | **Siedler IV wie das Original:** Menüs und Oberfläche | Hauptmenü und Spiel aussehen und laufen wie in der History Edition | Entwürfe: Hauptmenü, Menü in der Partie, Seite davor | Gründer mit Claude | [phase-2.md](phase-2.md), [#9](https://github.com/wusel-engine/together/issues/9), [#7](https://github.com/wusel-engine/together/issues/7) |
+| 1 | **Siedler IV wie das Original:** Menüs und Oberfläche | Hauptmenü und Spiel aussehen und laufen wie in der History Edition | zuerst der Katalog aller Bausteine ([ui/catalog.md](ui/catalog.md)), dann die Liste [ui/next.md](ui/next.md) | Gründer mit Claude | [phase-2.md](phase-2.md), [#9](https://github.com/wusel-engine/together/issues/9), [#7](https://github.com/wusel-engine/together/issues/7) |
 | 2 | **Übersicht im Spiel** | man am Haus sieht, was es bringt und was unterwegs ist | Leistung (0.5.4880), Zulauf und Ablauf (28) danach | Maintainer | |
 | 3 | **Computergegner, nur das Wichtigste** | 200 Soldaten nach 60 Minuten beim schweren Römer | er baut von selbst nach dem kleinen Plan, und ihr spielt gegen ihn | Maintainer bis dahin, danach Gründer mit Claude | [ai/](ai/README.md), [#10](https://github.com/wusel-engine/together/issues/10) |
 | 4 | **Karteneditor, nur das Wichtigste** | man eine Karte bauen und spielen kann, ohne etwas nachzulesen | links nur auswählen, Regeln für Türme (2) | Kleines der Maintainer, ein großer Umbau ist ein Projekt | |
@@ -20,7 +20,7 @@ Der neue Editor von heyo | Felix ([#11](https://github.com/wusel-engine/together
 
 ## Wie wir uns nicht in die Quere kommen
 
-- Menüs und Oberfläche von IV ändert nur der Gründer mit seinem Claude. Der Maintainer behebt dort Fehler und sagt vorher Bescheid.
+- **Übergeben am 28. Dezember:** Menüs und Oberfläche von IV ändert ab 0.5.4882 nur der Gründer mit seinem Claude; der Katalog kommt vor der Installation. Der Maintainer behebt dort Fehler und sagt vorher Bescheid.
 - Der Computergegner von IV geht an den Gründer, sobald der schwere Römer nach Plan draußen ist. Bis dahin und bei allem anderen ändert der Maintainer. Wer etwas aus dem Gebiet des anderen braucht, fragt auf der Leitung.
 - Fertiges geht in kleinen Versionen heraus. Pull Requests liest der Maintainer, dann kommen sie in die nächste Version.
 

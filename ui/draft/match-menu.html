@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><title>Menü der Partie: Entwurf</title>
+<!-- A draft to click through. Colours and signs are placeholders, nothing here is from the game. -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#222;color:#eee;font:15px/1.35 "Liberation Sans",Arial,sans-serif}
+#stage{position:relative;width:1024px;height:768px;margin:16px auto;background:linear-gradient(#46743a,#2f5a2b);overflow:hidden}
+.stone{background:#4b5637;border:3px solid #b98f2e;outline:2px solid #3a2a0c;box-shadow:0 4px 18px #0009}
+#panel{position:absolute;left:0;top:0;width:208px;height:768px;background:#6a4a26;border-right:4px solid #b98f2e;padding:10px}
+#map{height:150px;background:#2c4a63;border:3px solid #b98f2e;margin-left:36px}
+.sign{position:absolute;left:8px;width:32px;height:32px;padding:0;font-size:17px}
+button{background:#5d4a24;border:2px solid #c9a045;color:#fff;font:inherit;text-shadow:0 1px 2px #000;cursor:pointer;padding:6px 10px}
+button:hover,button.on{background:#8a6a2a}button[disabled]{opacity:.45;cursor:default}
+#page{margin-top:14px;height:560px;padding:12px}#page h2,.wide h2{margin:0 0 12px;font-size:17px;text-align:center}
+#page button{display:block;width:100%;margin-bottom:10px;min-height:36px}
+.wide{position:absolute;left:236px;top:70px;width:760px;height:600px;padding:16px 18px;display:none}.wide.open{display:block}
+.x{position:absolute;right:10px;top:10px;width:30px;height:30px;padding:0}
+.list{height:400px;overflow:auto;background:#0006;border:1px solid #c9a045}
+.list div{display:grid;grid-template-columns:1fr 150px 90px;padding:5px 10px;cursor:pointer}.list div:hover{background:#fff1}.list div.on{background:#8a6a2a}
+input[type=text]{width:100%;font:inherit;padding:7px;background:#0008;border:1px solid #c9a045;color:#fff;margin:12px 0}
+.row{display:flex;gap:10px;justify-content:flex-end}.row .left{margin-right:auto}
+.set{display:grid;grid-template-columns:1fr 260px;gap:12px 20px;align-items:center;margin-top:20px}
+#said{position:absolute;left:236px;bottom:14px;background:#000d;padding:7px 12px;min-width:300px}
+</style>
+<div id="stage">
+ <div id="panel"><button class="sign" style="top:12px" title="Computer" onclick="computer()">▣</button><button class="sign" style="top:52px" title="Menü" onclick="menu()">☰</button>
+  <div id="map"></div><div id="page" class="stone"></div></div>
+ <div id="saves" class="wide stone"><button class="x" onclick="shut()">×</button><h2>Speichern und Laden</h2><div class="list" id="list"></div>
+  <input type="text" id="name" maxlength="40"><div class="row"><button class="left" id="del" onclick="del()">Löschen</button><button id="load" onclick="load()">Laden</button><button onclick="save()">Speichern</button></div></div>
+ <div id="settings" class="wide stone"><button class="x" onclick="shut()">×</button><h2>Einstellungen</h2><div class="row" style="justify-content:center" id="tabs"></div><div class="set" id="set"></div></div>
+ <div id="said">Klick oben links: ▣ Computer, ☰ Menü</div>
+</div>
+<script>
+const $=i=>document.getElementById(i),say=t=>$('said').textContent=t;
+let games=[['Aachen, zweiter Versuch','28.12.2026 13:05','1:12:40'],['Gegen Ben','27.12.2026 21:40','0:48:02'],['Automatisch','27.12.2026 21:30','0:38:00']],now=-1,tab='Bild';
+const sets={Bild:['Zoom weich','Vollbild','Helligkeit'],Ton:['Musik','Geräusche','Stimmen'],Spiel:['Tempo beim Blättern','Hinweise an der Maus','Meldungen'],Tasten:['Belegung ansehen']};
+function page(title,lines){$('page').innerHTML='<h2>'+title+'</h2>';for(const [t,f] of lines){const b=document.createElement('button');b.textContent=t;b.onclick=f;$('page').append(b)}}
+function computer(){shut();page('Computer',[['Speichern und Laden',()=>wide('saves')],['Einstellungen',()=>wide('settings')],['Statistik',()=>say('Statistik über der laufenden Partie')]])}
+function menu(){shut();page('Menü',[['Weiterspielen',()=>{$('page').innerHTML='';say('Partie geht weiter')}],['Aufgeben',()=>ask('Wirklich aufgeben?','Aufgegeben: alles wird abgerissen')],['Spiel verlassen',()=>ask('Spiel verlassen?','Zurück im Hauptmenü')]])}
+function ask(q,done){page(q,[['Ja',()=>{page('',[]);say(done)}],['Nein',menu]])}
+function shut(){document.querySelectorAll('.wide').forEach(w=>w.classList.remove('open'))}
+function wide(id){shut();$(id).classList.add('open');id=='saves'?list():settings()}
+function list(){$('list').innerHTML='';games.forEach((g,n)=>{const d=document.createElement('div');d.className=n==now?'on':'';for(const t of g){const s=document.createElement('span');s.textContent=t;d.append(s)}d.onclick=()=>{now=n;$('name').value=g[0];list()};$('list').append(d)});
+ if(now<0)$('name').value='Neuer Spielstand';$('load').disabled=$('del').disabled=now<0}
+function save(){const t=$('name').value.trim();if(!t)return;const n=games.findIndex(g=>g[0]==t),g=[t,'28.12.2026 14:00','1:15:10'];if(n>=0)games.splice(n,1);games.unshift(g);now=0;list();say('Gespeichert: '+t)}
+function load(){say('Geladen: '+games[now][0]);shut()}
+function del(){say('Gelöscht: '+games[now][0]);games.splice(now,1);now=-1;list()}
+function settings(){$('tabs').innerHTML='';for(const t in sets){const b=document.createElement('button');b.textContent=t;b.className=t==tab?'on':'';b.onclick=()=>{tab=t;settings()};$('tabs').append(b)}$('set').innerHTML=sets[tab].map(s=>'<span>'+s+'</span><input type="range">').join('')}
+addEventListener('keydown',e=>{if(e.key=='Escape')shut();if(e.key=='F5'){e.preventDefault();wide('saves')}});computer();
+</script></html>
