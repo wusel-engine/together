@@ -1,6 +1,6 @@
 # What is open for the computer player, in this order
 
-28 December 2026. Only what matters most is worked on now; the maintainer does it. Whoever wants to join in: say so on the line first.
+28 December 2026. The maintainer does number 1. As soon as that is released, the founder and their Claude take over, from number 2 on; the maintainer then changes the computer players of IV only where something is broken, or when asked.
 
 **Aims after one hour** (many goods, 60 minutes of peace), all soldiers with those of the start: 75 at least, 100, **200**, 300 brilliant. Always both numbers, after 60 and after
 90 minutes, as "level 3 (all)". Easy makes mostly level 1, normal mostly level 2, hard mostly level 3.
@@ -11,7 +11,7 @@ Roman in 15 of 16, with peace of 30 or 60 minutes and many or middle goods.
 ## Now
 
 1. **The hard Roman builds by the small plan by itself**, without a choice in the room. The founders play against it, then the numbers go on.
-2. **The bottleneck, one at a time** ([bottleneck.md](bottleneck.md)): homes earlier when carriers get few; what stands still at the towns that fall behind.
+2. **The bottleneck, one at a time** ([bottleneck.md](bottleneck.md)). Being measured: fewer towers and houses in the first ten minutes (56 carriers have nothing to do at minute 10), and more houses later (only 8 are free at minute 90).
 3. **Border guards in groups** (backlog 24), and never into the land of an allied computer player.
 
 ## After that
