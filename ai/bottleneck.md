@@ -39,13 +39,31 @@ have nothing to eat.
 
 **What the towns wait for now**, seen in eight of them on the four maps:
 
-- **Stones between minute 50 and 60:** 2 to 8 are left, while the third block of workshops is begun. Not measured yet: eight stonecutters instead of six in
-  "More wood and stone" (as long as there are rocks for them).
 - **Carriers from minute 60 on.** In the line with the buildings, `carriers 1/191` means one of 191 has nothing to do. From an hour on it is 0 to 5 nearly
-  everywhere, while the workshops have heaps before and behind them. Every soldier takes a carrier away for good, and a home sends its people only once. So: more
-  homes in time (levers `people`, `homes`), and short ways (barracks near the weaponsmiths and gold smelters; so far they stood anywhere).
+  everywhere, while the workshops have heaps before and behind them. Every soldier takes a carrier away for good, and a home sends its people only once.
+- **Stones between minute 50 and 60:** 2 to 8 are left, while the third block of workshops is begun.
 - **The plan itself from minute 67 on:** "Wood and food again" wants about two dozen buildings before the next weaponsmith is begun.
-- **Water** on two of the four maps: flour lies about, and nobody bakes. A rule for it comes with the next version.
+- **Water** on two of the four maps: flour lies about, and nobody bakes. Since 0.5.4869 there is a rule for it.
+
+**Tried for these, four maps, eight towns each** (level 3 after 60 / 90 minutes, all soldiers in brackets). The mean of eight towns differs by up to about 10 and 20
+from chance alone, so only the first line is a result:
+
+| | 60 | 90 |
+|---|---|---|
+| barracks between the weaponsmiths and the gold smelters, with much gold for ornaments | 106 (159) instead of 95 (152) | 294 (370) instead of 260 (364) |
+| the same, ornaments only of what is left over: in 0.5.4869 | 107 (159) | 305 (369) |
+| smelters and smiths nearer to their mines as well | 103 | 273 |
+| homes earlier (`people=200`) | 104 | 309 (391) |
+| homes earlier, five at once (`people=250,homes=5`) | 104 | 324 (397) |
+| homes earlier, thinks more often (`people=200,think=40`) | 116 (170), with another seed 105 (158) | 311 (404), with another seed 299 (383) |
+| one or three stores for weapons and gold beside the barracks | 107 | 300 |
+| eight stonecutters | 106 | 297 |
+| industry before the second food | 107 | 308 |
+
+More homes bring more soldiers, but not more of level 3. Stores were built and stayed nearly empty: barracks take weapons and gold at once.
+
+**The medium plan** had 64 (132) and 205 (306). With the beginning of the small one and more gold mines it has 82 (134) and 234 (295). In matches of two and a half
+hours on two maps it stays behind the small one: 548 against 577 after two hours, 822 against 832 at the end.
 
 **Ornaments, tried and put back:** three at a time from about 80 soldiers on made nearly two sets until minute 90. That cost a tenth of the soldiers of level 3
 (263 instead of 288) and brought 4 % more strength (230 instead of 221 of 256). For computer players of the hard kind all material counts double anyway, so

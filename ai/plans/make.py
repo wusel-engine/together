@@ -53,8 +53,7 @@ ORDERS = {
         ("Another block of industry", industry((18, 8, 8, 8, 6, 14), (22, 10, 10, 10, 8, 16))),
     ]),
     # Smaller numbers, and the first barracks early. Four maps, two seeds, peace of 90 minutes: 104 soldiers of the third level after an hour, 295
-    # after 90 minutes (before 0.5.4862: 88 and 277). The medium one: 64 and 205; with six stonecutters first and more gold mines 82 and 234. With
-    # two stonecutters at the beginning one of two towns stood still for half an hour.
+    # after 90 minutes (before 0.5.4862: 88 and 277). With two stonecutters at the beginning one of two towns stood still for half an hour.
     "romans": ("Romans, HGHG, small", {}, [
         ("Wood and stone", [("home", 1), ("stonecutter", 2), *wood(4, 2, 1, 4)]),
         ("More of both", [("woodcutter", 8), ("stonecutter", 6), ("forester", 4), ("sawmill", 3)]),
@@ -68,17 +67,19 @@ ORDERS = {
         ("Wood and food again", [*wood(16, 8, 6, 8), ("farm", 9), ("mill", 3), ("bakery", 6), ("fisher", 8), ("slaughterhouse", 2), ("ranch", 3), ("well", 3)]),
         ("Industry again", [*industry((9, 5, 5, 5, 8, 9), (10, 6, 6, 7, 10, 10)), ("barracks", 3)]),
     ]),
+    # A dozen woodcutters before the first food, and more of everything at the end: 82 and 234 (before 0.5.4869: 64 and 205). In long matches it
+    # stays behind the small one until two and a half hours, where both have as many.
     "romans-middle": ("Romans, HGHG, medium", {}, [
-        ("Wood and stone", [("home", 1), *wood(4, 2, 1, 2)]),
-        ("More of both", wood(8, 4, 3, 4)),
+        ("Wood and stone", [("home", 1), ("stonecutter", 2), *wood(4, 2, 1, 4)]),
+        ("More of both", [("woodcutter", 8), ("stonecutter", 6), ("forester", 4), ("sawmill", 3)]),
         ("First tools", [("iron-smelter", 1), ("toolsmith", 1)]),
         ("First mines", [("coal-mine", 1), ("iron-mine", 1)]),
         ("More wood and stone", wood(12, 6, 4, 6)),
-        ("Food", [("farm", 5), ("well", 2), ("mill", 1), ("bakery", 3), ("fisher", 2), ("gold-mine", 1), ("ranch", 1), ("slaughterhouse", 1)]),
-        ("Heavy industry and soldiers", [*industry((3, 2, 2, 2, 2, 2)), ("barracks", 1), *industry((5, 3, 3, 3, 3, 4))]),
-        ("More wood and food", [*wood(16, 8, 6, 9), ("farm", 8), ("well", 3), ("mill", 2), ("bakery", 5), ("ranch", 2)]),
-        ("More industry", [*industry((8, 4, 4, 5, 4, 7)), ("barracks", 2), *industry((12, 6, 6, 7, 5, 10)), ("barracks", 3)]),
-        ("Food again", [("farm", 12), ("well", 5), ("mill", 4), ("bakery", 8), ("slaughterhouse", 2), ("ranch", 3), ("fisher", 5)]),
+        ("Food", [("farm", 5), ("well", 2), ("mill", 1), ("bakery", 3), ("fisher", 4), ("hunter", 1), ("gold-mine", 1), ("ranch", 1), ("slaughterhouse", 1)]),
+        ("Heavy industry and soldiers", [*industry((3, 2, 1, 1, 2, 1)), ("barracks", 1), *industry((6, 3, 3, 3, 5, 4))]),
+        ("More wood and food", [*wood(16, 8, 6, 9), ("farm", 8), ("well", 3), ("mill", 2), ("bakery", 5), ("ranch", 2), ("fisher", 6)]),
+        ("More industry", [*industry((8, 4, 4, 5, 7, 7)), ("barracks", 2), *industry((12, 6, 6, 7, 9, 10)), ("barracks", 3)]),
+        ("Food again", [("farm", 12), ("well", 5), ("mill", 4), ("bakery", 8), ("slaughterhouse", 2), ("ranch", 3), ("fisher", 8)]),
     ]),
     "romans-full": ("Romans, HGHG", {}, [
         ("Wood and stone", [("home", 1), ("stonecutter", 2), *wood(4, 2, 1, 4)]),
