@@ -8,10 +8,11 @@ What was measured until 27 December 2026, how to measure it again, and what is o
 - [wishes.md](wishes.md): what the founders and testers want, and what of it is in
 - [build-orders.md](build-orders.md): what good players build in which order, beside what ours do
 - [concept.md](concept.md): a computer player that builds by such an order: how it works, the numbers so far, what comes next
+- [bottleneck.md](bottleneck.md): **a task to take:** how to make a plan stronger, step by step
 - [mines.md](mines.md): how mines dig, how much ore there is, two gold mines at one vein
 - [settlers.md](settlers.md): how many people each building needs
 - `plans/`: the orders as files the engine plays; `make.py` there writes them
-- `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings, `plan.sh` plays a plan against ours, `army.py` prints the soldiers. They need bash (Git Bash on Windows) and Python 3.
+- `tools/`: `match.sh` plays, `series.py` compares, `towns.py` counts buildings, `plan.sh` plays plans against ours, `army.py` and `level3.py` print the soldiers. They need bash (Git Bash on Windows) and Python 3.
 
 ## Aims
 
@@ -33,7 +34,7 @@ It finds the game like the engine does; if not, load your `games.sh` first (`WUS
 
 **`--play <minutes>`** is the player's own program without a window, to see that a match runs to its end, with a recording to watch:
 
-    wusel-engine RD_JSHPIIH0.s4world --play 60 --computers 3 --seed 7 --record match.replay --statistics match.json --home <empty folder>
+    wusel-engine RD_JSHPIIH0.s4world --play 60 --computers 3 --seed 7 --record match.wuselreplay --statistics match.json --home <empty folder>
 
 Its numbers cannot be compared with those of `cup`: everybody plays against everybody, tribes are drawn, there is no peace and there are
 fewer goods at the start. The statistics count all soldiers, not their levels. (`AGENTS.md` of the engine, "--play".)

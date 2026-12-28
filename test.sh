@@ -13,7 +13,7 @@ cd engine || { echo "no engine/ here, see CLAUDE.md, First start"; exit 1; }
 commit=$(git rev-parse --short HEAD); [ -z "$(git status --porcelain)" ] || commit=$commit-changed
 log=$top/logs/$commit${1:+-$1}.txt
 export WUSEL_UPDATES=off WUSEL_OPTIMISED=1 CARGO_INCREMENTAL=0 RUST_LOG=error
-what=(--workspace --exclude wusel-engine-android --exclude wusel-warpzone-android)
+what=(--workspace --exclude wusel-engine-android)
 if [ -n "${1:-}" ]; then what=(); for d in crates/*"$1"*; do what+=(-p "$(basename "$d")"); done; fi
 start=$(date +%s)
 cargo test --release "${what[@]}" --lib --bins --tests --no-fail-fast \

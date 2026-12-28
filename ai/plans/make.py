@@ -52,21 +52,21 @@ ORDERS = {
         ("Another block of food", [("farm", 14), ("ranch", 4), ("mill", 4), ("well", 6), ("bakery", 8), ("slaughterhouse", 2), ("fisher", 7)]),
         ("Another block of industry", industry((18, 8, 8, 8, 6, 14), (22, 10, 10, 10, 8, 16))),
     ]),
-    # Smaller numbers, and the first barracks early. On the founders' map (JSHKFBH0, four towns, peace) soldiers of the third level after 80 / 85
-    # minutes: 196 / 238; as it was in 0.5.4848 161 / 182; the medium one 136 / 156, the large one 153 with six stonecutters first, 132 without. With two
-    # stonecutters at the beginning one of two towns stood still for half an hour. More coal mines (15 instead of 10): the same.
+    # Smaller numbers, and the first barracks early. Four maps, two seeds, peace of 90 minutes: 104 soldiers of the third level after an hour, 295
+    # after 90 minutes (before 0.5.4862: 88 and 277). The medium one: 64 and 205; with six stonecutters first and more gold mines 82 and 234. With
+    # two stonecutters at the beginning one of two towns stood still for half an hour.
     "romans": ("Romans, HGHG, small", {}, [
         ("Wood and stone", [("home", 1), ("stonecutter", 2), *wood(4, 2, 1, 4)]),
         ("More of both", [("woodcutter", 8), ("stonecutter", 6), ("forester", 4), ("sawmill", 3)]),
         ("First tools", [("iron-smelter", 1), ("toolsmith", 1)]),
         ("First mines", [("coal-mine", 1), ("iron-mine", 1)]),
         ("Food", [("farm", 3), ("well", 1), ("mill", 1), ("bakery", 2), ("fisher", 4), ("hunter", 1), ("gold-mine", 1), ("ranch", 1), ("slaughterhouse", 1)]),
-        ("Heavy industry and soldiers", [*industry((3, 1, 1, 1, 2, 1)), ("barracks", 1), *industry((4, 2, 2, 2, 3, 3))]),
+        ("Heavy industry and soldiers", [*industry((3, 2, 1, 1, 2, 1)), ("barracks", 1), *industry((5, 3, 3, 3, 5, 4))]),
         ("More wood and stone", wood(12, 6, 4, 6)),
         ("More food", [("farm", 6), ("mill", 2), ("bakery", 4), ("fisher", 6), ("hunter", 2), ("ranch", 2), ("well", 2)]),
-        ("More industry", [*industry((6, 3, 3, 3, 5, 5), (8, 4, 4, 4, 6, 7)), ("barracks", 2)]),
+        ("More industry", [*industry((6, 3, 3, 3, 5, 5), (8, 4, 4, 4, 8, 7)), ("barracks", 2)]),
         ("Wood and food again", [*wood(16, 8, 6, 8), ("farm", 9), ("mill", 3), ("bakery", 6), ("fisher", 8), ("slaughterhouse", 2), ("ranch", 3), ("well", 3)]),
-        ("Industry again", [*industry((9, 5, 5, 5, 8, 9), (10, 6, 6, 7, 10, 12)), ("barracks", 3)]),
+        ("Industry again", [*industry((9, 5, 5, 5, 8, 9), (10, 6, 6, 7, 10, 10)), ("barracks", 3)]),
     ]),
     "romans-middle": ("Romans, HGHG, medium", {}, [
         ("Wood and stone", [("home", 1), *wood(4, 2, 1, 2)]),

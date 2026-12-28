@@ -14,7 +14,7 @@ The three orders of [build-orders.md](build-orders.md) stand in `plans/` in this
 
     cd engine && cargo build --release -p wusel-mind --example cup
     export CUP=$PWD/target/release/examples/cup
-    cd ../ai/tools && ./plan.sh romans 0 && ./army.py runs/plan-romans-*.txt
+    cd ../ai/tools && ./plan.sh 0 romans && ./army.py runs/plan-romans-*.txt
 
 plays a plan against our own computer players of the same tribe on the four maps, with UBO's numbers, and prints soldiers after an hour and buildings on the way.
 
