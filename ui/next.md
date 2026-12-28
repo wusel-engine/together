@@ -1,7 +1,7 @@
 # What is open for the menus and the interface of IV
 
 28 December 2026. For the founder's Claude: the founder decides, you draw and let them try, the maintainer builds what is clear at once. Rules: [guidelines.md](guidelines.md),
-options: [options-iv.md](options-iv.md). First a picture or a page to click through, code after the founder's yes.
+options: [options-iv.md](options-iv.md), facts about the originals: [originals.md](originals.md). First a picture or a page to click through, code after the founder's yes.
 
 **This list is handed over (28 December): menus and interface of IV are yours from now on.** What the maintainer had begun is finished and comes with release 0.5.4882: the tabs, goods and statistics of the
 original again; the lower sign opens the menu, the computer the settings; a right click on the small map shows it large; one black window for messages and chat, × and larger beside each other in its corner, the
