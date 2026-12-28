@@ -21,6 +21,12 @@ After that the maintainer only repairs faults there and says so before.
 4. **Order of the tools** in the toolsmith's list. Now it is the original's. A proposal by need: axe, saw, pickaxe, hammer, shovel, rod, scythe. One switch or none: the founder says.
 5. **Hints as a question at the first start**: "Where shall hints stand? At the pointer (as proposed) / at the lower right." One question, two pictures, no more. What is important stands in the interface itself; hints only explain.
 6. **Giving up in multiplayer**: today: menu, leave, give up. The founder also thinks of the chat, e.g. a line "/aufgeben" that asks once. Draw both.
+7. **Profile: the founder said yes to the draft** (28 December: "top, passt"). [draft/profile.html](draft/profile.html): picture and name, numbers for each game, the last matches, three achievements the player picks. Please make it
+   the page in the game, in the style of IV. What it can show today comes from `crates/wusel-menu/src/pages/online.rs` and `crates/wusel-menu/src/world.rs`; what is missing there, write into the pull request as a list and I fill it. Whoever has no
+   account sees the page with the numbers of this device.
+8. **My friends** (founder, the same minute): draw and build it to match the profile. The data is there (`online::friends` in `crates/wusel-engine/src/online.rs`): name, online or not, what they play, the match they are in with
+   map and places (only with a "Join" when their version fits: `FriendRoom::playable`), requests to and from us, our own code. Order: who plays and can be joined, who is online, the rest. A press on a name opens the profile.
+   At most: name, one line what they do, one button. Adding goes with a name or a code in one field. There is no picture of a friend in the data yet: say if you want it, then I ask for it at the service.
 
 ## Words
 
