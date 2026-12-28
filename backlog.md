@@ -11,7 +11,7 @@ Fehler werden immer behoben, auch ohne Nummer. Eine neue Idee kommt hierher, bev
 | 6 | Felder, Wagen und Händler genauer: verglichen, kommt mit der nächsten Version | jetzt | Maintainer, fast fertig |
 | 21 | Neue KI auf dem Reißbrett ([ai/next.md](ai/next.md)) | danach | der Gründer mit seinem Claude |
 | 35 | Weniger Computergegner zur Auswahl: Leicht, Normal, Schwer, Classic; Spielstile und Testpläne nur mit „Experimentelles anzeigen“ | jetzt | Maintainer, kommt mit der nächsten Version |
-| 36 | Code der jetzigen KI aufräumen, sie spielt danach genau gleich | danach | Maintainer, nach 34 |
+| 36 | Jetzige KI von IV (Leicht, Normal, Schwer): Code aufräumen, Nutzloses raus, einfacher und besser; sie darf danach anders spielen. „Classic“ bleibt wie das Original | danach | Maintainer, nach 34 |
 | 3 | alte Karten samt Skripten umwandeln | später | |
 | 4 | Kampagnen zum Zusammenklicken | später | |
 | 7 | eigene Zeichnungen in HD | später | 22 von 48 Gebäuden |

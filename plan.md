@@ -17,7 +17,7 @@ Wer hier etwas streicht oder ergänzt, tut es einfach (bitte mit einem Satz im C
 |---|---|---|
 | Gründer mit Claude | Oberfläche im Spiel (30), Profil und Freunde (29), Installation und erster Start (0, 18) | [ui/next.md](ui/next.md), [#7](https://github.com/wusel-engine/together/issues/7), [#12](https://github.com/wusel-engine/together/issues/12) |
 | Gründer mit Claude | die neue KI für IV auf dem Reißbrett (21) | [ai/](ai/README.md), [#10](https://github.com/wusel-engine/together/issues/10) |
-| Maintainer | die jetzige KI von IV (Leicht, Normal, Schwer) aufräumen, ohne dass sie anders spielt (36) | |
+| Maintainer | die jetzige KI von IV (Leicht, Normal, Schwer) aufräumen: Nutzloses raus, einfacher, besser; „Classic“ bleibt wie das Original (36) | |
 | Maintainer | Karten der deutschen Bundesländer (33) | |
 
 ## Wartet auf ein Wort
