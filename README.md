@@ -21,7 +21,7 @@ the maintainer; without one, write in [issue 1](https://github.com/wusel-engine/
 
 ## What comes next
 
-[plan.md](plan.md) says who does what, [backlog.md](backlog.md) has everything that is open (both in German, for the founders).
+[backlog.md](backlog.md) says what is in work and by whom, what is planned and what waits (in German, for the founders).
 
 ## Good to know
 

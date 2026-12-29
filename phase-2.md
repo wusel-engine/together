@@ -1,6 +1,6 @@
 # Menüs und Oberfläche von IV wie das Original
 
-Stand 28. Dezember 2026. Das ist die Arbeit an den Menüs und der Oberfläche von IV aus dem [Plan](plan.md): das Zielbild und die Schritte. Wo ein älterer Text etwas anderes sagt, gilt diese Seite.
+Stand 28. Dezember 2026. Das ist die Arbeit an den Menüs und der Oberfläche von IV aus dem [Backlog](backlog.md) (Nummer 30): das Zielbild und die Schritte. Wo ein älterer Text etwas anderes sagt, gilt diese Seite.
 
 ## Das Ziel
 

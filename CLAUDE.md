@@ -65,11 +65,11 @@ Talk to your person in their language, with the maintainer and on GitHub in Engl
 
 ## Where we are
 
-**[plan.md](plan.md) comes first** (in German, for the founders decide by it): what runs now, what comes next, what waits for a word, how nobody gets in the other's way. [backlog.md](backlog.md) has everything that is open, with numbers.
+**[backlog.md](backlog.md) comes first** (in German, for the founders decide by it): what is in work and by whom, what is planned and in which order, what waits for an answer in "approvals". A new idea goes there first.
 For your person and you that means now: **installation and first start, then menus and interface of Settlers IV.** Everything else is the maintainer's for the time being.
 **Now: [ui/next.md](ui/next.md)** (what is open, handed over on 28 December), beginning with [ui/catalog.md](ui/catalog.md).
 With it: [phase-2.md](phase-2.md) (menus and interface: the aim and the steps), [ui/guidelines.md](ui/guidelines.md) for every page, [ui/options-iv.md](ui/options-iv.md) (every option beyond the original, with a proposal that counts unless a founder says otherwise),
-and [ai/](ai/README.md) about the computer players. Where an older text says something else, the plan counts.
+and [ai/](ai/README.md) about the computer players. Where an older text says something else, the backlog counts.
 
 ### With a founder beside you: change, start, look, next
 
