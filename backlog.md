@@ -14,6 +14,7 @@ Oberfläche und Menüs von IV und die neue KI ändert nur der Gründer mit seine
 
 | Nr. | Was | Wer | Stand |
 |---|---|---|---|
+| 46 | **Eigene Kopien der Spiele**: Filme, Sprache der Missionen und Handbücher fehlen darin | Gründer mit Claude | kommt heute als kleine Version |
 | 30 | **Interface S4**: A. Hauptmenü, B. im Spiel, C. Tastenbelegung | Gründer mit Claude | Stück für Stück |
 
 ## Mi 30.12.
