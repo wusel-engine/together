@@ -1,7 +1,7 @@
 # What we found
 
 All numbers after 60 minutes of peace on the four maps (README.md), many goods at the start, Romans against Vikings, average of a player. A "match" is
-one run of `match.sh`: eight players, both seats. `±` is one standard error: twice as much is needed before a difference means anything. Other tribes were hardly measured, war after the peace not at all.
+one run of `match.sh`: eight players, both seats. `±` is one standard error: twice as much is needed before a difference means anything. The other tribes have a section of their own below.
 
 ## Where the three levels stand
 
@@ -67,6 +67,27 @@ What a barracks waits for: normal from minute 30 on for a weapon 37 to 62 % of t
 Without effect or worse, so nobody has to try it again: no early mill and bakery (-8), an early toolsmith and more fishers (the food comes before a mine eats
 it, and the iron is missing for weapons), 50 diggers, more homes (+10 at first, -1 in 60 matches). **Turning single numbers
 does not lead to 200.** The next step needs another order of building.
+
+## Without a plan fewer levers are better (29 December, comes with the second version of that day)
+
+Many levers were made for the Romans' plan. Tried one by one on the tribes without a plan, 17 of them brought nothing or did harm: `think`, `enough`, `economy`, `sites`, `wood`,
+`rocks`, `plants`, `fields`, `geologists`, `open_woods`, `first_gold`, `people`, `mines`, `crew`, `begins_large`, `saves_up`, `clearers`. All 17 off against the player of before, both in
+the same match, two a side, four maps, many goods, peace all the time. Level 3 (all), start included:
+
+| hard | after 60 minutes: before | now | after 90 minutes: before | now |
+|---|---|---|---|---|
+| Mayans | 33 (111) | **44 (142)** | 137 (247) | **203 (342)** |
+| Trojans | 31 (120) | **46 (163)** | 154 (272) | **170 (334)** |
+| Vikings | 38 (115) | 28 (162) | 151 (247) | 147 (344) |
+
+On normal, all soldiers after 60 and 90 minutes: Mayans 105 and 310 → 152 and 387, Trojans 107 and 279 → 113 and 313, Vikings 126 and 315 → 124 and 270.
+
+In war (hard, 30 minutes of peace, 150 minutes in all, four matches each) the Vikings without the levers lost all four, the Mayans two, the Trojans one. So:
+
+- **Mayans and Trojans play without the 17 on normal and hard.** Vikings, Romans, easy and "Classic" are as they were. Which way somebody plays is settled when the match begins and saved.
+- The Romans' plan needs the levers: without them 62 instead of 77 of level 3 after 60 minutes, 210 instead of 274 after 90.
+- Eight more levers taken off as well (diggers, foresters, barracks, reserve, pioneers, homes, ...) were worse in every match: they stay.
+- Open: why the Vikings with more soldiers lose in war (fewer of level 3 after an hour is the first guess). Four matches are a hint, no proof.
 
 ## Our buildings and the table of aims
 
