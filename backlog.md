@@ -56,13 +56,14 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | 45 | F7 in allen vier Spielen: fester Kreis I, II, III, IV, IV HD; kurze Anzeige, was man sieht | Maintainer, nach den Fehlern |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, nach den Fehlern |
+| 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
+| 16 | Ranglisten und Turniere, zuerst für IV | Maintainer, nach den Fehlern |
 
 ## Zurückgestellt
 
 | Nr. | Was |
 |---|---|
 | 33 | Karten der 16 Bundesländer |
-| 16 | Ranglisten und Turniere |
 | 20 | Wer hat einen Mac und startet Wusel einmal? |
 
 ## Fehler
