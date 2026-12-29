@@ -28,10 +28,10 @@ Was am Abend nicht fertig ist, bleibt stehen.
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | offen |
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | offen |
 | IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | offen |
-| IV | Bekannte Fehler des Originals: die noch da sind, in „Modern“ und „UBO“ beheben | offen |
+| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | offen |
 | I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | offen |
-| Alle | Stürzt Wusel schon beim allerersten Start ab, kommt der Bericht erst nach einem Start, der klappt | offen |
-| Alle | Beim allerersten Start steht der Name kurz in schlichter blauer Schrift statt als Wappen | offen |
+| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | offen |
+| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | offen |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
 | II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
 
@@ -61,4 +61,4 @@ Eine Zeile je Fehler. Behoben heißt: Zeile weg.
 | Spiel | Was man sieht | Stand |
 |---|---|---|
 | IV | Ein Gastvolk aus II oder III sieht vom Land seines Verbündeten nur einen Teil | fertig, kommt mit der zweiten Version heute |
-| Alle | Gemischte Partien: Manche starten, obwohl eines der beteiligten Spiele nicht installiert ist | fertig, kommt mit der zweiten Version heute |
+| Alle | Manche gemischte Partie startet, obwohl eines ihrer Spiele fehlt | fertig, kommt mit der zweiten Version heute |
