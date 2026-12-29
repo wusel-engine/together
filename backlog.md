@@ -34,7 +34,10 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | offen |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
 | II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
-| I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt mit der nächsten Version |
+| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | offen |
+| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | offen |
+| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | offen |
+| I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt am 30.12. |
 
 ## In Planung
 
