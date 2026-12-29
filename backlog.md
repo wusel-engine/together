@@ -25,10 +25,10 @@ Was am Abend nicht fertig ist, bleibt stehen.
 |---|---|---|
 | IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | Gründer mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | Gründer mit Claude |
-| IV | Abriss von Hand: Es soll die Hälfte des Materials liegen bleiben, abgerundet; beim kleinen Turm der Wikinger fehlt das Brett. Alle Gebäude prüfen | offen |
-| IV, UBO | Zauber „Stein zu Eisen“: verwandelt nicht immer 32 Steine, und die Barren sollen neben dem Lager liegen statt darin | offen |
-| IV, UBO | Wildzauber der Wikinger wirkt nicht; danach alle Zauber mit UBO vergleichen | offen |
-| I, II | In den Bildern von III und IV: Einiges, was herumliegt, ist falsch (Kiesel als Blumen, Schilf als Gras) oder fehlt (Walgerippe, Ruinen, Wikinger am Boot) | offen |
+| IV | Abriss von Hand lässt nicht immer das halbe Material liegen | offen |
+| IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | offen |
+| IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | offen |
+| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | offen |
 | Alle | Stürzt Wusel schon beim allerersten Start ab, kommt der Bericht erst nach einem Start, der klappt | offen |
 | Alle | Beim allerersten Start steht der Name kurz in schlichter blauer Schrift statt als Wappen | offen |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
