@@ -24,6 +24,7 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 |---|---|---|
 | IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | Gründer mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | Gründer mit Claude |
+| IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
 | IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
