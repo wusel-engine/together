@@ -34,6 +34,7 @@ Was am Abend nicht fertig ist, bleibt stehen.
 | Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | offen |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
 | II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
+| I | 3D: Weiter weg haben die Siedler keine Augen | offen |
 
 ## In Planung
 
