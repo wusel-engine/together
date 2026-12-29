@@ -1,6 +1,6 @@
 # Alles, was offen ist
 
-Stand 29. Dezember 2026, 1 Uhr. Was zuerst kommt und wer es macht, steht im [Plan](plan.md). Die Nummern bleiben, auch wenn etwas fertig ist, dann verschwindet nur die Zeile.
+Stand 29. Dezember 2026, 3 Uhr. Was zuerst kommt und wer es macht, steht im [Plan](plan.md). Die Nummern bleiben, auch wenn etwas fertig ist, dann verschwindet nur die Zeile.
 Fehler werden immer behoben, auch ohne Nummer. Eine neue Idee kommt hierher, bevor jemand sie baut.
 
 ## Die Siedler IV
@@ -18,7 +18,7 @@ Fehler werden immer behoben, auch ohne Nummer. Eine neue Idee kommt hierher, bev
 | 25 | Computergegner: Schiffe und Handel | später | |
 | 32 | Spielerfarbe wählen: die Auswahl in den Menüs von IV | jetzt | der Gründer mit seinem Claude (die 64 Farben sind da) |
 | 33 | eigene Karten der deutschen Bundesländer, je Land eine, mit echten Flüssen, Bergen und Wäldern | danach | Maintainer, nach 34 und 36 |
-| 34 | Vorspulen in der Partie schneller, große Karten ab 1024 flüssiger | jetzt | Maintainer, als Nächstes |
+| 34 | Vorspulen in der Partie schneller, große Karten ab 1024 flüssiger | jetzt | Maintainer: erster Teil kommt mit der nächsten Version |
 
 ## Die Siedler III
 
@@ -37,7 +37,6 @@ Fehler werden immer behoben, auch ohne Nummer. Eine neue Idee kommt hierher, bev
 
 | | Was | Wann | Stand |
 |---|---|---|---|
-| 18 | Online-Setup in einem eigenen Repository | danach | |
 | 20 | macOS: Startet es auf einem echten Mac? | wartet | jemand mit einem Mac gesucht |
 | 29 | Profil im Spiel, das Minimum | danach | Entwurf zum Klicken: [ui/draft/profile.html](ui/draft/profile.html), Ja vom Gründer, dazu „Meine Freunde“: baut dein Claude ([ui/next.md](ui/next.md), 7 und 8) |
 | 16 | Ranglisten, Turniere | später | |
