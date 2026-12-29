@@ -2,8 +2,12 @@
 
 **Es gibt eine Liste, diese hier.** Keine zweite in anderen Dateien, Issues oder Nachrichten. Was zurückgestellt ist oder nicht drinsteht, nimmt nur ein Mensch wieder auf.
 
-Vier Teile: **In Arbeit**, **In Planung** (von oben nach unten), **Zurückgestellt** (wartet in „approvals“), **Fehler**.
-Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, außer etwas Ernstes ist kaputt. Fehler werden immer behoben, auch ohne Nummer. Eine neue Idee kommt erst in „approvals“, dann hierher, dann wird gebaut.
+Fünf Teile: **In Arbeit**, **Morgen** (Fehler für den nächsten Tag), **In Planung** (von oben nach unten), **Zurückgestellt** (wartet in „approvals“), **Fehler** (alle übrigen).
+Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, außer etwas Ernstes ist kaputt. Rückmeldungen: erst alle lesen und Gleiches zusammenfassen, Unklares beim Tester nachfragen. Dann:
+- **Ernstes** (Absturz, kaputter Spielstand, startet nicht): sofort.
+- **Andere Fehler**: ohne Rückfrage in „Morgen“.
+- **Neues, Wünsche, Geschmack**: einmal am Tag als kurze Liste mit Empfehlung in „approvals“. Gebaut wird erst nach einem Ja, ein Gründer genügt; ohne Antwort wartet es.
+
 Oberfläche und Menüs von IV und die neue KI ändert nur der Gründer mit seinem Claude; der Maintainer behebt dort Fehler und sagt vorher Bescheid.
 
 ## In Arbeit
@@ -11,8 +15,19 @@ Oberfläche und Menüs von IV und die neue KI ändert nur der Gründer mit seine
 | Nr. | Was | Wer | Stand |
 |---|---|---|---|
 | 30 | **Interface S4**: A. Hauptmenü, B. im Spiel, C. Tastenbelegung | Gründer mit Claude | Stück für Stück |
-| 23, 38 | I und II in 3D, experimentell; F7 geht in I bis III die Spiele der Reihe nach durch, IV bleibt, wie es ist | Maintainer | fertig, wird gerade veröffentlicht |
-| 36 | Jetzige Computerspieler von IV stärker: Mayas und Trojaner, normal und schwer. „Classic“ bleibt wie das Original | Maintainer | fertig, Tests laufen, danach Übergabe |
+| 36 | Jetzige Computerspieler von IV stärker: Mayas und Trojaner, normal und schwer. „Classic“ bleibt wie das Original | Maintainer | fertig, kommt mit der zweiten Version heute |
+
+## Morgen
+
+Was am Abend nicht fertig ist, bleibt stehen.
+
+| Spiel | Was man sieht | Stand |
+|---|---|---|
+| IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | offen |
+| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | offen |
+| I, II | In den Bildern von III und IV: Einiges, was herumliegt, ist falsch (Kiesel als Blumen, Schilf als Gras) oder fehlt (Walgerippe, Ruinen, Wikinger am Boot) | offen |
+| Alle | Stürzt Wusel schon beim allerersten Start ab, kommt der Bericht erst nach einem Start, der klappt | offen |
+| Alle | Beim allerersten Start steht der Name kurz in schlichter blauer Schrift statt als Wappen | offen |
 
 ## In Planung
 
@@ -41,10 +56,5 @@ Eine Zeile je Fehler. Behoben heißt: Zeile weg.
 |---|---|---|
 | IV | Ein Gastvolk aus II oder III sieht vom Land seines Verbündeten nur einen Teil | in Arbeit |
 | Alle | Gemischte Partien: Manche starten, obwohl eines der beteiligten Spiele nicht installiert ist | in Arbeit |
-| IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | offen |
-| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | offen |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
-| I, II | In den Bildern von III und IV: Einiges, was herumliegt, ist falsch (Kiesel als Blumen, Schilf als Gras) oder fehlt (Walgerippe, Ruinen, Wikinger am Boot) | wird geprüft |
 | II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
-| Alle | Stürzt Wusel schon beim allerersten Start ab, kommt der Bericht erst nach einem Start, der klappt | offen |
-| Alle | Beim allerersten Start steht der Name kurz in schlichter blauer Schrift statt als Wappen | offen |
