@@ -43,6 +43,7 @@ Was am Abend nicht fertig ist, bleibt stehen.
 | 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nach 30 und 21 |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV | Gründer mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet | Gründer mit Claude, nach 44 |
+| 45 | F7 in allen vier Spielen: fester Kreis I, II, III, IV, IV HD; kurze Anzeige, was man sieht | Maintainer, morgen |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, nach den Fehlern |
 
