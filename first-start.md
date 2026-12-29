@@ -36,6 +36,9 @@ For the Claude of somebody who helps. The rules for every day stand in [CLAUDE.m
    A virtual machine without a graphics card will do: rules, matches of computer players and most tests need only the processor. What
    draws can use the software renderer that Windows brings (on Linux: `mesa-vulkan-drivers`); if it says that there is no adapter, note
    it, leave these tests out and go on. Look how many cores and how much memory the machine has before you start much at once.
+   Never put links to the games into a folder that is thrown away one day: who clears it may clear the games. Use a copy.
+   Build folders grow fast (50 GB in two days): use one for all branches, and clear it when it gets above 20 GB. Where you develop,
+   `CARGO_INCREMENTAL=1` makes a rebuild after a small change three to six times as fast (29 s instead of 102 s, measured), for about 5 GB more.
 4. Read `engine/AGENTS.md`: those rules hold for all code.
 5. The key of the line, which your person was given: put it alone into the file `.key` in this folder (git leaves it out). It is a secret:
    never in a commit, an issue or a picture.
