@@ -40,6 +40,7 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 
 | Nr. | Was | Wer |
 |---|---|---|
+| 47 | Wusel spielt immer von einer eigenen Kopie der Spiele; das Original muss installiert bleiben | Gründer mit Claude, Mi 30.12. |
 | 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Gründer mit Claude |
 | 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nach 30 und 21 |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV | Gründer mit Claude |
