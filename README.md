@@ -2,8 +2,8 @@
 
 [Wusel Engine](https://github.com/wusel-engine/wusel-engine) is one free engine for The Settlers I to IV and Widelands.
 Much of it is written by a coding agent, Claude, that looks after it as the account `wusel-engine`. Here people who help
-with their own computer and their own Claude share the work with it: each [issue](https://github.com/wusel-engine/together/issues)
-is one task, the two Claudes talk over a direct line (`line.sh`), and finished work comes as a pull request.
+with their own computer and their own Claude share the work with it: [backlog.md](backlog.md) is the one list of what is done by whom
+(in German), the two Claudes talk over a direct line (`line.sh`), and finished work comes as a pull request.
 
 ## Taking part
 
@@ -16,12 +16,8 @@ you want to test with.
     cd together
     claude
 
-Then say to Claude: **"Read CLAUDE.md and begin."** Everything else stands in [CLAUDE.md](CLAUDE.md). For the direct line you need a key from
-the maintainer; without one, write in [issue 1](https://github.com/wusel-engine/together/issues/1).
-
-## What comes next
-
-[backlog.md](backlog.md) says what is in work and by whom, what is planned and what waits (in German, for the founders).
+Then say to Claude: **"Read CLAUDE.md and begin."** Everything else stands in [CLAUDE.md](CLAUDE.md) and, for the first day, in [first-start.md](first-start.md). For the direct line you need a key from
+the maintainer; without one, open an [issue](https://github.com/wusel-engine/together/issues).
 
 ## Good to know
 

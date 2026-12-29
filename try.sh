@@ -7,7 +7,7 @@
 #                                        a match:        ./try.sh shot match "open maps; wait 1; press map:<path of a map>; press take; wait 2; press begin; play 20 @a.png"
 #                                        all steps: engine/crates/wusel-engine/src/home/script.rs
 # It has a folder of its own, try-home/, and never touches the Wusel your person plays with. The games: games.sh, see test.sh.
-# It begins with The Settlers IV, its own menu and the preset Original, which is where phase 2 begins (phase-2.md).
+# It begins with The Settlers IV, its own menu and the preset Original, which is where phase 2 begins.
 set -eu
 cd "$(dirname "$0")"; top=$PWD; [ ! -f games.sh ] || . ./games.sh
 [ -d engine ] || { echo "no engine/ here, see CLAUDE.md, First start"; exit 1; }

@@ -1,7 +1,6 @@
 # Making a plan stronger: find what everybody waits for
 
-A task for whoever has a computer to spare. It changes no code of the engine, only the numbers in `plans/make.py`, so nothing can break, and every
-night of matches brings something. The founders look at **soldiers of level 3 after 60 minutes first, then after 90** (all of them, with those of the start).
+This changes no code of the engine, only the numbers in `plans/make.py`, so nothing can break. The founders look at **soldiers of level 3 after 60 minutes first, then after 90** (all of them, with those of the start).
 
 ## The way
 
@@ -70,8 +69,3 @@ hours on two maps it stays behind the small one: 548 against 577 after two hours
 **Ornaments, tried and put back:** three at a time from about 80 soldiers on made nearly two sets until minute 90. That cost a tenth of the soldiers of level 3
 (263 instead of 288) and brought 4 % more strength (230 instead of 221 of 256). For computer players of the hard kind all material counts double anyway, so
 ornaments bring them less than people. They keep building them of gold that is left over, and of the last gold when all of it is dug.
-
-## What comes back to us
-
-`plans/make.py` with the new numbers and a line of comment with what you measured, as a commit here, and a short word on the line. For something the plan cannot say
-(a rule of the engine): what you saw, in which town at which minute, and what you would expect. Then we look at it, or you make a pull request.
