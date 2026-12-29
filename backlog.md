@@ -14,7 +14,6 @@ Oberfläche und Menüs von IV und die neue KI ändert nur der Gründer mit seine
 
 | Nr. | Was | Wer | Stand |
 |---|---|---|---|
-| 46 | **Eigene Kopien der Spiele**: Filme, Sprache der Missionen und Handbücher fehlen darin | Gründer mit Claude | kommt heute als kleine Version |
 | 30 | **Interface S4**: A. Hauptmenü, B. im Spiel, C. Tastenbelegung | Gründer mit Claude | Stück für Stück |
 
 ## Mi 30.12.
@@ -25,10 +24,10 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 |---|---|---|
 | IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | Gründer mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | Gründer mit Claude |
-| IV | Abriss von Hand lässt nicht immer das halbe Material liegen | offen |
-| IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | offen |
-| IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | offen |
-| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | offen |
+| IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
+| IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
+| IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
+| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
 | I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | offen |
 | Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | offen |
 | Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | offen |
@@ -37,7 +36,13 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | offen |
 | II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | offen |
 | II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | offen |
+| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | offen |
+| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | offen |
+| II | 3D: Abgerissene Gebäude brennen nicht | offen |
 | I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt am 30.12. |
+| Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt am 30.12. |
+| Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | offen |
+| III | Nur die GOG-Ausgabe: keine Musik, Missionen sprechen nur auf Deutsch | offen |
 
 ## In Planung
 
@@ -45,10 +50,10 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 |---|---|---|
 | 47 | Wusel spielt immer von einer eigenen Kopie der Spiele; das Original muss installiert bleiben | Gründer mit Claude, Mi 30.12. |
 | 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Gründer mit Claude |
-| 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nach 30 und 21 |
+| 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, Mi 30.12. |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV | Gründer mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet | Gründer mit Claude, nach 44 |
-| 45 | F7 in allen vier Spielen: fester Kreis I, II, III, IV, IV HD; kurze Anzeige, was man sieht | Maintainer, Mi 30.12. |
+| 45 | F7 in allen vier Spielen: fester Kreis I, II, III, IV, IV HD; kurze Anzeige, was man sieht | Maintainer, nach den Fehlern |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, nach den Fehlern |
 
