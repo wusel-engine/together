@@ -25,7 +25,7 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | Gründer mit Claude |
 | Alle | Erklärungen erscheinen in allen Spielen gleich: an der Maus und erst nach einem Moment | Gründer mit Claude |
 | IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | Gründer mit Claude |
-| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | Gründer mit Claude |
+| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
