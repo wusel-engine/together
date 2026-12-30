@@ -31,7 +31,9 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Strg+Z nimmt die letzte Anweisung zurück, mehrere Gebäude auf einmal, Zeichen über Gebäuden, Priester für sich | fertig |
 | IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | fertig |
 | IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig |
-| IV | Fertige Gebäude bekommen Waren, wenn jemand eingezogen ist oder wenn man sie anhält und weiterlaufen lässt, nie von selbst | Gründer mit Claude |
+| IV | Fertige Gebäude bekommen Waren, wenn jemand eingezogen ist oder wenn man sie anhält und weiterlaufen lässt, nie von selbst | fertig |
+| Alle | Eine Leiste für Aufnahmen und eigene Partien, Tempo 0,1 bis 60 in allen vier Spielen | fertig |
+| Alle | Wusels eigener Mauszeiger in „Modern“, in allen Spielen und Menüs | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
@@ -40,7 +42,6 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
 | I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig |
 | Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig |
-| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | I, II | 3D: Schatten, Fahnen, brennende Häuser, Schilder, Augen und fehlende Bauten in Mission 2 | fertig |
@@ -59,7 +60,6 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nächste Version |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Gründer mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Gründer mit Claude, nach 44 |
-| 51 | Geschwindigkeit in allen vier Spielen gleich: eine Reihe von 0,1 bis 60 und eine Leiste für Aufnahmen und eigene Partien | Gründer mit Claude, nächste Version |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
