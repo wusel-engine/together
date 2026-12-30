@@ -59,7 +59,8 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, Mi 30.12. |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Gründer mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Gründer mit Claude, nach 44 |
-| 45 | F7 in allen vier Spielen: eine kleine Auswahl der Grafiken, die hier gehen, und Tasten für die nächste und die vorige | Gründer mit Claude, Do 31.12. |
+| 45 | F9 statt F7 in allen vier Spielen: eine kleine Auswahl der Grafiken, die hier gehen; dazu eine neue, überall gleiche Ordnung der F-Tasten | Gründer mit Claude, Mi 30.12. |
+| 50 | Die Uhr der Partie steht in allen vier Spielen immer da; ausschalten geht nur in „Original“ | Gründer mit Claude, Mi 30.12. |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
