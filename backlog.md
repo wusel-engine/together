@@ -28,6 +28,7 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | fertig |
 | Alle | Die Uhr der Partie ist immer da; ausschalten geht nur in „Original“ | fertig |
 | IV | Übersicht, Soldaten mit Gruppen und zweites Bild lassen sich zuklappen, dazu zehn Zahlen nach Wahl | fertig |
+| IV | Strg+Z nimmt die letzte Anweisung zurück, mehrere Gebäude auf einmal, Zeichen über Gebäuden, Priester für sich | fertig |
 | IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | Maintainer |
 | IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig |
 | IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | fertig |
@@ -64,6 +65,7 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
 | 16 | Ranglisten und Turniere, zuerst für IV | Gründer mit Claude |
 | 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
+| 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer, nach der Version |
 
 ## Zurückgestellt
 
