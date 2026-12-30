@@ -23,23 +23,26 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | Spiel | Was man sieht | Stand |
 |---|---|---|
 | IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | Gründer mit Claude |
-| Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | Maintainer |
-| Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | Maintainer |
+| Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | fertig |
+| Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
-| IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
-| II, IV | Unvollständige Kopie eines Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Gründer mit Claude |
+| II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
+| IV | Eine unvollständige Kopie des Spiels gilt als verändert | Gründer mit Claude |
 | Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Gründer mit Claude |
 | Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Gründer mit Claude |
-| Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Gründer mit Claude |
-| Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | Maintainer |
+| Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
+| Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | fertig |
 | Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Gründer mit Claude |
 | Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Gründer mit Claude |
-| I, II | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | Maintainer |
+| I, II, IV | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | fertig |
 | I, II | 3D: Das Licht ist zu grell und zu orange | Maintainer |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
 | II | 3D: Ruinen zeigen beim Drehen falsche Flächen; den Siedlern fehlt der Mund | Maintainer |
-| Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | Maintainer |
+| Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | fertig |
+| IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | Maintainer |
+| IV | 3D: Bogenschützen sehen aus wie Jäger | Maintainer |
+| I | Bei schmalem Fenster liegt „Suche einen Platz …“ über der Uhr | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
