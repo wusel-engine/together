@@ -25,8 +25,8 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | IV | Zufallskarten: Seite neu geordnet, unsere eigenen Karten sehen in der Vorschau wie die des Spiels aus | fertig, kommt mit der nächsten Version |
 | Alle | Erklärungen erscheinen in allen Spielen gleich: an der Maus und erst nach einem Moment | fertig, kommt mit der nächsten Version |
 | IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | Gründer mit Claude |
-| IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | Gründer mit Claude |
-| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | Gründer mit Claude |
+| IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig, kommt mit der nächsten Version |
+| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | fertig, kommt mit der nächsten Version |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
