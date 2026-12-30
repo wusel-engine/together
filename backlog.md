@@ -38,16 +38,9 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt mit der nächsten Version |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt mit der nächsten Version |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
-| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt mit der nächsten Version |
-| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt mit der nächsten Version |
-| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | fertig, kommt mit der nächsten Version |
-| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | fertig, kommt mit der nächsten Version |
-| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | fertig, kommt mit der nächsten Version |
-| II | 3D: Abgerissene Gebäude brennen nicht | fertig, kommt mit der nächsten Version |
-| I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt mit der nächsten Version |
+| I, II | 3D: Schatten, Fahnen, brennende Häuser, Schilder, Augen und fehlende Bauten in Mission 2 | fertig, kommt mit der nächsten Version |
 | Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt mit der nächsten Version |
 | Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | fertig, kommt mit der nächsten Version |
-| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt mit der nächsten Version |
 | Alle | Zufallskarte: nächste und vorige Karte mit N und Umschalt+N, dazu ein Knopf | fertig, kommt mit der nächsten Version |
 | III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt mit der nächsten Version |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
