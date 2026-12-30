@@ -33,7 +33,7 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt am 31.12. |
 | Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt am 31.12. |
 | III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt am 31.12. |
-| II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
+| II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt am 30.12. |
 | II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt am 30.12. |
 | II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | fertig, kommt am 30.12. |
