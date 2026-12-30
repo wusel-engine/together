@@ -33,6 +33,9 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Gründer mit Claude |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Gründer mit Claude |
 | Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | Maintainer |
+| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Gründer mit Claude |
+| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Gründer mit Claude |
+| I, II | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
