@@ -80,3 +80,5 @@ Eine Zeile je Fehler. Behoben heißt: Zeile weg.
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
+| IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | Gründer mit Claude |
+| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | Gründer mit Claude |
