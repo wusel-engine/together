@@ -23,6 +23,8 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | Spiel | Was man sieht | Stand |
 |---|---|---|
 | IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | Gründer mit Claude |
+| Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | Maintainer |
+| Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | Maintainer |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
