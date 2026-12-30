@@ -22,32 +22,34 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
-| IV | Zufallskarte: Der Hinweis am Würfel verdeckt die Vorschau | Gründer mit Claude |
-| Alle | Erklärungen erscheinen in allen Spielen gleich: an der Maus und erst nach einem Moment | Gründer mit Claude |
+| IV | Zufallskarten: Seite neu geordnet, unsere eigenen Karten sehen in der Vorschau wie die des Spiels aus | fertig, kommt mit der nächsten Version |
+| Alle | Erklärungen erscheinen in allen Spielen gleich: an der Maus und erst nach einem Moment | fertig, kommt mit der nächsten Version |
 | IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | Gründer mit Claude |
+| IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | Gründer mit Claude |
+| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | Gründer mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
 | IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
-| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig, kommt am 30.12. |
-| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt am 30.12. |
-| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt am 30.12. |
-| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt am 30.12. |
+| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig, kommt mit der nächsten Version |
+| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt mit der nächsten Version |
+| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt mit der nächsten Version |
+| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt mit der nächsten Version |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
-| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt am 30.12. |
-| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt am 30.12. |
-| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | fertig, kommt am 30.12. |
-| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | fertig, kommt am 30.12. |
-| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | fertig, kommt am 30.12. |
-| II | 3D: Abgerissene Gebäude brennen nicht | fertig, kommt am 30.12. |
-| I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt am 30.12. |
-| Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt am 30.12. |
-| Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | fertig, kommt am 30.12. |
-| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt am 30.12. |
-| Alle | Zufallskarte: nächste und vorige Karte mit N und Umschalt+N, dazu ein Knopf | fertig, kommt am 30.12. |
-| III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt am 30.12. |
+| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt mit der nächsten Version |
+| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt mit der nächsten Version |
+| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | fertig, kommt mit der nächsten Version |
+| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | fertig, kommt mit der nächsten Version |
+| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | fertig, kommt mit der nächsten Version |
+| II | 3D: Abgerissene Gebäude brennen nicht | fertig, kommt mit der nächsten Version |
+| I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt mit der nächsten Version |
+| Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt mit der nächsten Version |
+| Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | fertig, kommt mit der nächsten Version |
+| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt mit der nächsten Version |
+| Alle | Zufallskarte: nächste und vorige Karte mit N und Umschalt+N, dazu ein Knopf | fertig, kommt mit der nächsten Version |
+| III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt mit der nächsten Version |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
 ## In Planung
@@ -80,5 +82,3 @@ Eine Zeile je Fehler. Behoben heißt: Zeile weg.
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
-| IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | Gründer mit Claude |
-| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | Gründer mit Claude |
