@@ -29,10 +29,10 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
 | IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
-| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig, kommt am 31.12. |
-| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt am 31.12. |
-| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt am 31.12. |
-| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt am 31.12. |
+| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig, kommt am 30.12. |
+| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt am 30.12. |
+| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt am 30.12. |
+| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt am 30.12. |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt am 30.12. |
 | II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt am 30.12. |
@@ -43,8 +43,9 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt am 30.12. |
 | Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt am 30.12. |
 | Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | fertig, kommt am 30.12. |
-| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt am 31.12. |
-| III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt am 31.12. |
+| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt am 30.12. |
+| Alle | Zufallskarte: nächste und vorige Karte mit N und Umschalt+N, dazu ein Knopf | fertig, kommt am 30.12. |
+| III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt am 30.12. |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
 ## In Planung
@@ -60,7 +61,8 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
-| 16 | Ranglisten und Turniere, zuerst für IV | Maintainer, nach den Fehlern |
+| 16 | Ranglisten und Turniere, zuerst für IV | Gründer mit Claude |
+| 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
 
 ## Zurückgestellt
 
