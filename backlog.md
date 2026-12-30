@@ -29,7 +29,7 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | Alle | Die Uhr der Partie ist immer da; ausschalten geht nur in „Original“ | fertig |
 | IV | Übersicht, Soldaten mit Gruppen und zweites Bild lassen sich zuklappen, dazu zehn Zahlen nach Wahl | fertig |
 | IV | Strg+Z nimmt die letzte Anweisung zurück, mehrere Gebäude auf einmal, Zeichen über Gebäuden, Priester für sich | fertig |
-| IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | Maintainer |
+| IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | fertig |
 | IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig |
 | IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
