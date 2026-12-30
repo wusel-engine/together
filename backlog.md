@@ -31,7 +31,7 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Strg+Z nimmt die letzte Anweisung zurück, mehrere Gebäude auf einmal, Zeichen über Gebäuden, Priester für sich | fertig |
 | IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | fertig |
 | IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig |
-| IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | fertig |
+| IV | Fertige Gebäude bekommen Waren, wenn jemand eingezogen ist oder wenn man sie anhält und weiterlaufen lässt, nie von selbst | Gründer mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
