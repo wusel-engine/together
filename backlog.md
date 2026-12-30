@@ -57,6 +57,7 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Gründer mit Claude, nach 44 |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
+| 53 | Widelands: Oberfläche von II statt der eigenen, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
 | 16 | Ranglisten und Turniere, zuerst für IV | Gründer mit Claude |
 | 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
