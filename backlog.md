@@ -29,6 +29,10 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
 | II, IV | Unvollständige Kopie eines Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Gründer mit Claude |
+| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Gründer mit Claude |
+| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Gründer mit Claude |
+| Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Gründer mit Claude |
+| Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
