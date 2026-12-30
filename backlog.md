@@ -25,7 +25,10 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Zufallskarten: Seite neu geordnet, unsere eigenen Karten sehen in der Vorschau wie die des Spiels aus | fertig |
 | Alle | Erklärungen erscheinen in allen Spielen gleich: an der Maus und erst nach einem Moment | fertig |
 | Alle | F9 (statt F7) zeigt eine kleine Auswahl der Grafiken, F10 die der Größe; alle F-Tasten bedeuten in den vier Spielen dasselbe | fertig |
-| IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | Gründer mit Claude |
+| IV | 14 Schritte sind genau eine Sekunde: Uhr, Statistik und Missionen zählen gleich | fertig |
+| Alle | Die Uhr der Partie ist immer da; ausschalten geht nur in „Original“ | fertig |
+| IV | Übersicht, Soldaten mit Gruppen und zweites Bild lassen sich zuklappen, dazu zehn Zahlen nach Wahl | fertig |
+| IV | 3D-Ansicht zum Ausprobieren, wie schon in I und II | Maintainer |
 | IV | Angehaltene Baustellen und Gebäude: Die Waren davor werden nicht abgeholt | fertig |
 | IV | Fertige Gebäude bekommen erst Waren, wenn jemand eingezogen ist, auch nach Anhalten und Weiter | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
@@ -55,7 +58,6 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nächste Version |
 | 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Gründer mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Gründer mit Claude, nach 44 |
-| 50 | Die Uhr der Partie steht in allen vier Spielen immer da; ausschalten geht nur in „Original“ | Gründer mit Claude, nächste Version |
 | 51 | Geschwindigkeit in allen vier Spielen gleich: eine Reihe von 0,1 bis 60 und eine Leiste für Aufnahmen und eigene Partien | Gründer mit Claude, nächste Version |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
