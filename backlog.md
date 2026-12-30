@@ -36,6 +36,10 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Gründer mit Claude |
 | Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Gründer mit Claude |
 | I, II | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | Maintainer |
+| I, II | 3D: Das Licht ist zu grell und zu orange | Maintainer |
+| II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
+| II | 3D: Ruinen zeigen beim Drehen falsche Flächen; den Siedlern fehlt der Mund | Maintainer |
+| Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
