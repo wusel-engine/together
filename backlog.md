@@ -29,21 +29,23 @@ Was am Abend nicht fertig ist, kommt zum nächsten Tag.
 | IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
 | IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
-| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | offen |
-| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | offen |
-| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | offen |
-| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | offen |
+| I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig, kommt am 31.12. |
+| Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig, kommt am 31.12. |
+| Alle | Beim allerersten Start steht der Name kurz schlicht in Blau | fertig, kommt am 31.12. |
+| III | Zwei gleich starke Heere: Eine Seite gewinnt öfter, gemessen 71 zu 29 | fertig, kommt am 31.12. |
 | II | Tablet: nur etwa 14 Bilder je Sekunde | offen |
-| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | offen |
-| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | offen |
-| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | offen |
-| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | offen |
-| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | offen |
-| II | 3D: Abgerissene Gebäude brennen nicht | offen |
+| II | 3D: Schatten von Steinen und Häusern werden beim Scrollen abgeschnitten | fertig, kommt am 30.12. |
+| II | 3D: Der Blick verschiebt sich, wenn man nah über das Hauptquartier scrollt | fertig, kommt am 30.12. |
+| II | 3D: Fahnen hinter Häusern lassen sich nicht anklicken | fertig, kommt am 30.12. |
+| II | 3D, Mission 2: Zelt, große Ruine, Turmhaus am Strand, Stoffpuppe und Speerspitzen fehlen | fertig, kommt am 30.12. |
+| II | 3D: Das Schild „hier keine Goldmünzen“ und die graue Ruine fehlen | fertig, kommt am 30.12. |
+| II | 3D: Abgerissene Gebäude brennen nicht | fertig, kommt am 30.12. |
 | I | 3D: Weiter weg haben die Siedler keine Augen | fertig, kommt am 30.12. |
 | Alle | Handy: Die ganze Seite scrollt und die Felder darin auch | fertig, kommt am 30.12. |
-| Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | offen |
-| III | Nur die GOG-Ausgabe: keine Musik, Missionen sprechen nur auf Deutsch | offen |
+| Alle | „Welches Spiel?“ fragt nach Widelands; es gehört in ein Match von II als „Wirtschaft: Komplex (Widelands)“ | fertig, kommt am 30.12. |
+| Alle | Erklärung am Würfel verdeckt die Vorschau der Zufallskarte | fertig, kommt am 31.12. |
+| III | Nur die GOG-Ausgabe: keine Musik | fertig, kommt am 31.12. |
+| III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
 ## In Planung
 
