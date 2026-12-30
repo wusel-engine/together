@@ -34,11 +34,10 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 | IV | Fertige Gebäude bekommen Waren, wenn jemand eingezogen ist oder wenn man sie anhält und weiterlaufen lässt, nie von selbst | fertig |
 | Alle | Eine Leiste für Aufnahmen und eigene Partien, Tempo 0,1 bis 60 in allen vier Spielen | fertig |
 | Alle | Wusels eigener Mauszeiger in „Modern“, in allen Spielen und Menüs | fertig |
+| Alle | Neue Statistik der Partie: Kurven und Zahlen aller Spieler, auch gleich am Ende | fertig |
+| IV | Wasserwerk: Arbeitsbereich 8 statt 20 Felder, geht selbst zum nächsten Wasser | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Eigene Karten: Die Vorschau passt nicht in ihren Platz; Karten für mehrere Spieler stehen nur im mittleren Reiter | Gründer mit Claude |
-| IV | Abriss von Hand lässt nicht immer das halbe Material liegen | Gründer mit Claude |
-| IV, UBO | Zauber „Stein zu Eisen“: nicht immer 32 Steine, Barren sollen neben das Lager | Gründer mit Claude |
-| IV, UBO | Wildzauber der Wikinger wirkt nicht; alle Zauber prüfen | Gründer mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
 | I, II | In den Bildern von III und IV ist einiges, was herumliegt, falsch oder fehlt | fertig |
 | Alle | Absturz beim allerersten Start: Der Bericht kommt erst nach einem Start, der klappt | fertig |
