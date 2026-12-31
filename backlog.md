@@ -28,13 +28,13 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
-| IV | Eine unvollständige Kopie des Spiels gilt als verändert | Owner mit Claude |
+| IV | Eine unvollständige Kopie des Spiels gilt als verändert | fertig |
 | Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Owner mit Claude |
-| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Owner mit Claude |
+| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | fertig |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
 | Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | fertig |
-| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Owner mit Claude |
-| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Owner mit Claude |
+| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | fertig |
+| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | fertig |
 | I, II, IV | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | fertig |
 | I, II | 3D: Das Licht ist zu grell und zu orange | fertig |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
