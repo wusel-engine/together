@@ -25,13 +25,12 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
-| IV | Eigene Völker: Das Labor der Amazonen bekommt keine Kohle | Maintainer |
 | III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
 | I | Bei schmalem Fenster liegt „Suche einen Platz …“ über der Uhr | Maintainer |
 | Alle | Eine gelöschte Karte kommt beim nächsten Start aus der eigenen Kopie zurück | Maintainer |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
-| Alle | Aussehen „Toybox“ des Menüs: Auf Russisch ist ein Text zu breit | Maintainer |
+| I | 3D: Häuser am steilen Hang hängen vorn in der Luft | Maintainer |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
 | II | 3D: Ruinen zeigen beim Drehen falsche Flächen; den Siedlern fehlt der Mund | Maintainer |
 | IV | 3D: Bogenschützen sehen aus wie Jäger; am Packesel hängt ein dünner dunkler Strich | Maintainer |
@@ -43,7 +42,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | Nr. | Was | Wer |
 |---|---|---|
 | 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich; Farbe des Menüs wählbar | Owner mit Claude, nächste Version |
-| 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Owner mit Claude |
+| 21 | Computerspieler von IV: Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel | Owner mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 54 |
 | 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
 | 55 | Fortschritt der Missionen von IV übernehmen, auch aus Settlers United | Maintainer |
@@ -52,7 +51,8 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | 53 | Widelands wie eine Erweiterung von II: Oberfläche, Bilder und Namen von II, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
-| 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
+| 57 | 3D: Siedler III | Maintainer, ab Samstag |
+| 58 | 3D: Tag und Nacht, richtige Wellen auf dem Meer | Maintainer, nach 57 |
 | 56 | Lektionen für II, wie es sie für IV gibt | Owner mit Claude, ohne Termin |
 
 ## Zurückgestellt
