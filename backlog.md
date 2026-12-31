@@ -22,14 +22,14 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
-| IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | Owner mit Claude |
+| IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | fertig |
 | Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | fertig |
 | Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
 | IV | Eine unvollständige Kopie des Spiels gilt als verändert | fertig |
-| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Owner mit Claude |
+| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | fertig |
 | Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | fertig |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
 | Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | fertig |
@@ -42,7 +42,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | fertig |
 | IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | fertig |
 | IV | 3D: Bogenschützen sehen aus wie Jäger | Maintainer |
-| Alle | Linux: Nach dem Schieben der Karte springt der Mauszeiger an eine andere Stelle | Tester |
+| Alle | Linux: Nach dem Schieben der Karte springt der Mauszeiger an eine andere Stelle | fertig |
 | IV | Baumenü: Stimmen die Zahlen der stehenden und der im Bau befindlichen Gebäude, wenn es auf den eigenen Wirtschaftssektor gestellt ist? | Owner mit Claude |
 | IV | Verteilung der Waren: Zieht man einen Regler, bewegen sich die anderen erst beim Loslassen mit | Owner mit Claude |
 | IV | Die Anzeige der Produktivität fehlt bei manchen Gebäuden, bei anderen, wenn sie stillstehen | Owner mit Claude |
