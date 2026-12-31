@@ -42,6 +42,9 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | fertig |
 | IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | Maintainer |
 | IV | 3D: Bogenschützen sehen aus wie Jäger | Maintainer |
+| IV | Baumenü: Stimmen die Zahlen der stehenden und der im Bau befindlichen Gebäude, wenn es auf den eigenen Wirtschaftssektor gestellt ist? | Owner mit Claude |
+| IV | Verteilung der Waren: Zieht man einen Regler, bewegen sich die anderen erst beim Loslassen mit | Owner mit Claude |
+| IV | Die Anzeige der Produktivität fehlt bei manchen Gebäuden, bei anderen, wenn sie stillstehen | Owner mit Claude |
 | I | Bei schmalem Fenster liegt „Suche einen Platz …“ über der Uhr | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
