@@ -22,31 +22,19 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
-| IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | fertig |
-| Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | fertig |
-| Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | fertig |
-| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
+| IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
+| IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
+| IV | Eigene Völker: Das Labor der Amazonen bekommt keine Kohle | Maintainer |
+| III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
-| IV | Eine unvollständige Kopie des Spiels gilt als verändert | fertig |
-| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | fertig |
-| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | fertig |
+| I | Bei schmalem Fenster liegt „Suche einen Platz …“ über der Uhr | Maintainer |
+| Alle | Eine gelöschte Karte kommt beim nächsten Start aus der eigenen Kopie zurück | Maintainer |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
-| Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | fertig |
-| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | fertig |
-| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | fertig |
-| I, II, IV | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | fertig |
-| I, II | 3D: Das Licht ist zu grell und zu orange | fertig |
+| Alle | Aussehen „Toybox“ des Menüs: Auf Russisch ist ein Text zu breit | Maintainer |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
 | II | 3D: Ruinen zeigen beim Drehen falsche Flächen; den Siedlern fehlt der Mund | Maintainer |
-| Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | fertig |
-| IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | fertig |
-| IV | 3D: Bogenschützen sehen aus wie Jäger | Maintainer |
-| Alle | Linux: Nach dem Schieben der Karte springt der Mauszeiger an eine andere Stelle | fertig |
-| IV | Baumenü: Stimmen die Zahlen der stehenden und der im Bau befindlichen Gebäude, wenn es auf den eigenen Wirtschaftssektor gestellt ist? | Owner mit Claude |
-| IV | Verteilung der Waren: Zieht man einen Regler, bewegen sich die anderen erst beim Loslassen mit | Owner mit Claude |
-| IV | Die Anzeige der Produktivität fehlt bei manchen Gebäuden, bei anderen, wenn sie stillstehen | Owner mit Claude |
-| I | Bei schmalem Fenster liegt „Suche einen Platz …“ über der Uhr | Maintainer |
+| IV | 3D: Bogenschützen sehen aus wie Jäger; am Packesel hängt ein dünner dunkler Strich | Maintainer |
 | II | Tablet: etwa 37 Bilder je Sekunde (waren 14), Ziel sind 60 | offen |
 | III | Nur die GOG-Ausgabe: Missionen sprechen nur auf Deutsch | offen |
 
@@ -54,18 +42,18 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 
 | Nr. | Was | Wer |
 |---|---|---|
-| 47 | Wusel spielt immer von einer eigenen Kopie der Spiele; das Original muss beim Anlegen installiert sein | Owner mit Claude, nächste Version |
+| 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich; Farbe des Menüs wählbar | Owner mit Claude, nächste Version |
 | 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Owner mit Claude |
-| 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Owner mit Claude, nächste Version |
-| 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Owner mit Claude |
-| 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 44 |
-| 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
+| 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 54 |
+| 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
+| 55 | Fortschritt der Missionen von IV übernehmen, auch aus Settlers United | Maintainer |
+| 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
 | 53 | Widelands wie eine Erweiterung von II: Oberfläche, Bilder und Namen von II, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
-| 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
+| 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
-| 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer |
+| 56 | Lektionen für II, wie es sie für IV gibt | Owner mit Claude, ohne Termin |
 
 ## Zurückgestellt
 
