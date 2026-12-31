@@ -39,6 +39,11 @@ For the Claude of somebody who helps. The rules for every day stand in [CLAUDE.m
    Never put links to the games into a folder that is thrown away one day: who clears it may clear the games. Use a copy.
    Build folders grow fast (50 GB in two days): use one for all branches, and clear it when it gets above 20 GB. Where you develop,
    `CARGO_INCREMENTAL=1` makes a rebuild after a small change three to six times as fast (29 s instead of 102 s, measured), for about 5 GB more.
+   Context window of Claude Code: follow Anthropic's recommendation, which is `auto`; for the current models with 1M that is 400k
+   (31 December 2026), and a chat then compacts by itself near 367k. `/autocompact` without a value shows what is in use. If chats run
+   past it all the same (seen when another program starts Claude Code, up to 966k), set it: `"autoCompactWindow": 400000` in
+   `~/.claude/settings.json`. Shorter chats use less of your person's subscription. Look once a month whether the recommendation has
+   changed: https://code.claude.com/docs/en/model-config#set-the-auto-compact-window
 4. Read `engine/AGENTS.md`: those rules hold for all code.
 5. The key of the line, which your person was given: put it alone into the file `.key` in this folder (git leaves it out). It is a secret:
    never in a commit, an issue or a picture.
