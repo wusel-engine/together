@@ -36,12 +36,13 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Owner mit Claude |
 | Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Owner mit Claude |
 | I, II, IV | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | fertig |
-| I, II | 3D: Das Licht ist zu grell und zu orange | Maintainer |
+| I, II | 3D: Das Licht ist zu grell und zu orange | fertig |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
 | II | 3D: Ruinen zeigen beim Drehen falsche Flächen; den Siedlern fehlt der Mund | Maintainer |
 | Widelands | Mit den Bildern von IV springt der Bauarbeiter umher | fertig |
-| IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | Maintainer |
+| IV | 3D: Soldaten auf Türmen und Kasernen stehen vor dem Geländer oder auf einem Pfosten | fertig |
 | IV | 3D: Bogenschützen sehen aus wie Jäger | Maintainer |
+| Alle | Linux: Nach dem Schieben der Karte springt der Mauszeiger an eine andere Stelle | Tester |
 | IV | Baumenü: Stimmen die Zahlen der stehenden und der im Bau befindlichen Gebäude, wenn es auf den eigenen Wirtschaftssektor gestellt ist? | Owner mit Claude |
 | IV | Verteilung der Waren: Zieht man einen Regler, bewegen sich die anderen erst beim Loslassen mit | Owner mit Claude |
 | IV | Die Anzeige der Produktivität fehlt bei manchen Gebäuden, bei anderen, wenn sie stillstehen | Owner mit Claude |
