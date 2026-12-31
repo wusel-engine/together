@@ -1,6 +1,6 @@
 # Concept: a computer player that plays the build orders of good players
 
-27 December 2026. The founders' wish: first exactly the order of good players, each step as soon as it is possible, always a look at the settlers, always
+27 December 2026. The owner's wish: first exactly the order of good players, each step as soon as it is possible, always a look at the settlers, always
 measured with **UBO HGHG** (UBO's balance, rich mountains, most goods). How it works.
 
 ## Most of it is there already

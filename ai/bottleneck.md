@@ -1,6 +1,6 @@
 # Making a plan stronger: find what everybody waits for
 
-This changes no code of the engine, only the numbers in `plans/make.py`, so nothing can break. The founders look at **soldiers of level 3 after 60 minutes first, then after 90** (all of them, with those of the start).
+This changes no code of the engine, only the numbers in `plans/make.py`, so nothing can break. The owner looks at **soldiers of level 3 after 60 minutes first, then after 90** (all of them, with those of the start).
 
 ## The way
 

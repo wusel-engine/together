@@ -1,6 +1,6 @@
 # Menüs und Oberfläche von IV
 
-Gehört dem Gründer mit seinem Claude; der Maintainer behebt dort Fehler und sagt vorher Bescheid. Was wann drankommt, steht im [Backlog](../backlog.md) (30, 44, 41).
+Gehört dem Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt vorher Bescheid. Was wann drankommt, steht im [Backlog](../backlog.md) (30, 44, 41).
 
 - [guidelines.md](guidelines.md): Regeln für jede Seite
 - [options-iv.md](options-iv.md): jede Option über das Original hinaus, mit der Entscheidung dazu

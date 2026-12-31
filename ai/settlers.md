@@ -16,4 +16,4 @@ What good players watch so that they never run out of carriers, in our words, an
 
 **For the plans:** before each stage, *people needed = workers of its buildings + about two carriers for each building*. If fewer are free, homes come first.
 Our own computer players look only at the free carriers of the moment (`wants_people` in `needs.rs`), not at what the next stage will need.
-Wanted by the founders: never fewer than 20 free, better 50.
+Wanted by the owner: never fewer than 20 free, better 50.

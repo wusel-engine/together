@@ -1,6 +1,6 @@
 # Die Optionen von Siedler IV
 
-**Die Regel:** Wir fangen wieder bei der History Edition (HE) an. Drin ist nur die Grundausstattung aus Teil 1. Für alles, was darüber hinausgeht, **gilt seit dem 28. Dezember 2026 der Vorschlag aus Teil 3 als Grundlage**. Ein Gründer kann jede Zeile ändern: Seine Antwort steht dann in der letzten Spalte.
+**Die Regel:** Wir fangen wieder bei der History Edition (HE) an. Drin ist nur die Grundausstattung aus Teil 1. Für alles, was darüber hinausgeht, **gilt seit dem 28. Dezember 2026 der Vorschlag aus Teil 3 als Grundlage**. Owner und Maintainer können jede Zeile ändern: Die Antwort steht dann in der letzten Spalte.
 Umgesetzt wird eine Gruppe nach der anderen, abgeschaltet erst mit dem einmaligen Zurücksetzen. Die Antworten:
 
 - **rein:** kommt fest in „Modern“, ohne eigenen Schalter

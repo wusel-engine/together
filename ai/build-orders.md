@@ -1,6 +1,6 @@
 # Build orders of good players
 
-What experienced players build and in which order, told by the founders. It is an idea for the computer players, not a rule. Beside each
+What experienced players build and in which order, told by the owner. It is an idea for the computer players, not a rule. Beside each
 step stands what our computer players do today ([findings.md](findings.md)).
 
 All of them are for **UBO's balance with rich mountains and the most goods at the start ("UBO HGHG")**. In every one: towers down to one man at once, tools and
@@ -20,7 +20,7 @@ Such maps have 1024 fields and enough gold, coal and iron at everybody's place f
 
 Each stands in `plans/` as a plan for the engine's data-driven computer players; [concept.md](concept.md) says how that works and what came out.
 
-## 1. "HGHG", for experts, **Vikings only** (founders, 27 December 2026): `plans/vikings-mana.json`
+## 1. "HGHG", for experts, **Vikings only** (owner, 27 December 2026): `plans/vikings-mana.json`
 
 Every tribe needs an order of its own: this one lives on the spells of the Vikings (stone becomes iron bars, more game), which the others do not have.
 Right: our computer players, hard, Vikings.
@@ -52,7 +52,7 @@ enough houses under way that some carriers are free.
 | 7. Soldiers | Then 1 barracks with two storages, only level 3 |
 | 8. Growing | In turns food, then mines and heavy industry |
 
-## 3. Romans, the usual HGHG (founders, 27 December 2026): `plans/romans-full.json`
+## 3. Romans, the usual HGHG (owner, 27 December 2026): `plans/romans-full.json`
 
 | Step | What |
 |---|---|
@@ -77,7 +77,7 @@ enough houses under way that some carriers are free.
 4. **Blocks with short ways**: food and mana as one group of buildings, then industry as one group. How long the ways are in our towns was never measured.
 5. **Two storages at the barracks**, for gold and for weapons.
 
-**The founders' word on it** (27 December): build it exactly in this order first and look what it brings; each step as soon as it is possible, not at a fixed
+**The owner's word on it** (27 December): build it exactly in this order first and look what it brings; each step as soon as it is possible, not at a fixed
 minute. Mines may come earlier than in the list where that pays. Always check for a lack of settlers.
 
 **The same in all three:** wood and stone in quantity (16 to 21 woodcutters, 10 to 12 stonecutters) *before* the first farm; the whole food block at once and

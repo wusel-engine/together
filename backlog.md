@@ -6,35 +6,35 @@ Fünf Teile: **In Arbeit**, die **nächste Version** (Fehler), **In Planung** (v
 Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, außer etwas Ernstes ist kaputt. Rückmeldungen: erst alle lesen und Gleiches zusammenfassen, Unklares beim Tester nachfragen. Dann:
 - **Ernstes** (Absturz, kaputter Spielstand, startet nicht): sofort.
 - **Andere Fehler**: ohne Rückfrage in die nächste Version.
-- **Neues, Wünsche, Geschmack**: einmal am Tag als kurze Liste mit Empfehlung in „approvals“. Gebaut wird erst nach einem Ja, ein Gründer genügt; ohne Antwort wird es nicht gebaut, eine Frist gibt es nicht.
+- **Neues, Wünsche, Geschmack**: einmal am Tag als kurze Liste mit Empfehlung in „approvals“. Gebaut wird erst nach einem Ja, eines von Owner oder Maintainer genügt; ohne Antwort wird es nicht gebaut, eine Frist gibt es nicht.
 
-Oberfläche und Menüs von IV und die neue KI ändert nur der Gründer mit seinem Claude; der Maintainer behebt dort Fehler und sagt vorher Bescheid.
+Oberfläche und Menüs von IV und die neue KI ändert nur der Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt vorher Bescheid.
 
 ## In Arbeit
 
 | Nr. | Was | Wer | Stand |
 |---|---|---|---|
-| 30 | **Interface S4**: A. Hauptmenü, B. im Spiel, C. Tastenbelegung | Gründer mit Claude | Stück für Stück |
+| 30 | **Interface S4**: A. Hauptmenü, B. im Spiel, C. Tastenbelegung | Owner mit Claude | Stück für Stück |
 
 ## Nächste Version
 
-Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und kommt mit ihr.
+Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt mit ihr.
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
-| IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | Gründer mit Claude |
+| IV | Trojaner: Der Heiler heilt jeden, den er ruft, auch nach den Regeln des Originals | Owner mit Claude |
 | Alle | 3D: Bäume, Häuser und Figuren wechseln zu oft zwischen grob und fein | fertig |
 | Alle | Von 3D zu einer anderen Grafik: Dazwischen erscheint kurz die eigene des Spiels | fertig |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
-| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Gründer mit Claude |
+| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
-| IV | Eine unvollständige Kopie des Spiels gilt als verändert | Gründer mit Claude |
-| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Gründer mit Claude |
-| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Gründer mit Claude |
+| IV | Eine unvollständige Kopie des Spiels gilt als verändert | Owner mit Claude |
+| Alle | Menüs: Die Knöpfe stehen auf jeder Seite an einer anderen Stelle und sind verschieden breit | Owner mit Claude |
+| Alle | Linux: Das Bild beim Start hat eine andere Größe als der Hintergrund im Hauptmenü | Owner mit Claude |
 | Alle | Zufallskarte: Bei den Startwaren fehlen „Minimal“ und „Minimal+“ | Maintainer |
 | Alle | „Das Land in 3D“ lässt sich in den Einstellungen manchmal nicht anklicken | fertig |
-| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Gründer mit Claude |
-| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Gründer mit Claude |
+| Alle | Menüs: Zeilen springen, wenn man einen Wert umschaltet | Owner mit Claude |
+| Alle | Textfelder: mit der Maus markieren; Bildschirmtastatur nur für Controller, auf Android die des Systems | Owner mit Claude |
 | I, II, IV | 3D: Bäume verlieren aus manchen Blickwinkeln ihre Blätter | fertig |
 | I, II | 3D: Das Licht ist zu grell und zu orange | Maintainer |
 | II | 3D: Wege sehen nicht aus wie in II, Eselwege sind nicht zu erkennen | Maintainer |
@@ -50,16 +50,16 @@ Der Tag steht noch nicht fest, der Gründer sagt ihn. Fertiges ist gebaut und ko
 
 | Nr. | Was | Wer |
 |---|---|---|
-| 47 | Wusel spielt immer von einer eigenen Kopie der Spiele; das Original muss installiert bleiben | Gründer mit Claude, zuerst der Plan |
-| 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Gründer mit Claude |
-| 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Gründer mit Claude, nächste Version |
-| 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Gründer mit Claude |
-| 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Gründer mit Claude, nach 44 |
+| 47 | Wusel spielt immer von einer eigenen Kopie der Spiele; das Original muss beim Anlegen installiert sein | Owner mit Claude, nächste Version |
+| 21 | Computerspieler von IV: zuerst die Römer auf Schwer, gründlich; danach die anderen Völker, Schiffe und Handel | Owner mit Claude |
+| 0 | Installation und erster Start: in fünf Minuten spielen, ohne zu fragen | Owner mit Claude, nächste Version |
+| 44 | Menüs für III, dann II, dann I nach dem Muster von IV. Am PC wählt der Spieler das Hauptmenü: das eigene von Wusel oder das Original des Spiels, auch bei IV | Owner mit Claude |
+| 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 44 |
 | 37 | 3D leichter fürs Handy | Maintainer, nach den Fehlern |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
-| 53 | Widelands: Oberfläche von II statt der eigenen, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
+| 53 | Widelands wie eine Erweiterung von II: Oberfläche, Bilder und Namen von II, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
 | 48 | II in den Bildern von III und IV: Hauptgebäude neu gezeichnet, näher am Original; zuerst Entwürfe | Maintainer, nach den Fehlern |
-| 16 | Ranglisten und Turniere, zuerst für IV | Gründer mit Claude |
+| 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
 | 49 | 3D-Ansicht in I und II: das ganze Land flacher | Maintainer, später |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer |
 

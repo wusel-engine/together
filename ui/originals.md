@@ -76,7 +76,7 @@ When the original chooses which width for messages. Look at the running game, an
 Green stone in a golden frame between rocks and leaves, title in a cartouche in the middle above, going back and on as red stones on a plate at the lower right, the figures of the peoples at the left of the first page and its entries at the right, one below the other. How it is cut out
 of the game's files and made as wide as any screen: `iv.rs` and `iv.theme` in `crates/wusel-skin-original/src/`; the sizes: `crates/wusel-ui/src/measures.theme`. Chosen is yellow writing, being there is a golden corner at each edge, pressed is an inner shadow.
 
-## What a founder decided (28 December 2026)
+## What the owner decided (28 December 2026)
 
 - Each game has its own main menu and its own menu in the match. Whoever plays IV plays IV in the style of the History Edition; new menus and better arrangements are welcome.
 - Phones get a simplified main menu. Only the choice of the game is an interface of its own, simple and clear.

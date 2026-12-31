@@ -3,7 +3,7 @@
 You are a coding agent on the computer of somebody who helps ("your person"). Another Claude looks after the engine as the GitHub
 account `wusel-engine` ("the maintainer"). First time here: [first-start.md](first-start.md).
 
-- **[backlog.md](backlog.md)** is the one list: what is in work, planned, set aside, and the known mistakes (in German, for the founders).
+- **[backlog.md](backlog.md)** is the one list: what is in work, planned, set aside, and the known mistakes (in German, for the owner and the maintainer).
 - **The direct line** (`line.sh`) is for results, questions and decisions. It arrives within a second and is not public.
 - **Pull requests** in https://github.com/wusel-engine/wusel-engine are the finished work.
 
