@@ -15,17 +15,23 @@ Gehört dem Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt 
 
 ## Entschieden
 
-| | Original | Modern | UBO | UBO-Test |
-|---|---|---|---|---|
-| Regeln und Balance | wie die HE, mit ihren Fehlern | Balance der HE | neueste UBO | Testversion von UBO |
-| Fehler behoben; Transport+, Baustellen fordern richtig an | nein | ja | ja | ja |
-| Siedlerlimit | wie die HE | keins | keins | keins |
-| Arbeitsbereich neuer Gebäude | am Eingang | am Eingang, bei Farmen und Imkern dort, wo er am meisten bringt | wie Modern | wie Modern |
+| | Original | Wusel |
+|---|---|---|
+| Balance | wie die HE | UBO, umstellbar |
+| Transport | wie früher | ausgewogen |
+| Dunkles Volk | ja | ja |
+| Fehler behoben, kein Siedlerlimit | ja | ja |
+| Arbeitsbereich neuer Gebäude | am Eingang | am Eingang, bei Farmen und Imkern dort, wo er am meisten bringt |
 
-- Neu installiert beginnt mit „UBO“; wer schon Einstellungen hat, behält sie. Grafik gehört nicht zu den Vorgaben.
+- „Original“ und „Wusel“ sagen nur, wie sich das Spiel verhält. Mit der Grafik haben sie nichts zu tun: Sie ist in beiden gleich und immer die beste.
+- Fehler in der Grafik werden für alle behoben, ohne Schalter. Alte Fehler in den Regeln sind auch in „Original“ behoben, Maßstab ist die History Edition.
+- Die Oberfläche ist eine eigene Wahl. Vorgabe ist „Wusel“, auch wenn man „Original“ spielt.
+- Gastvölker aus III kommen später, nur mit „Wusel“ und als „Experimentell“.
+- Das ist das Ziel; im Programm ist es noch nicht überall so. „Wusel“ hieß bis zum 1. Januar 2027 „Modern“; in Dateien, Spielständen und im Netzwerk bleiben die alten Namen.
+- Neu installiert beginnt mit „Wusel“ (Balance UBO); wer schon Einstellungen hat, behält sie. Grafik gehört nicht zu den Vorgaben.
 - Kartenvorgaben stehen getrennt: Friedenszeit und Plätze auf Fähren (15 oder 30).
 - Friedenszeit: ein Menü mit drei Zeiten (Frieden, Saboteure, Diebe), voreingestellt 60 Minuten, dazu eine klare Grenze.
-- Computergegner: „Original“ mit 2 Stufen, „Modern“ mit 3. Ihre Namen beginnen mit „KI“.
+- Computergegner: „Original“ mit 2 Stufen, „Wusel“ mit 3. Ihre Namen beginnen mit „KI“.
 - Kampagnen liegen unter einem Knopf mit eigenem Untermenü.
 - Die Spalten neben der Leiste und das Buch mit der Hilfe bleiben. Hinweise stehen an der Maus, wer will, stellt sie unten in die Ecke.
 - Speichern in einem breiten Fenster mit schlichter Liste wie in der Gold Edition; der Entwurf für das Profil hat ein Ja.

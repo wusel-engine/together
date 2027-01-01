@@ -3,7 +3,7 @@
 **Die Regel:** Wir fangen wieder bei der History Edition (HE) an. Drin ist nur die Grundausstattung aus Teil 1. Für alles, was darüber hinausgeht, **gilt seit dem 28. Dezember 2026 der Vorschlag aus Teil 3 als Grundlage**. Owner und Maintainer können jede Zeile ändern: Die Antwort steht dann in der letzten Spalte.
 Umgesetzt wird eine Gruppe nach der anderen, abgeschaltet erst mit dem einmaligen Zurücksetzen. Die Antworten:
 
-- **rein:** kommt fest in „Modern“, ohne eigenen Schalter
+- **rein:** kommt fest in „Wusel“, ohne eigenen Schalter
 - **zusammenführen:** geht in etwas auf, das es schon gibt
 - **experimentell:** steht auf einer eigenen Seite bei den Experten, überall aus
 - **weg:** abgeschaltet und nirgends zu sehen, steht im Backlog. Der Code bleibt, damit es später zurückkommen kann.
@@ -37,17 +37,17 @@ Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spie
 | Breite Seite für Spielstände (`save_page`) | Speichern | das Menü der HE, nur breiter; „Speichern“ steht dort, wo es in der HE steht |
 | Spielstände nach Karten (`save_folders`) | Speichern | ein Ordner pro Karte |
 | Fertiger Name für Spielstände (`save_name`) | Speichern | der Name ist schon eingetragen |
-| Transporte (`transport_order`) | Modern | Transport+ |
-| Baustellen zuerst (`sites_first`) | Modern | Baustellen fordern richtig an |
-| Siedler-Limit (`settler_limit`) | Modern | kein Siedlerlimit |
-| Computerspieler reißen Türme ab (`computer_towers`) | Modern | gehört zur Stärke „Modern“ des Computergegners |
-| Computerspieler schicken Pioniere (`computer_pioneers`) | Modern | ebenso |
-| Computerspieler lassen sich reizen (`computer_provoked`) | Modern | ebenso |
-| Bessere Computerspieler (`sturdy_computers`) | Modern | ebenso |
+| Transporte (`transport_order`) | Wusel | Transport+ |
+| Baustellen zuerst (`sites_first`) | Wusel | Baustellen fordern richtig an |
+| Siedler-Limit (`settler_limit`) | Wusel | kein Siedlerlimit |
+| Computerspieler reißen Türme ab (`computer_towers`) | Wusel | gehört zur Stärke „Wusel“ des Computergegners |
+| Computerspieler schicken Pioniere (`computer_pioneers`) | Wusel | ebenso |
+| Computerspieler lassen sich reizen (`computer_provoked`) | Wusel | ebenso |
+| Bessere Computerspieler (`sturdy_computers`) | Wusel | ebenso |
 
 ## 2. Behobene Fehler der HE
 
-In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich gleichmäßig (`even_sails`), Arbeitsbereich des Lazaretts (`healer_area`), Wenige gleiche Geräusche (`few_equal_sounds`), Ein Hauptmann hilft seiner ganzen Gruppe (`leader_for_all`), Ein Hieb zählt auch bei neuem Befehl (`blow_counts`), Marktplätze senden und empfangen zugleich (`trade_both_ways`), Kleine Fehler behoben (`small_repairs`)
+Immer behoben, auch in „Original“, ohne Schalter: Mühlen drehen sich gleichmäßig (`even_sails`), Arbeitsbereich des Lazaretts (`healer_area`), Wenige gleiche Geräusche (`few_equal_sounds`), Ein Hauptmann hilft seiner ganzen Gruppe (`leader_for_all`), Ein Hieb zählt auch bei neuem Befehl (`blow_counts`), Marktplätze senden und empfangen zugleich (`trade_both_ways`), Kleine Fehler behoben (`small_repairs`)
 
 ## 3. Alles andere
 
@@ -118,7 +118,7 @@ In „Original“ nicht behoben, sonst immer, ohne Schalter: Mühlen drehen sich
 | Zoom zum Mauszeiger (`zoom_to_pointer`) | zusammenführen mit dem Zoom | |
 | Arbeitsbereich (`work_area`) | weg: wie in der HE, nur beim Verlegen zu sehen | |
 | Arbeitsbereiche bei der Arbeit (`near_work`) | weg: der Bereich liegt am Eingang | |
-| Arbeitsbereiche für Farmen (`farm_areas`) | rein, neu seit 0.5.4869 | rein: in „Modern“ und UBO an |
+| Arbeitsbereiche für Farmen (`farm_areas`) | rein, neu seit 0.5.4869 | rein: in „Wusel“ und UBO an |
 | Vorschau von Gebäuden (`placement_preview`) | weg: beim Setzen kein Arbeitsbereich | |
 | Farben der Bauplätze (`place_colours`) | weg | |
 | Schilder über Häusern (`house_signs`) | weg | |
