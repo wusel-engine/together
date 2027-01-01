@@ -3,7 +3,7 @@
 **Es gibt eine Liste, diese hier.** Keine zweite in anderen Dateien, Issues oder Nachrichten. Was zurückgestellt ist oder nicht drinsteht, nimmt nur ein Mensch wieder auf.
 
 Vier Teile: **1. Allgemeines**, **2. Siedler I bis III**, **3. Siedler IV**, **4. 3D** für alle Spiele. In jedem Teil zuerst die Fehler, dann was geplant ist, von oben nach unten.
-**Reihenfolge des Maintainers:** Teil 1, Version, Teil 2, Version, Teil 4, Version; danach Teil 3, soweit abgesprochen. Teil 3 macht der Owner mit seinem Claude. Eine Version geht erst hinaus, wenn der Owner es für genau diese sagt.
+**Reihenfolge des Maintainers:** Teil 1, Version, Teil 2, Version, Teil 4, Version; danach Teil 3, soweit abgesprochen. Teil 3 macht der Owner mit seinem Claude. Diese drei Versionen bringt der Maintainer selbst heraus und berichtet nach jeder (Owner, 2. Januar 2027).
 
 Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, außer etwas Ernstes ist kaputt. Rückmeldungen: erst alle lesen und Gleiches zusammenfassen, Unklares beim Tester nachfragen. Dann:
 - **Ernstes** (Absturz, kaputter Spielstand, startet nicht): sofort.
