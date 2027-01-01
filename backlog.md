@@ -24,6 +24,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 |---|---|---|
 | IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
+| IV | Zauber: Der Preis steigt nach jedem Wirken um mindestens 1, billige Zauber werden dadurch viel zu schnell teuer | Owner mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
@@ -45,6 +46,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | 21 | Computerspieler von IV: Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel | Owner mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 54 |
 | 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
+| 59 | Hilfetexte von IV nehmen ihre Zahlen aus der gewählten Balance, in allen Sprachen, auch bei den Zaubern | Owner mit Claude |
 | 55 | Fortschritt der Missionen von IV übernehmen, auch aus Settlers United | Maintainer |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
