@@ -24,7 +24,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 |---|---|---|
 | IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
-| IV | Zauber: Der Preis steigt nach jedem Wirken um mindestens 1, billige Zauber werden dadurch viel zu schnell teuer | Owner mit Claude |
+| IV | Zauber: In der Balance wählen, wie der Preis nach jedem Wirken steigt: in Prozent, auch um weniger als 1, oder um eine feste Zahl. Ohne Auswahl bleibt es wie heute | Owner mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
 | II | Unvollständige Kopie des Spiels: Beschriftungen und Logo fehlen, und niemand sagt es | Maintainer |
