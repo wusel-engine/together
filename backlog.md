@@ -37,6 +37,9 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | Nr. | Was |
 |---|---|
 | 54 | Startseite aufgeräumter und alle Seiten für alle vier Spiele gleich. „Modern“ heißt überall „Wusel“ |
+| 54 | Die alten Hauptmenüs entfallen komplett, auch Code und Tests |
+| – | Ersteinrichtung fragt auch: Vollbild oder Fenster |
+| – | **Spielstände von selbst, in allen vier Spielen:** Jede Partie wird laufend gespeichert, man spielt jederzeit weiter. 30 Tage, Favoriten für immer; ab 5 GB je Spiel fragt Wusel, was gelöscht wird (beschlossen; wer baut und wann, sagt der Owner noch) |
 | 60 | „Meine Meldungen“: eine einfache Liste mit Empfangen, In Arbeit, Veröffentlicht |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch |
@@ -73,6 +76,8 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 
 ## 3. Siedler IV (Owner mit Claude)
 
+Die Nummer des Pakets ist die Reihenfolge. Gebaut wird jedes erst, wenn der Owner es sagt. 0 bis 4, 6 und 8 sind beschlossen, 5, 7 und 9 werden noch im Einzelnen geplant.
+
 **Paket 0: Kleine Fehler**
 
 | Nr. | Was man sieht |
@@ -90,39 +95,86 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 |---|---|
 | F1 | Eine Zeile „Grafik“ mit Original, HD und HD scharf; HD scharf ist die Vorgabe |
 | F2 | Kein sichtbares Nachladen und keine Ruckler in der Partie |
-| – | Wo zwei Böden aufeinandertreffen, gehen sie ausgefranst ineinander über statt mit geraden Schnitten (**Maintainer**) |
 
-**Paket 2: Regeln, alles in einer Version**
+**Paket 2: Regeln und Balance, alles in einer Version**
 
 | Nr. | Was man sieht |
 |---|---|
 | F4 | „Original“ und „Wusel“ haben dieselben Regeln, verschieden sind nur Transport und Balance |
 | F5 | Die Pfeile für 50 und das Weiterzählen beim Halten fallen weg |
-| F25 | Nur planieren: den Boden einer Baustelle ebnen und später bauen (eine Frage dazu ist noch offen) |
-| B18 | Alle Bogenschützen schießen gleich schnell, kein Volk ist darin besser |
+| F25 | Nur planieren: den Boden einer Baustelle ebnen und später bauen, in Original und Wusel |
 | F33 | Die Balance heißt „Wusel (Preseason)“ statt „UBO“, später „Wusel (Season 1)“ und so weiter; „UBO-Test“ entfällt |
+| F37 | Die Kampfkraft beginnt für alle immer bei 25 %, egal wie viele Spieler, in Original und Wusel; Missionen und Karten mit eigenem Wert bleiben |
+| B18 | Alle Bogenschützen schießen gleich schnell, kein Volk ist darin besser |
 | B8 | Wege und staubiger oder steiniger Boden aus dem Editor bleiben für immer; unter Gebäuden wird Boden zu Staub, und der bleibt; selbst gelaufene Steinwege werden ungenutzt wieder zu Staub; auf Staub und Stein läuft man schneller |
 | P4b | Umwandlungszauber legen die Ware immer neben das Lager |
 | B13, B15, P4 | Zuerst am Original messen: wovon der Zauberpreis steigt; steht der erste Turm genau auf dem Startplatz; wie weit Priester zum Zaubern laufen; wie schnell die Kaserne ausbildet |
 | B7 | Restliche Fehler des Originals (wartet auf die Tester: ihre drei wichtigsten) |
 
-**Ab hier wird noch besprochen, es kann sich etwas ändern.**
+**Paket 3: Leiste und Fenster (30)**
 
-| Paket | Nr. | Was |
-|---|---|---|
-| 3 Leiste und Fenster (30) | F7 bis F11 | Eine Leiste oben; Menü für die Grafik mit F9; Fenster der Partie wie das neue Hauptmenü; Chatfenster größer ziehen; Verlassen überall geprüft |
-| | B3, B4 | F9 schaltet weiter, statt das Menü zu schließen; die Liste der Nachrichten rückt weiter, während man ältere liest |
-| | B10 bis B12 | „Alle Einstellungen“ und „Simulation öffnen“ in kleinerer, anderer Schrift; Anzeigen über der Partie etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile |
-| 4 Texte | F12, 59 (F13) | **Beschlossen:** Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
-| 5 Spielstände und Bedienung | F20 bis F23, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; Lager mit einem Knopf einstellen |
-| | F34 | **Beschlossen:** Fähre aller Völker: aussteigen mit dem Knopf und einem Zielpunkt, sie fährt hin, legt an und lädt dort aus; einsteigen bleibt Draufklicken |
-| | B19 | **Beschlossen, zusammen damit:** Zu Fähre und Manakopter laufen nur so viele, wie hineinpassen; beim Draufzeigen mit gewählten Truppen zeigt ein Schild wie bei den Minen, wie viele passen und wer mitkommt |
-| | B17 | **Beschlossen, zusammen damit:** Steht die Fähre zu weit vom Ufer, laufen alle Gewählten hin statt nur so viele, wie hineinpassen |
-| 6 Völker | F32, F31 | Das Dunkle Volk als vollwertiges Volk (Konzept beschlossen); später Gastvölker aus III, experimentell |
-| 7 Computerspieler und große Karten | 21, F24, F28, B16 | Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel; Leicht und Normal bleiben nicht stecken; sehr große Karten; kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
-| 8 Aussehen | F14, F15 | Völker und Böden nur im Aussehen tauschen, nur bei einem selbst |
-| 9 Handy | 41 | Oberfläche lesbar und für den Finger geordnet |
-| 10 Online | 16 (F18), F26, F29 | Ranglisten und Turniere; sehen, wer die Partie bremst; auf die Karte zeichnen |
+| Nr. | Was man sieht |
+|---|---|
+| F7 | Eine Leiste oben: Simulation und Cheats zusammen, mit klareren Wörtern |
+| F8, B3 | F9 öffnet und schließt ein Menü für die Grafik, darin lässt sie sich mischen |
+| F9 | Alle Fenster der Partie im Aussehen des neuen Hauptmenüs, für bis zu 24 Spieler. Neben der kleinen Karte: Monitor (Einstellungen) und Computer (Speichern, Auftrag, Mitspieler, Verlassen). „Fehler melden“ auf F1, die Hilfe in der Partie entfällt. Die Oberfläche „Original“ wird noch gezeichnet |
+| F9 | Statistik in der Leiste wie bisher, aufgefrischt mit Kurven; die große, verschiebbare als Extra. Das Gegnerteam ist als Ganzes immer zu sehen |
+| F10 | Chat: größer ziehen, Enter öffnet und schickt ab, Tab wechselt „Alle“ und „Team“, `/w Name` flüstert |
+| F10 | Signale an Verbündete auch mit `<`; beim Halten ein Rad mit mehr Signalen; höchstens 10 in 10 Sekunden |
+| F11 | Verlassen überall geprüft |
+| B4 | Die Liste der Nachrichten rückt weiter, während man ältere liest |
+| B10 bis B12 | „Alle Einstellungen“ und „Simulation öffnen“ in kleinerer, anderer Schrift; Anzeigen über der Partie etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile |
+
+**Paket 4: Texte, Spielstände und Bedienung**
+
+| Nr. | Was man sieht |
+|---|---|
+| F12, 59 (F13) | Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
+| F21 | Alte Spielstände: einmal fragen, ob sie erneuert oder verworfen werden |
+| F22 | Fehlende Tasten aus Settlers United |
+| F23 | Ausgabe und Patchstand des Spiels prüfen, nur als Hinweis |
+| F34 | Fähre aller Völker: aussteigen mit dem Knopf und einem Zielpunkt, sie fährt hin, legt an und lädt dort aus; einsteigen bleibt Draufklicken |
+| B19, B17 | Zu Fähre und Manakopter laufen nur so viele, wie hineinpassen, auch weit vom Ufer; beim Draufzeigen zeigt ein Schild, wie viele passen und wer mitkommt |
+
+**Paket 5: RTS-Oberfläche, dann Handy** (wird als Nächstes geplant)
+
+| Nr. | Was man sieht |
+|---|---|
+| F16 | Eine dritte Oberfläche neben „Wusel“ (Vorgabe) und „Original“, bedient wie ein heutiges Strategiespiel, nur bei einem selbst. Danach wird die normale Oberfläche der Partie nicht mehr viel verändert |
+| 41 | Handy: lesbar und für den Finger geordnet |
+
+**Paket 6: Computerspieler und große Karten**
+
+| Nr. | Was man sieht |
+|---|---|
+| F24 | Leicht und Normal bleiben nicht stecken und setzen Geologen, Pioniere und andere Spezialisten sinnvoll ein. Ihre Vorteile („Bonus“ am Anfang samt Schalter, Minen, Kampfkraft) fallen weg, sobald sie ohne sie etwa gleich stark sind |
+| 21 | Schwer: baut ein Contributor; bis dahin ist es nur bei den Römern wählbar |
+| F35 | Für „Schwer (Wusel)“ eine einstellbare Grenze an Soldaten bis zum Ende des Friedens, danach wächst er im selben Tempo weiter |
+| F36 | Computer führen besser Krieg (zuerst ein Konzept) |
+| F28 | Sehr große Karten mit vielen Computerspielern |
+| B16 | Kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
+
+**Paket 7: Online** (Einzelheiten werden noch geplant)
+
+| Nr. | Was man sieht |
+|---|---|
+| F26 | Im Netzwerk sehen, wer die Partie bremst, mit Namen |
+| F29 | Auf die Karte zeichnen, für Verbündete |
+| 16 (F18) | Ranglisten und Turniere mit Seasons und fester Balance |
+| F19 | Geheime Partien: Der Gastgeber kann festlegen, dass sich Spielstände und Aufzeichnungen erst öffnen lassen, wenn alle Teams dabei sind oder die Partie zu Ende ist; von selbst aus |
+
+**Paket 8: Aussehen, nur bei einem selbst**
+
+| Nr. | Was man sieht |
+|---|---|
+| F14, F15 | Völker und Böden nur im Aussehen tauschen |
+
+**Paket 9: Völker, in einer Version**
+
+| Nr. | Was man sieht |
+|---|---|
+| F32 | Das Dunkle Volk als vollwertiges Volk (Konzept beschlossen) |
+| F31 | Gastvölker aus III: Römer (S3), Ägypter (S3), Asiaten (S3), Amazonen (S3), experimentell (Einzelheiten werden noch geplant) |
 
 ## 4. 3D, alle Spiele (Maintainer)
 
