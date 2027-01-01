@@ -115,7 +115,9 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | | B10 bis B12 | „Alle Einstellungen“ und „Simulation öffnen“ in kleinerer, anderer Schrift; Anzeigen über der Partie etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile |
 | 4 Texte | F12, 59 (F13) | Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
 | 5 Spielstände und Bedienung | F20 bis F23, F25, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; nur planieren; Lager mit einem Knopf einstellen |
-| 6 Völker | F32, F31 | Das Dunkle Volk als vollwertiges Volk; später Gastvölker aus III, experimentell |
+| | F34 | **Beschlossen:** Fähre aller Völker: aussteigen mit dem Knopf und einem Zielpunkt, sie fährt hin, legt an und lädt dort aus; einsteigen bleibt Draufklicken |
+| | B19 | **Beschlossen, zusammen damit:** Zu Fähre und Manakopter laufen nur so viele, wie hineinpassen; beim Draufzeigen mit gewählten Truppen zeigt ein Schild wie bei den Minen, wie viele passen und wer mitkommt |
+| 6 Völker | F32, F31 | Das Dunkle Volk als vollwertiges Volk (Konzept beschlossen); später Gastvölker aus III, experimentell |
 | 7 Computerspieler und große Karten | 21, F24, F28, B16 | Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel; Leicht und Normal bleiben nicht stecken; sehr große Karten; kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
 | 8 Aussehen | F14, F15 | Völker und Böden nur im Aussehen tauschen, nur bei einem selbst |
 | 9 Handy | 41 | Oberfläche lesbar und für den Finger geordnet |
