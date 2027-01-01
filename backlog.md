@@ -98,7 +98,7 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 |---|---|
 | F4 | „Original“ und „Wusel“ haben dieselben Regeln, verschieden sind nur Transport und Balance |
 | F5 | Die Pfeile für 50 und das Weiterzählen beim Halten fallen weg |
-| B17 | Steht die Fähre zu weit vom Ufer, laufen alle Gewählten hin statt nur so viele, wie hineinpassen |
+| F25 | Nur planieren: den Boden einer Baustelle ebnen und später bauen (eine Frage dazu ist noch offen) |
 | B18 | Alle Bogenschützen schießen gleich schnell, kein Volk ist darin besser |
 | F33 | Die Balance heißt „Wusel (Preseason)“ statt „UBO“, später „Wusel (Season 1)“ und so weiter; „UBO-Test“ entfällt |
 | B8 | Wege und staubiger oder steiniger Boden aus dem Editor bleiben für immer; unter Gebäuden wird Boden zu Staub, und der bleibt; selbst gelaufene Steinwege werden ungenutzt wieder zu Staub; auf Staub und Stein läuft man schneller |
@@ -113,10 +113,11 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | 3 Leiste und Fenster (30) | F7 bis F11 | Eine Leiste oben; Menü für die Grafik mit F9; Fenster der Partie wie das neue Hauptmenü; Chatfenster größer ziehen; Verlassen überall geprüft |
 | | B3, B4 | F9 schaltet weiter, statt das Menü zu schließen; die Liste der Nachrichten rückt weiter, während man ältere liest |
 | | B10 bis B12 | „Alle Einstellungen“ und „Simulation öffnen“ in kleinerer, anderer Schrift; Anzeigen über der Partie etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile |
-| 4 Texte | F12, 59 (F13) | Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
-| 5 Spielstände und Bedienung | F20 bis F23, F25, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; nur planieren; Lager mit einem Knopf einstellen |
+| 4 Texte | F12, 59 (F13) | **Beschlossen:** Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
+| 5 Spielstände und Bedienung | F20 bis F23, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; Lager mit einem Knopf einstellen |
 | | F34 | **Beschlossen:** Fähre aller Völker: aussteigen mit dem Knopf und einem Zielpunkt, sie fährt hin, legt an und lädt dort aus; einsteigen bleibt Draufklicken |
 | | B19 | **Beschlossen, zusammen damit:** Zu Fähre und Manakopter laufen nur so viele, wie hineinpassen; beim Draufzeigen mit gewählten Truppen zeigt ein Schild wie bei den Minen, wie viele passen und wer mitkommt |
+| | B17 | **Beschlossen, zusammen damit:** Steht die Fähre zu weit vom Ufer, laufen alle Gewählten hin statt nur so viele, wie hineinpassen |
 | 6 Völker | F32, F31 | Das Dunkle Volk als vollwertiges Volk (Konzept beschlossen); später Gastvölker aus III, experimentell |
 | 7 Computerspieler und große Karten | 21, F24, F28, B16 | Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel; Leicht und Normal bleiben nicht stecken; sehr große Karten; kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
 | 8 Aussehen | F14, F15 | Völker und Böden nur im Aussehen tauschen, nur bei einem selbst |

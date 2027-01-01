@@ -31,12 +31,12 @@ Gehört dem Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt 
 - Neu installiert beginnt mit „Wusel“; wer schon Einstellungen hat, behält sie. Grafik gehört nicht zu den Vorgaben.
 - Kartenvorgaben stehen getrennt: Friedenszeit und Plätze auf Fähren (15 oder 30).
 - Friedenszeit: ein Menü mit drei Zeiten (Frieden, Saboteure, Diebe), voreingestellt 60 Minuten, dazu eine klare Grenze.
-- Computergegner: „Original“ mit 2 Stufen, „Wusel“ mit 3. Ihre Namen beginnen mit „KI“.
+- Computergegner: „Original“ mit 2 Stufen, „Wusel“ mit 3. Ihre Namen beginnen mit „Computer“.
 - Kampagnen liegen unter einem Knopf mit eigenem Untermenü.
 - Die Spalten neben der Leiste und das Buch mit der Hilfe bleiben. Hinweise stehen an der Maus, wer will, stellt sie unten in die Ecke.
 - Speichern in einem breiten Fenster mit schlichter Liste wie in der Gold Edition; der Entwurf für das Profil hat ein Ja.
 - **Zurücksetzen:** Mit der neuen Oberfläche beginnt jeder einmal mit neuen Einstellungen, Tasten und Profilen. Konto, Karten, Spielstände, Aufzeichnungen und Fortschritt der Kampagnen bleiben; die alten Einstellungen liegen als Kopie daneben.
-- **Wörter, überall gleich:** Gebäude (nie Haus) · Wohnhaus · Baustelle · Träger · Arbeiter · Soldat Stufe 1 bis 3 · Waren · Lagerplatz · Arbeitsbereich · Effizienz · Kampfkraft · Gruppe.
+- **Wörter, überall gleich:** Gebäude (nie Haus) · Wohnhaus · Baustelle · Träger · Arbeiter · Soldat Stufe 1 bis 3 · Waren · Lager · Arbeitsbereich · Effizienz · Kampfkraft · Gruppe · Spielstand · Aufzeichnung · Partie · Computer (nie KI).
 
 ## Ansehen
 
