@@ -24,6 +24,7 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 |---|---|---|
 | IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
 | IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
+| Alle | Fehler melden: die Stelle im Bild einkreisen, und nach dem Abschicken geht die Partie gleich weiter | Maintainer |
 | IV | Zauber: In der Balance wählen, wie der Preis nach jedem Wirken steigt: in Prozent, auch um weniger als 1, oder um eine feste Zahl. Ohne Auswahl bleibt es wie heute | Owner mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
@@ -42,7 +43,8 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 
 | Nr. | Was | Wer |
 |---|---|---|
-| 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich; Farbe des Menüs wählbar | Owner mit Claude, nächste Version |
+| 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich; Farbe des Menüs wählbar | Maintainer, nach den Fehlern |
+| 60 | „Meine Meldungen“: eine einfache Liste mit Empfangen, In Arbeit, Veröffentlicht | Maintainer, nach 54 |
 | 21 | Computerspieler von IV: Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel | Owner mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 54 |
 | 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
