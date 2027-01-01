@@ -7,8 +7,7 @@ Vier Teile: **1. Allgemeines**, **2. Siedler I bis III**, **3. Siedler IV**, **4
 
 Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, außer etwas Ernstes ist kaputt. Rückmeldungen: erst alle lesen und Gleiches zusammenfassen, Unklares beim Tester nachfragen. Dann:
 - **Ernstes** (Absturz, kaputter Spielstand, startet nicht): sofort.
-- **Andere Fehler**: ohne Rückfrage in die nächste Version.
-- **Neues, Wünsche, Geschmack**: einmal am Tag als kurze Liste mit Empfehlung in „approvals“. Gebaut wird erst nach einem Ja, eines von Owner oder Maintainer genügt; ohne Antwort wird es nicht gebaut, eine Frist gibt es nicht.
+- **Alles andere, was noch nicht auf der Liste steht** (Fehler, Neues, Wünsche): in seinem Teil unter „Pending“. Gebaut wird davon nichts, bis die Liste durch ist (Owner, 2. Januar 2027).
 
 ## 1. Allgemeines (Maintainer)
 
