@@ -36,10 +36,10 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 
 | Nr. | Was |
 |---|---|
+| – | **Spielstände von selbst, in allen vier Spielen:** Jede Partie wird laufend gespeichert, man spielt jederzeit weiter. 30 Tage, Favoriten für immer; ab 5 GB je Spiel fragt Wusel, was gelöscht wird (kommt nach dem Installer, vor dem neuen Hauptmenü) |
 | 54 | Startseite aufgeräumter und alle Seiten für alle vier Spiele gleich. „Modern“ heißt überall „Wusel“ |
 | 54 | Die alten Hauptmenüs entfallen komplett, auch Code und Tests |
 | – | Ersteinrichtung fragt auch: Vollbild oder Fenster |
-| – | **Spielstände von selbst, in allen vier Spielen:** Jede Partie wird laufend gespeichert, man spielt jederzeit weiter. 30 Tage, Favoriten für immer; ab 5 GB je Spiel fragt Wusel, was gelöscht wird (beschlossen; wer baut und wann, sagt der Owner noch) |
 | 60 | „Meine Meldungen“: eine einfache Liste mit Empfangen, In Arbeit, Veröffentlicht |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch |
