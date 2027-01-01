@@ -9,7 +9,7 @@ Umgesetzt wird eine Gruppe nach der anderen, abgeschaltet erst mit dem einmalige
 - **weg:** abgeschaltet und nirgends zu sehen, steht im Backlog. Der Code bleibt, damit es später zurückkommen kann.
 
 Ist etwas unklar, gilt „weg“ und es kommt in den Backlog. 167 Optionen gelten heute für IV: 26 gehören zur Grundausstattung, 7 sind behobene Fehler, 13 sind reine Technik, und für **121** steht in Teil 3 ein Vorschlag.
-Der Vorschlag: 18 rein, 13 zusammenführen, 33 experimentell, 57 weg.
+Der Vorschlag: 19 rein, 13 zusammenführen, 32 experimentell, 57 weg.
 Dazu kommen Sprache, Bildschirm, Lautstärken, Konto und Updates, die jedes Spiel hat.
 
 ## 1. Die Grundausstattung
@@ -184,7 +184,7 @@ Immer behoben, auch in „Original“, ohne Schalter: Mühlen drehen sich gleich
 | Gastgeber ändert das Tempo (`host_speed`) | zusammenführen mit dem Tempo | |
 | Wahl der Völker (`same_tribes`) | rein: Wahl der Völker | |
 | Mehr Völker (`more_tribes`) | experimentell: Gäste aus anderen Spielen | |
-| Dunkles Volk spielen (`dark_tribe`) | experimentell, gehört zu den Gästen | |
+| Dunkles Volk spielen (`dark_tribe`) | rein: mit beiden Regeln wählbar; höchstens eines je Team, der Host kann es ausschließen (kommt mit F32) | |
 | Geteilte Völker (`shared_tribes`) | weg | |
 | Verbündete teilen sich Fähren (`allied_ferries`) | experimentell | |
 | Städte Besiegter stehen still (`beaten_rest`) | weg | |
