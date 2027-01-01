@@ -12,6 +12,12 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 
 ## 1. Allgemeines (Maintainer)
 
+**Zuallererst**
+
+| Nr. | Was |
+|---|---|
+| – | GitHub: Das Konto `wusel-engine` wird eine Organisation, Name und Adressen bleiben (Samstag, 2. Januar, sobald beide zugestimmt haben) (**Owner und Maintainer**) |
+
 **Installer, zuerst**
 
 | Nr. | Was |
@@ -34,6 +40,7 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | 60 | „Meine Meldungen“: eine einfache Liste mit Empfangen, In Arbeit, Veröffentlicht |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch |
+| – | Ein Balance-Team für Siedler IV aufbauen und je einen Maintainer für Siedler I, II und III finden, ohne Termin (**Owner und Maintainer**) |
 
 **Zurückgestellt**
 
