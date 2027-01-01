@@ -90,7 +90,6 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 |---|---|
 | F1 | Eine Zeile „Grafik“ mit Original, HD und HD scharf; HD scharf ist die Vorgabe |
 | F2 | Kein sichtbares Nachladen und keine Ruckler in der Partie |
-| B1 | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg (wartet auf den Tester) |
 | – | Wo zwei Böden aufeinandertreffen, gehen sie ausgefranst ineinander über statt mit geraden Schnitten (**Maintainer**) |
 
 **Paket 2: Regeln, alles in einer Version**
@@ -100,7 +99,11 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | F4 | „Original“ und „Wusel“ haben dieselben Regeln, verschieden sind nur Transport und Balance |
 | F5 | Die Pfeile für 50 und das Weiterzählen beim Halten fallen weg |
 | B17 | Steht die Fähre zu weit vom Ufer, laufen alle Gewählten hin statt nur so viele, wie hineinpassen |
-| B8, B13, B15, P4 | Zuerst am Original messen: wächst nach einem Abriss wieder Gras; wovon der Zauberpreis steigt; steht der erste Turm genau auf dem Startplatz; wie weit Priester zum Zaubern laufen; „Stein zu Eisen“ ohne UBO; wie schnell die Kaserne ausbildet |
+| B18 | Alle Bogenschützen schießen gleich schnell, kein Volk ist darin besser |
+| F33 | Die Balance heißt „Wusel (Preseason)“ statt „UBO“, später „Wusel (Season 1)“ und so weiter; „UBO-Test“ entfällt |
+| B8 | Wege und staubiger oder steiniger Boden aus dem Editor bleiben für immer; unter Gebäuden wird Boden zu Staub, und der bleibt; selbst gelaufene Steinwege werden ungenutzt wieder zu Staub; auf Staub und Stein läuft man schneller |
+| P4b | Umwandlungszauber legen die Ware immer neben das Lager |
+| B13, B15, P4 | Zuerst am Original messen: wovon der Zauberpreis steigt; steht der erste Turm genau auf dem Startplatz; wie weit Priester zum Zaubern laufen; wie schnell die Kaserne ausbildet |
 | B7 | Restliche Fehler des Originals (wartet auf die Tester: ihre drei wichtigsten) |
 
 **Ab hier wird noch besprochen, es kann sich etwas ändern.**
@@ -111,11 +114,11 @@ Fertiges verschwindet, Nummern bleiben. Neue Versionen: höchstens eine am Tag, 
 | | B3, B4 | F9 schaltet weiter, statt das Menü zu schließen; die Liste der Nachrichten rückt weiter, während man ältere liest |
 | | B10 bis B12 | „Alle Einstellungen“ und „Simulation öffnen“ in kleinerer, anderer Schrift; Anzeigen über der Partie etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile |
 | 4 Texte | F12, 59 (F13) | Überall dieselben Wörter, „Computer“ statt „KI“; Hilfetexte mit den Zahlen der gewählten Balance, auch bei den Zaubern |
-| 5 Aussehen | F14, F15 | Völker und Böden nur im Aussehen tauschen, nur bei einem selbst |
+| 5 Spielstände und Bedienung | F20 bis F23, F25, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; nur planieren; Lager mit einem Knopf einstellen |
 | 6 Völker | F32, F31 | Das Dunkle Volk als vollwertiges Volk; später Gastvölker aus III, experimentell |
-| 7 Handy | 41 | Oberfläche lesbar und für den Finger geordnet |
-| 8 Spielstände und Bedienung | F20 bis F23, F25, F27 | Mehrere automatische Spielstände; alte Spielstände erneuern; fehlende Tasten aus Settlers United; Ausgabe des Spiels prüfen; nur planieren; Lager mit einem Knopf einstellen |
-| 9 Computerspieler, große Karten | 21, F24, F28, B16 | Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel; Leicht und Normal bleiben nicht stecken; sehr große Karten; kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
+| 7 Computerspieler und große Karten | 21, F24, F28, B16 | Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel; Leicht und Normal bleiben nicht stecken; sehr große Karten; kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt |
+| 8 Aussehen | F14, F15 | Völker und Böden nur im Aussehen tauschen, nur bei einem selbst |
+| 9 Handy | 41 | Oberfläche lesbar und für den Finger geordnet |
 | 10 Online | 16 (F18), F26, F29 | Ranglisten und Turniere; sehen, wer die Partie bremst; auf die Karte zeichnen |
 
 ## 4. 3D, alle Spiele (Maintainer)

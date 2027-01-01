@@ -17,7 +17,7 @@ Gehört dem Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt 
 
 | | Original | Wusel |
 |---|---|---|
-| Balance | wie die HE | UBO, umstellbar |
+| Balance | wie die HE | Wusel (Preseason), umstellbar |
 | Transport | wie früher | ausgewogen |
 | Dunkles Volk | ja | ja |
 | Fehler behoben, kein Siedlerlimit | ja | ja |
@@ -28,7 +28,7 @@ Gehört dem Owner mit seinem Claude; der Maintainer behebt dort Fehler und sagt 
 - Die Oberfläche ist eine eigene Wahl. Vorgabe ist „Wusel“, auch wenn man „Original“ spielt.
 - Gastvölker aus III kommen später, nur mit „Wusel“ und als „Experimentell“.
 - Das ist das Ziel; im Programm ist es noch nicht überall so. „Wusel“ hieß bis zum 1. Januar 2027 „Modern“; in Dateien, Spielständen und im Netzwerk bleiben die alten Namen.
-- Neu installiert beginnt mit „Wusel“ (Balance UBO); wer schon Einstellungen hat, behält sie. Grafik gehört nicht zu den Vorgaben.
+- Neu installiert beginnt mit „Wusel“; wer schon Einstellungen hat, behält sie. Grafik gehört nicht zu den Vorgaben.
 - Kartenvorgaben stehen getrennt: Friedenszeit und Plätze auf Fähren (15 oder 30).
 - Friedenszeit: ein Menü mit drei Zeiten (Frieden, Saboteure, Diebe), voreingestellt 60 Minuten, dazu eine klare Grenze.
 - Computergegner: „Original“ mit 2 Stufen, „Wusel“ mit 3. Ihre Namen beginnen mit „KI“.
