@@ -23,8 +23,9 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 | Spiel | Was man sieht | Stand |
 |---|---|---|
 | IV | Ein sehr langer Missionstext läuft aus seinem Kasten | Owner mit Claude |
-| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | Owner mit Claude |
+| IV | Restliche Fehler des Originals in „Modern“ und „UBO“ beheben | wartet auf die Tester (ihre drei wichtigsten Fehler) |
 | Alle | Fehler melden: die Stelle im Bild einkreisen, und nach dem Abschicken geht die Partie gleich weiter | Maintainer |
+| IV | Wo zwei Böden aufeinandertreffen, gehen sie ausgefranst ineinander über statt mit geraden Schnitten | Maintainer |
 | IV | Zauber: In der Balance wählen, wie der Preis nach jedem Wirken steigt: in Prozent, auch um weniger als 1, oder um eine feste Zahl. Ohne Auswahl bleibt es wie heute | Owner mit Claude |
 | IV | Boden aussuchen: Die Vorschau „mit Schnee“ zeigt Lava auf dem Berg | wartet auf den Tester |
 | III | „Quest of the Amazons“ wird nicht erkannt, wenn die Missionen der Erweiterung fehlen | Maintainer |
@@ -43,13 +44,13 @@ Der Tag steht noch nicht fest, der Owner sagt ihn. Fertiges ist gebaut und kommt
 
 | Nr. | Was | Wer |
 |---|---|---|
-| 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich; Farbe des Menüs wählbar | Maintainer, nach den Fehlern |
+| 54 | Installieren, Spiel wählen, Ordner finden und Einrichten sehen gleich aus; Startseite aufgeräumter und für alle vier Spiele gleich | Maintainer, nach den Fehlern |
 | 60 | „Meine Meldungen“: eine einfache Liste mit Empfangen, In Arbeit, Veröffentlicht | Maintainer, nach 54 |
 | 21 | Computerspieler von IV: Nach den Römern auf Schwer die anderen Völker, Schiffe und Handel | Owner mit Claude |
 | 41 | Handy: Oberfläche von IV lesbar und für den Finger geordnet. Dort gibt es nur das eigene Menü von Wusel | Owner mit Claude, nach 54 |
 | 16 | Ranglisten und Turniere, zuerst für IV | Owner mit Claude |
 | 59 | Hilfetexte von IV nehmen ihre Zahlen aus der gewählten Balance, in allen Sprachen, auch bei den Zaubern | Owner mit Claude |
-| 55 | Fortschritt der Missionen von IV übernehmen, auch aus Settlers United | Maintainer |
+| 55 | Fortschritt der Missionen von IV übernehmen, auch aus Settlers United | Owner mit Claude |
 | 52 | Anleitung zum Mitmachen für Spieler mit KI-Programm, deutsch und englisch | Maintainer |
 | 43 | Kleinere Updates und Downloads: nur der Unterschied zur vorigen Version, Bilder fürs Mischen nur bei Bedarf | Maintainer, ab Samstag |
 | 53 | Widelands wie eine Erweiterung von II: Oberfläche, Bilder und Namen von II, erweitert, wo es mehr gibt | Maintainer, nach den Fehlern |
@@ -72,3 +73,13 @@ Eine Zeile je Fehler. Behoben heißt: Zeile weg.
 
 | Spiel | Was man sieht | Stand |
 |---|---|---|
+| IV | Steht die Fähre zu weit vom Ufer, laufen alle Gewählten hin statt nur so viele, wie hineinpassen | Owner mit Claude |
+| IV | Neue Spezialisten kommen ungefragt zur Auswahl dazu, wenn gerade fertig gewordene desselben Berufs gewählt sind | Owner mit Claude |
+| IV | Wer im Netzwerk nach einem Abbruch zurückkommt, heißt „player 3“ statt beim Namen | Owner mit Claude |
+| IV | Die Liste der Nachrichten rückt weiter, während man ältere liest | Owner mit Claude |
+| IV | F9 schaltet die Grafik weiter, statt das Menü zu schließen | Owner mit Claude |
+| IV | Mit dem Mausrad weggelassene Einheiten kommen nicht zurück, wenn eine der noch gewählten stirbt | Owner mit Claude |
+| IV | „Alle Einstellungen“ und „Simulation öffnen“ stehen in kleinerer, anderer Schrift; Anzeigen über der Partie sind etwas zu klein; in der Übersicht passen deutsche Namen nicht in eine Zeile | Owner mit Claude |
+| IV | Start mit `--host`: Leere Plätze zählen bei der Frage nach Cheats mit | Owner mit Claude |
+| IV | Kurzes Ruckeln (0,3 s), wenn ein großer Spieler aufgibt | Owner mit Claude, später |
+| IV | Zuerst am Original messen: wächst nach einem Abriss wieder Gras; wovon der Zauberpreis steigt (Hilfe und Rechnung sagen Verschiedenes); steht der erste Turm genau auf dem Startplatz; wie weit Priester zum Zaubern laufen; „Stein zu Eisen“ ohne UBO; wie schnell die Kaserne ausbildet | Owner mit Claude |
