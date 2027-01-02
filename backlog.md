@@ -94,6 +94,7 @@ Die Nummer des Pakets ist die Reihenfolge. Gebaut wird jedes erst, wenn der Owne
 | B2 | Ein sehr langer Missionstext läuft aus seinem Kasten |
 | B9 | Mit dem Mausrad weggelassene Einheiten kommen nicht zurück, wenn eine der noch gewählten stirbt |
 | B14 | Start mit `--host`: Leere Plätze zählen bei der Frage nach Cheats mit |
+| – | HD-Patch: Gebäude mit bewegten Teilen sind ungleich scharf (Kaserne der Römer); alle Gebäude durchsehen |
 | 55 (F17) | Fortschritt der Missionen übernehmen, auch aus Settlers United |
 
 **Paket 1: Grafik**
